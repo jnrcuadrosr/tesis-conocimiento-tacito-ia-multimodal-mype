@@ -8,7 +8,7 @@ cff-version: 1.2.0
 message: "Si usa estos materiales, cítelos con estos metadatos. If you use these materials, please cite them using these metadata."
 type: dataset
 title: "Captura de conocimiento tácito con modelos generativos multimodales en microempresas manufactureras: materiales abiertos y reproducibles de una tesis de maestría"
-version: 0.1.0
+version: 0.1.1
 date-released: "2026-12-17"
 license:
   - MIT

@@ -8,13 +8,13 @@
 
 Repositorio de materiales abiertos de la tesis de Maestría en Inteligencia Artificial de **Kent Jhunior Cuadros Ramos** (Unidad de Posgrado, Facultad de Ingeniería de Sistemas e Informática, Universidad Nacional Mayor de San Marcos, Lima, Perú), en elaboración. Título provisional de la tesis: «*Framework* con modelos generativos multimodales para capturar conocimiento tácito en microempresas manufactureras».
 
-**Versión 0.1.0 (17/12/2026).** Contiene la revisión sistemática completa, que se puede regenerar, y la descripción del estudio, cuyos datos y código se añadirán en versiones posteriores.
+**Versión 0.1.1 (17/12/2026).** Cambio frente a la 0.1.0: en la matriz de la síntesis, la fila «Esta tesis» marca la transferencia al personal nuevo como trabajo futuro. Contiene la revisión sistemática completa, que se puede regenerar, y la descripción del estudio, cuyos datos y código se añadirán en versiones posteriores.
 
 ## English summary
 
 Open materials of a master's thesis in artificial intelligence (Universidad Nacional Mayor de San Marcos, Peru). The thesis designs, instantiates and empirically evaluates a framework that uses multimodal generative models (voice, image, video and text) to capture the craft knowledge of an expert in a manufacturing micro-enterprise. It has two parts: a **controlled core**, a reproducible technical evaluation of the offline capture pipeline under simulated workshop conditions with a corpus produced by the researcher, and a **field case** in an anonymous Peruvian metalworking micro-enterprise, subject to informed consent.
 
-This version (0.1.0) publishes what exists without case data: the full **systematic review** registered on OSF (DOI [10.17605/OSF.IO/USF8A](https://doi.org/10.17605/OSF.IO/USF8A)), on AI-supported capture of experts' tacit and procedural knowledge in manufacturing and small enterprises (527 records identified, 457 screened, 80 full texts assessed, 20 studies included), with its protocol and amendments, search log, screening decisions, extraction, quality and concept-matrix data, every prompt and form version, and the scripts. `pruebas/prueba_regeneracion.py` recomputes the final extraction values, the blind inter-coder agreement (seeded bootstrap), the coherence checks and the synthesis tables, and checks that they match the versioned files. **Case data are not and will not be published** (personal data under Peruvian Law 29733 and an anonymous case); see *Disponibilidad de datos / Data availability*. Code: MIT; data and documents: CC BY 4.0.
+This version (0.1.1) publishes what exists without case data: the full **systematic review** registered on OSF (DOI [10.17605/OSF.IO/USF8A](https://doi.org/10.17605/OSF.IO/USF8A)), on AI-supported capture of experts' tacit and procedural knowledge in manufacturing and small enterprises (527 records identified, 457 screened, 80 full texts assessed, 20 studies included), with its protocol and amendments, search log, screening decisions, extraction, quality and concept-matrix data, every prompt and form version, and the scripts. `pruebas/prueba_regeneracion.py` recomputes the final extraction values, the blind inter-coder agreement (seeded bootstrap), the coherence checks and the synthesis tables, and checks that they match the versioned files. **Case data are not and will not be published** (personal data under Peruvian Law 29733 and an anonymous case); see *Disponibilidad de datos / Data availability*. Code: MIT; data and documents: CC BY 4.0.
 
 ## Contenido
 
@@ -101,7 +101,7 @@ En la revisión sistemática, un modelo de IA actuó como segundo revisor en el 
 
 Use los metadatos de [`CITATION.cff`](CITATION.cff) (en GitHub, botón «Cite this repository»). Cuando el repositorio tenga DOI, se indicará aquí.
 
-> Cuadros Ramos, K. J. (2026). *Captura de conocimiento tácito con modelos generativos multimodales en microempresas manufactureras: materiales abiertos y reproducibles de una tesis de maestría* (Versión 0.1.0) [Conjunto de datos y software]. Universidad Nacional Mayor de San Marcos.
+> Cuadros Ramos, K. J. (2026). *Captura de conocimiento tácito con modelos generativos multimodales en microempresas manufactureras: materiales abiertos y reproducibles de una tesis de maestría* (Versión 0.1.1) [Conjunto de datos y software]. Universidad Nacional Mayor de San Marcos.
 
 Para la revisión sistemática, cite además su registro en OSF: https://doi.org/10.17605/OSF.IO/USF8A.
 

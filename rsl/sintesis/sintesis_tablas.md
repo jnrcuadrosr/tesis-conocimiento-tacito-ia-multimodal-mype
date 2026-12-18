@@ -152,7 +152,7 @@ E = evaluada empíricamente; D = declarada o de diseño; N = ausente (precisión
 | Total E (n = 20) | — | 3 | 4 | 14 | 11 | 0 | 4 | 0 | 0 | 1 | 3 | 2 |
 | Total D (n = 20) | — | 8 | 5 | 6 | 7 | 0 | 7 | 4 | 9 | 13 | 12 | 15 |
 | Total N (n = 20) | — | 9 | 11 | 0 | 2 | 20 | 9 | 16 | 11 | 6 | 5 | 3 |
-| Esta tesis (lo que se propone evaluar; sin resultados) | Procedimental (núcleo) ; Tácito y procedimental (campo) | Prevista: núcleo y campo | Prevista: núcleo y campo | Prevista: núcleo y campo | Prevista: campo | Prevista: núcleo (ruido del taller mezclado) y campo | Prevista: núcleo y campo | Prevista: campo | Prevista: núcleo (cortes simulados; verificación) y campo | Prevista: campo | Prevista: extensión | Prevista: campo |
+| Esta tesis (lo que se propone evaluar; sin resultados) | Procedimental (núcleo) ; Tácito y procedimental (campo) | Prevista: núcleo y campo | Prevista: núcleo y campo | Prevista: núcleo y campo | Prevista: campo | Prevista: núcleo (ruido del taller mezclado) y campo | Prevista: núcleo y campo | Prevista: campo | Prevista: núcleo (cortes simulados; verificación) y campo | Prevista: campo | No (trabajo futuro) | Prevista: campo |
 
 ## Cuadro D. Robustez de la brecha · Principal (n = 20)
 

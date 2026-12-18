@@ -63,8 +63,8 @@ ETIQUETA_APELLIDO = {
 }
 
 # Fila de la tesis (no es extracción; formulario v2, §3, «La última fila…»). Lo que la tesis se PROPONE evaluar
-# según el Cap. I (objetivos OE1a-OE5 e hipótesis HE1a-HE5); «núcleo» = condiciones de taller controladas;
-# «campo» = sujeto al consentimiento del experto; «extensión» = sujeta a condiciones antes del 31/10/2027.
+# según el Cap. I (objetivos OE1a-OE3 e hipótesis HE1a-HE3, desde la tesis v0.12, D32); «núcleo» = condiciones de taller
+# controladas; «campo» = sujeto al consentimiento del experto; la transferencia al personal nuevo es trabajo futuro.
 FILA_TESIS = OrderedDict([
     ("M01", "Procedimental (núcleo) ; Tácito y procedimental (campo)"),
     ("M02", "Prevista: núcleo y campo"),          # OE1a, OE1b (voz del investigador y del experto)
@@ -76,7 +76,7 @@ FILA_TESIS = OrderedDict([
     ("M08", "Prevista: campo"),                   # microempresa metalmecánica del caso
     ("M09", "Prevista: núcleo (cortes simulados; verificación) y campo"),  # OE4: cortes de conexión simulados; operación sin conexión en el campo
     ("M10", "Prevista: campo"),                   # HE2: costo por ficha frente a la documentación manual
-    ("M11", "Prevista: extensión"),               # HE3: tiempo hasta la productividad del personal nuevo
+    ("M11", "No (trabajo futuro)"),               # transferencia al personal nuevo (antigua HE3): trabajo futuro desde la v0.12 (D32)
     ("M12", "Prevista: campo"),                   # ocho semanas en la rutina del taller
 ])
 
