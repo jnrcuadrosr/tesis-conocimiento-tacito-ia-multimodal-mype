@@ -8,13 +8,13 @@
 
 Repositorio de materiales abiertos de la tesis de Maestría en Inteligencia Artificial de **Kent Jhunior Cuadros Ramos** (Unidad de Posgrado, Facultad de Ingeniería de Sistemas e Informática, Universidad Nacional Mayor de San Marcos, Lima, Perú), en elaboración. Título provisional de la tesis: «*Framework* con modelos generativos multimodales para capturar conocimiento tácito en microempresas manufactureras».
 
-**Versión 0.1.1 (17/12/2026).** Cambio frente a la 0.1.0: en la matriz de la síntesis, la fila «Esta tesis» marca la transferencia al personal nuevo como trabajo futuro. Contiene la revisión sistemática completa, que se puede regenerar, y la descripción del estudio, cuyos datos y código se añadirán en versiones posteriores.
+**Versión 0.1.2 (18/12/2026).** Cambios frente a la 0.1.1: figura del diseño del estudio, sección de ética y gobierno de datos y cita en BibTeX; los datos y el código no cambian. Contiene la revisión sistemática completa, que se puede regenerar, y la descripción del estudio, cuyos datos y código se añadirán en versiones posteriores.
 
 ## English summary
 
 Open materials of a master's thesis in artificial intelligence (Universidad Nacional Mayor de San Marcos, Peru). The thesis designs, instantiates and empirically evaluates a framework that uses multimodal generative models (voice, image, video and text) to capture the craft knowledge of an expert in a manufacturing micro-enterprise. It has two parts: a **controlled core**, a reproducible technical evaluation of the offline capture pipeline under simulated workshop conditions with a corpus produced by the researcher, and a **field case** in an anonymous Peruvian metalworking micro-enterprise, subject to informed consent.
 
-This version (0.1.1) publishes what exists without case data: the full **systematic review** registered on OSF (DOI [10.17605/OSF.IO/USF8A](https://doi.org/10.17605/OSF.IO/USF8A)), on AI-supported capture of experts' tacit and procedural knowledge in manufacturing and small enterprises (527 records identified, 457 screened, 80 full texts assessed, 20 studies included), with its protocol and amendments, search log, screening decisions, extraction, quality and concept-matrix data, every prompt and form version, and the scripts. `pruebas/prueba_regeneracion.py` recomputes the final extraction values, the blind inter-coder agreement (seeded bootstrap), the coherence checks and the synthesis tables, and checks that they match the versioned files. **Case data are not and will not be published** (personal data under Peruvian Law 29733 and an anonymous case); see *Disponibilidad de datos / Data availability*. Code: MIT; data and documents: CC BY 4.0.
+This version (0.1.2) publishes what exists without case data: the full **systematic review** registered on OSF (DOI [10.17605/OSF.IO/USF8A](https://doi.org/10.17605/OSF.IO/USF8A)), on AI-supported capture of experts' tacit and procedural knowledge in manufacturing and small enterprises (527 records identified, 457 screened, 80 full texts assessed, 20 studies included), with its protocol and amendments, search log, screening decisions, extraction, quality and concept-matrix data, every prompt and form version, and the scripts. `pruebas/prueba_regeneracion.py` recomputes the final extraction values, the blind inter-coder agreement (seeded bootstrap), the coherence checks and the synthesis tables, and checks that they match the versioned files. **Case data are not and will not be published** (personal data under Peruvian Law 29733 and an anonymous case); see *Disponibilidad de datos / Data availability*. Code: MIT; data and documents: CC BY 4.0.
 
 ## Contenido
 
@@ -25,6 +25,7 @@ This version (0.1.1) publishes what exists without case data: the full **systema
 | `scripts/analisis_rsl/` | Análisis del cribado (flujo PRISMA, kappa, piloto, aporte del segundo revisor). Se publican para auditar el cálculo: leen archivos que no se publican (ver `rsl/README.md`, apartado 4) |
 | `pruebas/` | Prueba de regeneración |
 | `estudio/` | Descripción del estudio de la tesis y de lo que se publicará de él (todavía sin datos) |
+| `figuras/` | Figura del diseño del estudio (tomada de la tesis) |
 | `procedencia/` | Origen, tipo y huella SHA-256 de cada archivo copiado del repositorio de la investigación, y el *script* que los copió |
 
 ```
@@ -37,6 +38,7 @@ This version (0.1.1) publishes what exists without case data: the full **systema
 ├── scripts/analisis_rsl/
 ├── pruebas/prueba_regeneracion.py
 ├── estudio/README.md
+├── figuras/        diseno_estudio.png
 └── procedencia/    PROCEDENCIA.csv · construir_desde_tesis.py
 ```
 
@@ -46,6 +48,16 @@ La tesis sigue la investigación en ciencia del diseño. Su estudio tiene dos pa
 
 1. **Núcleo controlado:** evaluación técnica, reproducible y sin dependencias de terceros, del *pipeline* de captura de extremo a extremo y sin conexión, en condiciones de taller controladas o simuladas (ruido, español, jerga del oficio, cortes de conexión), con un corpus que produce el investigador.
 2. **Caso de campo:** instanciación y evaluación naturalista en una microempresa metalmecánica del Perú, con su experto, sujeta a su consentimiento informado.
+
+<p align="center"><img src="figuras/diseno_estudio.png" alt="Diseño del estudio: núcleo controlado con episodios A1 a A4, puerta del campo y Ciclos CIE I a IV con episodios N1 a N3, hasta la formalización de los principios de diseño" width="620"></p>
+
+*Figura 1.* Diseño del estudio y secuencia prevista (Figura 3 de la tesis, versión 0.12). Ningún episodio se ha ejecutado todavía.
+
+- **Núcleo** (hasta marzo de 2027): episodios artificiales A1 a A4 sobre el corpus controlado, dividido en desarrollo (≈ 30 %) y prueba (≈ 70 %), con la configuración congelada antes de grabar la prueba.
+- **Campo** (abril a octubre de 2027): episodios naturalistas N1 a N3 en *Ciclos CIE* (construcción, intervención y evaluación), dos obligatorios y hasta dos más.
+- **Puertas** (rombos negros): los cuatro registros fechados en OSF, cada uno antes de su etapa.
+- **Hipótesis:** HE1a, eficacia técnica del reconocimiento y la extracción en el corpus controlado; HE3, transferencia a un dominio técnico nuevo sin rediseño; HE1b, fichas que el experto valida sin corrección sustancial; HE2, menor costo de documentar que a mano. VD1a a VD3 son sus variables.
+- **Siglas:** el *pipeline* tiene cuatro etapas: captura (E0), transcripción (E1), extracción y validación (E2) y consulta (E3). OD es el objetivo de diseño, y PD6 («costo marginal cercano a cero») es uno de los ocho principios de diseño del *framework* (PD1 a PD8).
 
 Las hipótesis y las reglas de decisión están en la tesis y se registrarán en OSF antes de medir. Este repositorio no contiene todavía datos ni código del estudio.
 
@@ -79,6 +91,16 @@ Lo que no se regenera aquí, y por qué: la búsqueda, la deduplicación y la ho
 
 **Procedencia.** Cada archivo de `rsl/`, `src/` y `scripts/` es una copia del repositorio de la investigación, que no es público: literal (409 archivos), saneada (230: solo se sustituyó el prefijo de las rutas locales del equipo), derivada (1) o modificada (1). `procedencia/PROCEDENCIA.csv` da su origen, el commit y las huellas SHA-256. Los archivos de texto van con fin de línea LF en todos los sistemas (`.gitattributes`).
 
+## Ética y gobierno de datos
+
+- **Revisión sistemática:** analiza estudios ya publicados; no tiene participantes ni datos personales.
+- **Consentimiento informado:** nadie se graba sin un consentimiento firmado antes de la primera grabación, separado por voz, video e imagen. Reconoce el derecho a retirarse sin consecuencias; los datos de quien se retira salen de los análisis posteriores.
+- **Errores sembrados:** se advierte al experto de que algunas fichas llevan errores introducidos a propósito para comprobar su revisión, y se le revelan al cierre.
+- **Anonimato:** el caso no se identifica (ni empresa, ni personas, ni localidad o población). Los datos personales se guardan fuera de cualquier repositorio y nunca se publican (Ley N.º 29733 y su reglamento, Decreto Supremo N.º 016-2024-JUS).
+- **Cómputo:** los experimentos del núcleo usan GPU en la nube solo con datos del investigador; los datos del experto no salen del equipo local.
+- **Alcance:** el *framework* apoya la documentación del oficio; no sustituye el juicio del experto, que valida cada ficha.
+- **Retiro de contenido:** si cree que algún archivo permite identificar a una persona o vulnera un derecho, abra un *issue* y se retirará.
+
 ## Disponibilidad de datos
 
 - **Revisión sistemática:** todos sus datos, materiales y *scripts* están en este repositorio, salvo los textos completos de los estudios (derechos de autor; se da el DOI y la huella SHA-256 de cada PDF), las exportaciones originales de las bases y la hoja de cribado del primer revisor en título y resumen (reproducen resúmenes de terceros) y las hojas de cribado de ese revisor (decisión del autor; sus decisiones constan en el libro de búsqueda). El registro y el protocolo están en OSF: https://doi.org/10.17605/OSF.IO/USF8A. Depósito con DOI de este repositorio: pendiente.
@@ -101,7 +123,21 @@ En la revisión sistemática, un modelo de IA actuó como segundo revisor en el 
 
 Use los metadatos de [`CITATION.cff`](CITATION.cff) (en GitHub, botón «Cite this repository»). Cuando el repositorio tenga DOI, se indicará aquí.
 
-> Cuadros Ramos, K. J. (2026). *Captura de conocimiento tácito con modelos generativos multimodales en microempresas manufactureras: materiales abiertos y reproducibles de una tesis de maestría* (Versión 0.1.1) [Conjunto de datos y software]. Universidad Nacional Mayor de San Marcos.
+> Cuadros Ramos, K. J. (2026). *Captura de conocimiento tácito con modelos generativos multimodales en microempresas manufactureras: materiales abiertos y reproducibles de una tesis de maestría* (Versión 0.1.2) [Conjunto de datos y software]. Universidad Nacional Mayor de San Marcos. https://github.com/jnrcuadrosr/tesis-conocimiento-tacito-ia-multimodal-mype
+
+```bibtex
+@misc{cuadrosramos2026captura,
+  author       = {Cuadros Ramos, Kent Jhunior},
+  title        = {Captura de conocimiento tácito con modelos generativos multimodales
+                  en microempresas manufactureras: materiales abiertos y
+                  reproducibles de una tesis de maestría},
+  year         = {2026},
+  version      = {0.1.2},
+  publisher    = {GitHub},
+  url          = {https://github.com/jnrcuadrosr/tesis-conocimiento-tacito-ia-multimodal-mype},
+  note         = {Conjunto de datos y software. Universidad Nacional Mayor de San Marcos}
+}
+```
 
 Para la revisión sistemática, cite además su registro en OSF: https://doi.org/10.17605/OSF.IO/USF8A.
 
