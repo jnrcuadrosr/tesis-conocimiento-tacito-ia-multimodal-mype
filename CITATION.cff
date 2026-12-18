@@ -1,7 +1,6 @@
 # Metadatos para citar este repositorio (Citation File Format 1.2.0).
 # PENDIENTE del autor antes del primer release (ver PENDIENTES_TESISTA.md, que no se publica):
 #   - ORCID: añadir bajo «authors» la línea  orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"  con el ORCID real.
-#   - repository-code: añadir la URL del repositorio en GitHub cuando exista.
 #   - doi: añadir el DOI que asigne Zenodo al publicar el release (no se inventa).
 #   - version y date-released: actualizarlos al publicar cada release.
 cff-version: 1.2.0
@@ -10,6 +9,7 @@ type: dataset
 title: "Captura de conocimiento tácito con modelos generativos multimodales en microempresas manufactureras: materiales abiertos y reproducibles de una tesis de maestría"
 version: 0.1.1
 date-released: "2026-12-17"
+repository-code: "https://github.com/jnrcuadrosr/tesis-conocimiento-tacito-ia-multimodal-mype"
 license:
   - MIT
   - CC-BY-4.0

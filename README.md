@@ -54,7 +54,7 @@ Las hipótesis y las reglas de decisión están en la tesis y se registrarán en
 Requiere Python 3.13 (probado con 3.13.9 en Windows 11) y git (solo para las autopruebas de los *scripts*).
 
 ```bash
-git clone <URL del repositorio>
+git clone https://github.com/jnrcuadrosr/tesis-conocimiento-tacito-ia-multimodal-mype.git
 cd <carpeta del repositorio>
 python -m venv .venv
 # Windows
