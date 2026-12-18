@@ -1,0 +1,21 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0063,F01,1,"Hongfei Ji, Peiyu Hu, and Dina EL-Zanfaly. 2025.",p. 1,hallada,1,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F02,0,,línea del registro,no aplica,,dato de la línea del registro (F02 y F04),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F03,1,"Pittsburgh, Pennsylvania, USA",p. 1,hallada,1,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F04,0,,línea del registro,no aplica,,dato de la línea del registro (F02 y F04),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F05,1,We adopt a Research through Design (RtD) process,"p. 4, sec. 3",hallada,4,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F06,1,"Ceramics, and particularly wheel-throwing, a foundational technique in ceramics","p. 2, sec. 1",hallada,2,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F07,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F08,1,The system should support the transfer of both explicit and tacit knowledge by providing structured processes for practitioners at all skill levels.,"p. 6, sec. 3.1.4",hallada,6,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F09,0,,"p. 7, sec. 3.2.2; p. 8, Fig. 6 y sec. 3.2.3",no aplica,,evidencia «Paráfrasis:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F10,1,text-based suggestions are generated using personalized prompts of different skill levels with OpenAI API,"p. 7, sec. 3.2.2; p. 8, Fig. 6",hallada,7,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F11,1,with our instructor for professional feedback using a demo video of the system,"p. 4, sec. 3.1.1-3.1.2; p. 13, sec. 4.3",hallada,4,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F12,1,using personalized prompts of different skill levels with OpenAI API,"p. 7, sec. 3.2.2; p. 8, Fig. 6",hallada,7,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F13,1,You are a tutor teaching novice artists how to make ceramics.,"p. 23, Apéndice A; pp. 11-15",hallada,23,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F14,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F15,1,While our study was conducted primarily in a controlled setting,"p. 20, sec. 6; p. 6, sec. 3.2.1",hallada,20,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F16,1,we used a modified System Usability Scale (SUS) survey with a 5-point Likert scale,"p. 10, sec. 3.3.3; p. 11",hallada,11,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F17,1,"reducing perceived difficulty from (M = 3.57, SD = 0.85) to (M = 2.36, SD = 0.93)","p. 11, sec. 3.3.3; p. 13, sec. 4.2.1 y 4.3",hallada,13,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F18,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F19,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F20,1,"While these methods revealed rich perceptions and interactions, they do not capture the effectiveness of system features or learning outcomes.","pp. 19-20, sec. 5.4",hallada,20,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e

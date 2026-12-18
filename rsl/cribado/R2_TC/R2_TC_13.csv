@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0189,Excluir,EC1,"Límite: NER con LLM extrae entidades de artículos y libros académicos sobre FDM; no captura saber de expertos u operadores, sino literatura publicada.","p. 1, resumen; p. 3, sec. 3.2; p. 7, sec. 4.4","1-9"
+R0192,Incluir,,"Límite: proyecto PERKS con prototipo de agente LLM que transfiere conocimiento procedimental (LOTO) desde grafo de conocimiento en fábrica; sin evaluación cuantitativa.","p. 1, sec. 2; p. 2-3, sec. 4.1; p. 3-5, sec. 4.2","1-5"
+R0200,Excluir,EC4,"Límite: sistema de sensores (EMG, presión, acelerómetro) para rastrear conocimiento tácito en carpintería; no usa IA ni modelos de lenguaje.","p. 3-4, sec. 3; p. 4-5, sec. 4","1-8"
+R0202,Excluir,EC1,"Sistema multiagente LLM para monitoreo de producción y generación de código sobre registros; no captura saber experto humano.","p. 9, resumen; p. 12-15, sec. 3","1-9"
+R0204,Excluir,EC1,"Compartición de datos con privacidad; LLM genera texto sintético para mejorar modelos de factibilidad; no captura conocimiento de expertos.","p. 1, resumen; p. 3, sec. 2.2; p. 5, sec. 3.1","1-6"

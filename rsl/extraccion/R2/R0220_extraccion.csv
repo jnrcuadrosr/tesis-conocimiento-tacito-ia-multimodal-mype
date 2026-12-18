@@ -1,0 +1,43 @@
+id,campo,valor,paginas,evidencia
+R0220,F01,"Ulan uulu, C.; Kulyabin, M.; Fuhrmann, I.; Joosten, J.; Martins Pacheco, N. M.; Petridis, F.; Johnson, R.; Bosch, J.; Holmström Olsson, H. How to Build AI Agents by Augmenting LLMs with Codified Human Expert Domain Knowledge? A Software Engineering Framework. CAIN'26, Rio de Janeiro (arXiv:2601.15153v1)","p. 1","""How to Build AI Agents by Augmenting LLMs with Codified Human Expert Domain Knowledge?"""
+R0220,F02,2026,línea del registro,"Paráfrasis: el PDF (p. 1) muestra «CAIN'26» y «© 2026»; coincide con el registro."
+R0220,F03,Alemania,"p. 1, afiliaciones","""Munich, Germany"""
+R0220,F04,Ponencia,línea del registro,"Paráfrasis: el PDF (pp. 1-2) se identifica como CAIN'26, April 15–17, 2026, Rio de Janeiro (versión arXiv); coincide con el registro."
+R0220,F05,Ciencia del diseño,"p. 2, sec. 3.1","""Case study methodology was employed to investigate knowledge codification through a systematic four-step research process."""
+R0220,F06,Software de ingeniería (visualización de datos de simulación),"p. 1, sec. 1","""We illustrate this through Simulation Analysis software, a design space exploration platform that optimizes parameters"""
+R0220,F07,Grande,"p. 10, sec. 8.0.2","""The single-company case study within a large technology organization limits generalizability"""
+R0220,F08,Tácito ; Procedimental ; Experto o de dominio,"p. 1, Abstract; p. 4, sec. 4.4.1","""capturing human domain knowledge and codifying tacit expert knowledge into AI agents"""
+R0220,F09,Voz ; Texto,"p. 2-3, sec. 3.1.1; p. 5, sec. 5.1","Límite: el conocimiento se capta en entrevistas grabadas y transcritas por los autores (el sistema no procesa voz) y con documentación técnica en el RAG. ""The interviews were screen-recorded with participant consent and subsequently transcribed for analysis."""
+R0220,F10,"Modelo de lenguaje (GPT-4o, GPT 4.1, generativo) ; Otro: RAG y clasificador de solicitudes con reglas codificadas","p. 5, Fig. 2, sec. 5.1","Paráfrasis: la Fig. 2 nombra «Language model GPT-4o, GPT 4.1» con clasificador, RAG y ejecución de reglas codificadas; el LLM genera código Python de visualización."
+R0220,F11,"Sí: un experto en visualización de datos (20 años de experiencia) y 12 evaluadores puntuaron las visualizaciones y el código generados por el agente","p. 3, sec. 3.1.4; p. 5, sec. 6.1; pp. 7-8, sec. 6.2.3","Límite: los expertos evalúan la salida del agente, no las reglas codificadas. ""The expert evaluated both analytical insight and visual effectiveness based on their professional expertise."""
+R0220,F12,NI,buscado en pp. 1-10,Ausencia: no dice si el sistema funciona sin conexión ni si depende de la nube o de una API.
+R0220,F13,NI,buscado en pp. 1-10,"Ausencia: no declara el idioma del conocimiento capturado. Límite: ejemplos en inglés (consultas de usuario, pp. 5-6)."
+R0220,F14,No,buscado en pp. 1-10,Ausencia: no trata el ruido acústico.
+R0220,F15,Artificial,"p. 5, sec. 6.1; p. 7, sec. 6.2.1-6.2.3","Límite: escenarios definidos por los investigadores con datos de simulación de la empresa del caso, no uso en el trabajo diario. ""We present scenarios where non-expert users generate insightful plots from their Simulation Analysis software simulation data."""
+R0220,F16,Code Validity ; Code Correctness ; Output Quality,"p. 7, sec. 6.2; p. 8, sec. 6.2.4, Tablas 1-2","Paráfrasis: las Tablas 1 y 2 informan media, SD y moda de Code Validity, Code Correctness y Output Quality por escenario (12 evaluadores humanos y Claude 4.5 Sonnet)."
+R0220,F17,"Output Quality (escala 0-3): media 2.60 del agente frente a 0.85 de la línea base LLM+RAG («206% improvement»); moda = 3 en todos los escenarios frente a moda = 0 en 4/5. Code Validity equivalente en ambos (1.00). El evaluador Claude 4.5 Sonnet coincidió en general con la moda humana.","p. 1, Abstract; p. 8, Tablas 1-2; p. 9, sec. 6.3","""achieved 206% higher Output Quality (mean: 2.60 vs. 0.85), with Mode = 3 across all scenarios"""
+R0220,F18,No,buscado en pp. 1-10,Ausencia: no mide el costo ni el esfuerzo de capturar o documentar el conocimiento; solo describe que cada entrevista duró unos 60-90 minutos (p. 2).
+R0220,F19,"Sí: un experto en visualización evaluó las visualizaciones que un ingeniero no experto de la empresa (1 año de experiencia) generó con el agente mediante consultas simples","p. 3, sec. 3.1.4; p. 5, sec. 6.1","Límite: se mide la calidad de lo que produce el no experto con el agente, no su aprendizaje. ""This evaluation component assessed whether our system could enable non-experts to generate expert-level visualizations."""
+R0220,F20,"Conocimiento de solo dos expertos de una organización (posible sesgo de selección); la eficacia visual depende del juicio experto; validación solo en contextos de optimización basada en simulación; estudio de una sola empresa grande, lo que limita la generalización.","p. 10, sec. 8","""Our framework development relied on knowledge from two experts within a single organization"""
+R0220,M02,D,"p. 3, sec. 3.1.1","Límite: el habla de las entrevistas se graba y transcribe para extraer reglas, pero la evaluación no usa voz. ""The interviews were screen-recorded with participant consent and subsequently transcribed for analysis."""
+R0220,M03,N,buscado en pp. 1-10,Ausencia: no se capturan ni procesan imágenes o video como entrada; las imágenes son gráficos de salida.
+R0220,M04,D,"p. 3, sec. 3.1.1; p. 5, sec. 5.1","Límite: el LLM genera código de visualización que aplica reglas que los autores codificaron a mano; la salida evaluada no es el conocimiento estructurado. ""Rather than requiring interpretive analysis, the experts articulated clear, actionable rules that could be directly implemented."""
+R0220,M05,E,"p. 9, sec. 6.3; p. 8, Tablas 1-2","""Expert assessments confirmed framework-codified principles translate into observable characteristics."""
+R0220,M06,N,buscado en pp. 1-10,Ausencia: no trata el ruido industrial.
+R0220,M07,N,buscado en pp. 1-10,Ausencia: no trata el idioma; los ejemplos están en inglés.
+R0220,M08,N,buscado en pp. 1-10,Ausencia: la evaluación se hace en una organización grande; no hay micro ni pequeña empresa.
+R0220,M09,N,buscado en pp. 1-10,Ausencia: no trata la conectividad limitada ni el despliegue sin conexión.
+R0220,M10,N,buscado en pp. 1-10,Ausencia: no mide el costo ni el esfuerzo de documentar o capturar el conocimiento.
+R0220,M11,E,"p. 3, sec. 3.1.4; p. 5, sec. 6.1","Límite: la transferencia se mide por la calidad de lo que produce un no experto con el agente. ""This evaluation component assessed whether our system could enable non-experts to generate expert-level visualizations."""
+R0220,M12,D,"p. 3, sec. 3.1.4","Límite: un empleado no experto de la empresa usó el agente, pero en escenarios de evaluación definidos por los investigadores. ""We recruited a non-expert user from within the case company"""
+R0220,Q01,1,"p. 7, sec. 6.2.3; p. 8, Tablas 1-2","""12 evaluators with diverse technical backgrounds"""
+R0220,Q02,1,"pp. 1-2, sec. 1","""This paper addresses the research question (RQ)"""
+R0220,Q03,1,"p. 2, sec. 3; p. 3, sec. 3.1.4","""This research was conducted at Siemens, focusing on their Simulation Analysis software."""
+R0220,Q04,1,"p. 3, sec. 3.1.1","""Using two experts is methodologically appropriate for this study"""
+R0220,Q05,0,"buscado en pp. 2-3, 7-8",Ausencia: no explica cómo ni por qué se seleccionaron los 12 evaluadores ni el usuario no experto; solo describe sus perfiles.
+R0220,Q06,1,"p. 5, sec. 6; p. 7, sec. 6.2.2","Comparador: modelo o sistema base. Línea base LLM+RAG con la misma consulta del usuario en los mismos escenarios. ""we evaluated our agent approach against LLM+RAG (augmented with code examples)."""
+R0220,Q07,1,"p. 8, sec. 6.2.4","""Generated scripts were evaluated for syntactic correctness using binary scoring (0 = invalid, 1 = valid)."""
+R0220,Q08,1,"p. 8, sec. 6.2.5, Tablas 1-2; p. 9","Límite: solo estadística descriptiva (media, SD, moda) sin pruebas de contraste. Paráfrasis: las Tablas 1 y 2 dan media, SD y moda por escenario y métrica, comentadas script por script."
+R0220,Q09,1,"p. 3, sec. 3.1.4; p. 8, sec. 6.2.3","Límite: la medida se dirige al sesgo de los evaluadores; el papel del primer autor como empleado no se examina críticamente. ""supplemented by an AI assessor (Claude 4.5 Sonnet) to enhance evaluation robustness and reduce potential bias."""
+R0220,Q10,1,"p. 10, sec. 7","""Our agent achieved 206% improvement in output quality (mean: 2.60 versus 0.85) across five scenarios"""
+R0220,Q11,1,"p. 10, sec. 7 y 8.1","""Future research should address these limitations through"""

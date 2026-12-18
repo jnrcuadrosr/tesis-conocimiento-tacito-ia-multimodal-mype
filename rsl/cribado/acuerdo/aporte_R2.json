@@ -1,0 +1,282 @@
+{
+  "naturaleza": "Cuentas descriptivas pedidas por la auditoría (RS-F8-03, RS-F8-05) y por G5 (JC-13b); no es un análisis registrado.",
+  "script": "01_SEMINARIO_CURSO/03_LABORATORIOS_PROPIOS/fuente/lab06/analisis/aporte_R2.py",
+  "script_sha256": "a4860fd9854ccb12d04ba334054b65c54882418bc18602db31e2290ebaa871e0",
+  "commit": "7b4c6c487c325dfa010e0947a970a8b07348c2de",
+  "entradas": {
+    "01_SEMINARIO_CURSO/03_LABORATORIOS_PROPIOS/CUADROS_JHUNIOR_Lab06_Libro_busqueda.xlsx": {
+      "sha256": "b7e587c98f99a264dd4f7caa9d85dd3faaab6a76f3b7f5bd0d19ff9525b1795f",
+      "versionado": true,
+      "sin_cambios_locales": true
+    },
+    "03_LITERATURA/05_RSL_PRISMA/texto_completo/manifiesto_TC.csv": {
+      "sha256": "23bd2942bebe391e21ce44cbdd5cf576602d4041a3e16c18b96676727de35338",
+      "versionado": true,
+      "sin_cambios_locales": true
+    },
+    "03_LITERATURA/05_RSL_PRISMA/cribado/acuerdo/EC5_evidencia_20261203.md": {
+      "sha256": "ff332c3686c32ee5cd1ce29018fc06bd5ccf0ecde184e1e05e357126f423e519",
+      "versionado": true,
+      "sin_cambios_locales": true
+    },
+    "03_LITERATURA/05_RSL_PRISMA/cribado/R2_TC/R2_TC_verificacion_final.csv": {
+      "sha256": "e9210a463cc1ebfdab112dd8f8441f29ecf7e02fa3270d85269661eaec822ea2",
+      "versionado": true,
+      "sin_cambios_locales": true
+    },
+    "03_LITERATURA/05_RSL_PRISMA/cribado/CUADROS_JHUNIOR_Verificacion_TC_R1_final.xlsx": {
+      "sha256": "915cfbf45c997c86577d6d3053116a89bc39ebf0633b3946447c1a81d6a5cd0f",
+      "versionado": true,
+      "sin_cambios_locales": true
+    },
+    "03_LITERATURA/05_RSL_PRISMA/cribado/acuerdo/verificacion_TC_R1_20261203.md": {
+      "sha256": "cb95bf1ff57f3169105aba3bdbe969e676ce176db4043b0729fa8e2442e27d7d",
+      "versionado": true,
+      "sin_cambios_locales": true
+    }
+  },
+  "tamanos": {
+    "buscados": 161,
+    "evaluados": 80,
+    "incluidos": 20,
+    "no_recuperados": 81,
+    "verificados_R1": 70
+  },
+  "a_solo_R2": {
+    "definicion": "R1 Excluir y R2 Incluir o Dudoso en título y resumen",
+    "buscados": {
+      "n": 53,
+      "ids": [
+        "R0008",
+        "R0013",
+        "R0016",
+        "R0031",
+        "R0032",
+        "R0043",
+        "R0044",
+        "R0047",
+        "R0050",
+        "R0051",
+        "R0055",
+        "R0077",
+        "R0078",
+        "R0092",
+        "R0100",
+        "R0102",
+        "R0108",
+        "R0112",
+        "R0123",
+        "R0126",
+        "R0133",
+        "R0134",
+        "R0156",
+        "R0157",
+        "R0159",
+        "R0166",
+        "R0167",
+        "R0173",
+        "R0175",
+        "R0179",
+        "R0180",
+        "R0183",
+        "R0188",
+        "R0200",
+        "R0202",
+        "R0214",
+        "R0223",
+        "R0255",
+        "R0270",
+        "R0277",
+        "R0290",
+        "R0291",
+        "R0299",
+        "R0301",
+        "R0305",
+        "R0318",
+        "R0334",
+        "R0338",
+        "R0350",
+        "R0358",
+        "R0375",
+        "R0390",
+        "R0406"
+      ]
+    },
+    "evaluados": {
+      "n": 23,
+      "ids": [
+        "R0013",
+        "R0016",
+        "R0047",
+        "R0055",
+        "R0102",
+        "R0112",
+        "R0133",
+        "R0134",
+        "R0157",
+        "R0166",
+        "R0167",
+        "R0180",
+        "R0183",
+        "R0200",
+        "R0202",
+        "R0214",
+        "R0223",
+        "R0255",
+        "R0301",
+        "R0305",
+        "R0358",
+        "R0375",
+        "R0390"
+      ]
+    },
+    "incluidos": {
+      "n": 5,
+      "ids": [
+        "R0134",
+        "R0180",
+        "R0183",
+        "R0214",
+        "R0358"
+      ]
+    },
+    "no_recuperados": {
+      "n": 30,
+      "ids": [
+        "R0008",
+        "R0031",
+        "R0032",
+        "R0043",
+        "R0044",
+        "R0050",
+        "R0051",
+        "R0077",
+        "R0078",
+        "R0092",
+        "R0100",
+        "R0108",
+        "R0123",
+        "R0126",
+        "R0156",
+        "R0159",
+        "R0173",
+        "R0175",
+        "R0179",
+        "R0188",
+        "R0270",
+        "R0277",
+        "R0290",
+        "R0291",
+        "R0299",
+        "R0318",
+        "R0334",
+        "R0338",
+        "R0350",
+        "R0406"
+      ]
+    }
+  },
+  "b_ambos_Incluir_TR": {
+    "no_recuperados": {
+      "n": 11,
+      "ids": [
+        "R0021",
+        "R0039",
+        "R0046",
+        "R0070",
+        "R0085",
+        "R0089",
+        "R0099",
+        "R0116",
+        "R0196",
+        "R0271",
+        "R0272"
+      ]
+    },
+    "evaluados": {
+      "n": 14,
+      "ids": [
+        "R0009",
+        "R0027",
+        "R0028",
+        "R0042",
+        "R0052",
+        "R0105",
+        "R0132",
+        "R0152",
+        "R0217",
+        "R0220",
+        "R0228",
+        "R0231",
+        "R0250",
+        "R0458"
+      ]
+    },
+    "evaluados_e_incluidos": {
+      "n": 11,
+      "ids": [
+        "R0009",
+        "R0027",
+        "R0052",
+        "R0105",
+        "R0132",
+        "R0152",
+        "R0217",
+        "R0220",
+        "R0228",
+        "R0231",
+        "R0458"
+      ]
+    }
+  },
+  "c_limite_R2": {
+    "definicion": "decisión de R2 Excluir con motivo que empieza por «Límite», entre los 70 verificados por R1",
+    "n": 30,
+    "ids": [
+      "R0006",
+      "R0010",
+      "R0013",
+      "R0020",
+      "R0028",
+      "R0040",
+      "R0042",
+      "R0053",
+      "R0064",
+      "R0101",
+      "R0112",
+      "R0114",
+      "R0127",
+      "R0133",
+      "R0148",
+      "R0166",
+      "R0167",
+      "R0189",
+      "R0200",
+      "R0220",
+      "R0255",
+      "R0305",
+      "R0361",
+      "R0362",
+      "R0366",
+      "R0375",
+      "R0383",
+      "R0390",
+      "R0407",
+      "R0424"
+    ],
+    "filas_R2_problema_pdf_fuera_de_los_70": [
+      "R0196"
+    ],
+    "R1_cambio_a_Incluir": [
+      "R0220"
+    ],
+    "R1_confirmo_exclusion": 29,
+    "excluidas_con_otro_codigo": [
+      {
+        "id": "R0424",
+        "R2": "EC2",
+        "final": "EC1"
+      }
+    ]
+  }
+}

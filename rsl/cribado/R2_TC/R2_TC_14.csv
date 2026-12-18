@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0214,Incluir,,"Límite: GPT-4 genera grafo de conocimiento FMEA de mantenimiento que expertos revisan y editan iterativamente; conocimiento experto reutilizable; evaluado en dos equipos industriales.","p. 1, resumen; p. 3-4, sec. 3.2 y fig. 2; p. 5-6, sec. 4","1-6"
+R0217,Incluir,,"Límite: BERT afinado sobre registros de mantenimiento para búsqueda semántica y CBR; reutiliza conocimiento tácito de técnicos; evaluado en minería y aviación.","p. 3 (PDF), resumen; p. 9-10 (art.), sec. 3.2; p. 24 (art.), sec. 5","1-27"
+R0223,Excluir,EC1,"LLM con RAG genera instrucciones de ensamblaje en lenguaje controlado desde modelos PPR y CAD; no capta conocimiento de expertos u operarios.","p. 680-681, sec. 4 y 4.1; p. 685, sec. 6","1-11"
+R0243,Excluir,EC1,"Propuesta doctoral de percepción multimodal para monitoreo de viñedos con sensores y visión; no trata captura de conocimiento experto; sin resultados.","p. 1, resumen; p. 5-6, sec. 3-4; p. 9, sec. 7","1-13"
+R0246,Excluir,EC4,"Conocimiento tácito artesanal captado por observación etnográfica, video y entrevistas, autorado manualmente en grafo CIDOC-CRM; sin habla, modelos de lenguaje ni IA generativa.","p. 8, sec. 3.1.1; p. 24-25, sec. 4.1; p. 38-39, sec. 6","1-41"

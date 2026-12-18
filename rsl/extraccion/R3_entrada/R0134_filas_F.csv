@@ -1,0 +1,21 @@
+id,campo,valor,paginas,evidencia
+R0134,F01,"Holvoet, L.; van Bekkum, M.; de Vries, A. An Approach to Automated Instruction Generation with Grounding Using LLMs and RAG. En K. Alexopoulos et al. (Eds.), ESAIM 2024, LNME, pp. 224–233, 2025.",p. 1,"Paráfrasis: título, autores y línea de la fuente en la cabecera y el pie de la p. 1."
+R0134,F02,2025,línea del registro,"Paráfrasis: el PDF muestra «© The Author(s) 2025» y «LNME, pp. 224–233, 2025» (p. 1); coincide."
+R0134,F03,Países Bajos,p. 1,"""TNO, Anna van Buerenplein 1, 2595 DA The Hague, The Netherlands"""
+R0134,F04,Ponencia,línea del registro,"Paráfrasis: el PDF (p. 1) lo sitúa en las actas ESAIM 2024, LNME; coincide."
+R0134,F05,Ciencia del diseño,"p. 3, sec. 3.1; p. 5, sec. 4","""we propose a pipeline that uses structured data (i.e. an ontology) as external knowledge"" (p. 3); los autores llaman «Experiment» a su evaluación (sec. 4, p. 5)."
+R0134,F06,manufactura (ensamblaje),"p. 5, sec. 4.1","""using the TurtleBot Burger Robot [26] assembly instructions as our dataset"""
+R0134,F07,No aplica,buscado en pp. 1-8,Ausencia: no hay empresa en el caso; los datos son instrucciones de ensamblaje del TurtleBot escritas por los autores (p. 5).
+R0134,F08,Procedimental,"p. 2, sec. 1","""we apply an LLM to generate step-by-step instructions from unstructured instruction text"""
+R0134,F09,Texto,"p. 5, sec. 4.1","""The input data was created by writing an unstructured text that contains assembly instructions"""
+R0134,F10,"Modelo de lenguaje (Xwin-LM, ajustado sobre Llama2, cuantizado, generativo) ; Otro: recuperación aumentada (RAG) invertida con base de datos vectorial (Pinecone) y modelo sentence transformer para los embeddings ; Otro: ontología del proceso de ensamblaje","p. 3, sec. 3.1; p. 5, sec. 4.1","""model based on Llama2 [27], called Xwin-LM [28]. To minimize memory consumption and inference time, a quantized [29] version of this model was used"" (p. 5). Paráfrasis: Pinecone y sentence transformer (p. 5); ontología y RAG invertido (pp. 3-4)."
+R0134,F11,No,buscado en pp. 1-8,"Ausencia: ningún experto revisa, corrige ni aprueba la salida; la evaluación con evaluadores humanos se propone como trabajo futuro (p. 8)."
+R0134,F12,Sí,"p. 5, sec. 4.1","Límite: solo se afirma para el modelo de lenguaje; no se dice si la base vectorial funciona sin conexión. ""because it would allow the model to be run locally and it would not put any private company data at risk"""
+R0134,F13,NI,buscado en pp. 1-8,"Ausencia: el estudio no declara el idioma del conocimiento capturado. Límite: ejemplos en inglés (Fig. 4, p. 7)."
+R0134,F14,No,buscado en pp. 1-8,Ausencia: no se trata el ruido acústico; la entrada es texto escrito.
+R0134,F15,Artificial,"p. 5, sec. 4.1","""we have created an example implementation using the TurtleBot Burger Robot [26] assembly instructions as our dataset"""
+R0134,F16,"Otro: ninguna métrica cuantitativa; observación cualitativa de las salidas (concisión, formato por pasos, alucinaciones)","p. 6, sec. 4.2","Límite: no se definen métricas. ""After the experiments, it was observed that:"""
+R0134,F17,"Los autores afirman, sin cifras, que el modelo genera instrucciones concisas por pasos, que la ontología permite aumentar la salida respecto de consultar el LLM sin fuente externa, que invertir el RAG funcionó bien y que el LLM sigue alucinando al llegar al límite de tokens; un ejemplo one-shot mejoró el formato, más ejemplos o ajustar parámetros no.","pp. 6-7, sec. 4.2","""Inverting the traditional RAG structure proved to work well."" (p. 6)"
+R0134,F18,No,buscado en pp. 1-8,Ausencia: no se mide el costo ni el esfuerzo de documentar; solo se afirma el «one-off cost» de crear la ontología (p. 7).
+R0134,F19,No,buscado en pp. 1-8,Ausencia: no se mide la transferencia a otras personas.
+R0134,F20,"Las alucinaciones persisten (modelo cuantizado de 13B); la ontología se crea e inserta a mano; no se pudo probar otro LLM por falta de tiempo; la configuración es limitada (una sola tarea de ensamblaje, demostración a pequeña escala) y falta evaluar la calidad con evaluadores humanos.","pp. 6-8, sec. 4.2 y 5","""Our current, limited setup is therefor a first step towards a more elaborate investigation of our approach"" (p. 8)"

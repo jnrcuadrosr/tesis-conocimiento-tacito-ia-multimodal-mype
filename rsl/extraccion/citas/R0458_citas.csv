@@ -1,0 +1,90 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0458,F01,1,Arvind Badrinarayanan,p. 1,hallada,1,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F03,1,"Spire Integrated Solutions, USA",p. 1,hallada,1,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F05,1,This article has proposed and evaluated a generative AI-powered knowledge management framework (GKMS) for manufacturing small and medium enterprises,"p. 9, sec. 8",hallada,9,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F06,1,a manufacturing SME specializing in precision equipment for the healthcare and life sciences sector,"p. 7, sec. 6",hallada,7,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F07,1,a manufacturing SME specializing in precision equipment for the healthcare and life sciences sector,"p. 7, sec. 6",hallada,7,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F08,1,largely undocumented—residing in the cognitive and procedural memory of individual workers rather than in systematized organizational records,"p. 3, sec. 2",hallada,3,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F09,1,"Raw inputs are preprocessed through optical character recognition (OCR) for scanned documents and drawings, natural language normalization for operator interview transcripts","p. 5, sec. 4; p. 4, sec. 4",hallada,5,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F10,0,,"p. 6, Tabla 2",no aplica,,evidencia «Paráfrasis:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F11,1,"all ingested content passes through a human validation step performed by a designated subject matter expert (SME) owner within the organization, who verifies factual accuracy","p. 5, sec. 4",hallada,5,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F12,1,a fine-tuned open-source model,"p. 7, sec. 5",hallada en otra página (5),5,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F12,2,"vector database configuration, LLM API integration, confidence scoring calibration","p. 7, sec. 5",hallada,7,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F13,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F14,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F15,1,User adoption reached 87% of active field technicians within eight weeks,"p. 8, sec. 6",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F16,1,the system achieved measurable performance improvements across all three primary key performance indicators (KPIs),"p. 8, sec. 6",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F17,1,The FTF rate recovered from 61% to 79%,"p. 8, sec. 6; p. 4, sec. 3",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F18,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F19,1,"Technician onboarding time for new service staff, previously requiring twelve weeks of supervised field training, was reduced to seven weeks","p. 8, sec. 6",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F20,1,longitudinal evaluation of GKMS performance across multi-year deployment cycles—beyond the short-term KPI improvements documented in early deployments—would establish the framework's durability,"p. 9, sec. 8; pp. 8-9, sec. 7",hallada,9,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M02,1,verbal operator instructions captured through audio or video recording,"p. 4, sec. 4",hallada,4,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M03,1,process walk-throughs with concurrent video documentation,"p. 7, sec. 5",hallada,7,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M04,1,"The Training Assistant module generates role-specific, interactive training content from the knowledge base","p. 5, sec. 4",hallada,5,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M05,1,the confidence scoring threshold was set at 0.75 to ensure that responses below that threshold were flagged for expert review,"p. 8, sec. 6",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M07,1,adaptation of the framework for multilingual manufacturing environments,"p. 9, sec. 8",hallada,9,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M08,1,in the context of a manufacturing SME specializing in precision equipment for the healthcare and life sciences sector,"p. 7, sec. 6",hallada,7,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M09,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M10,1,This staged approach reduces the upfront data preparation burden,"p. 6, sec. 4",hallada,6,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M11,1,"Technician onboarding time for new service staff, previously requiring twelve weeks of supervised field training, was reduced to seven weeks","p. 8, sec. 6",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,M12,1,User adoption reached 87% of active field technicians within eight weeks,"p. 8, sec. 6",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q01,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q02,1,This gap motivates the present article. The primary contributions of this work are (1) a GenAI-powered knowledge management framework tailored to manufacturing SME contexts,"p. 2, sec. 1",hallada,2,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q03,1,several senior field service technicians departed within a compressed timeframe due to retirement and career transitions,"p. 7, sec. 6",hallada,7,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q04,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q05,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q07,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q08,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q09,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q10,1,validating,"p. 9, sec. 8",hallada,9,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q10,2,Case evidence from a manufacturing SME deployment demonstrates measurable improvements across all three primary KPIs,"p. 9, sec. 8",hallada,9,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,Q11,1,Future research should explore three productive extension directions.,"p. 9, sec. 8",hallada,9,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R3_ciego,R0458,M02,1,and verbal operator instructions captured through audio or video recording.,4,hallada,4,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M03,1,Computer vision-based quality assurance integration would allow the system to ingest visual inspection imagery,9,hallada,9,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M04,1,the system achieved measurable performance improvements across all three primary key performance indicators (KPIs).,8,hallada,8,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M05,1,"Critically, all ingested content passes through a human validation step performed by a designated subject matter expert (SME) owner",5,hallada,5,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M07,1,"Second, adaptation of the framework for multilingual manufacturing environments, where knowledge elicitation and delivery must bridge language barriers",9,hallada,9,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M08,1,a manufacturing SME specializing in precision equipment for the healthcare and life sciences sector,7,hallada,7,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M09,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M10,1,The total implementation timeline of twenty weeks and the modular deployment sequence,8,hallada,8,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M11,1,"Technician onboarding time for new service staff, previously requiring twelve weeks of supervised field training, was reduced to seven weeks",8,hallada,8,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M11,2,representativo,8,no aplica,,"término entre comillas latinas (1–2 palabras) no hallado: se trata como comentario, no como cita",fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,M12,1,User adoption reached 87% of active field technicians within eight weeks,8,hallada,8,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q01,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q02,1,This gap motivates the present article. The primary contributions of this work are (1) a GenAI-powered knowledge management framework tailored to manufacturing SME contexts,2,hallada,2,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q03,1,a manufacturing SME specializing in precision equipment for the healthcare and life sciences sector,7,hallada,7,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q04,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q05,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q07,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q08,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q09,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q10,1,These outcomes validate the core design premises of the GKMS framework,8,hallada,8,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_ciego,R0458,Q11,1,Future research should explore three productive extension directions.,9,hallada,9,sin página en paginas,fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c
+R3_verificacion,R0458,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F09,1,verbal operator instructions captured through audio or video recording,"p. 4, sec. 4; p. 7, sec. 5",hallada,4,,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+R3_verificacion,R0458,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,e374df818cbf8c4a4cd7ffd30980a2ba076c662c09ce66d11e7b122addbc6966
+adjudicacion,R0458,F09,1,verbal operator instructions captured through audio or video recording,"p. 4, sec. 4; p. 5, sec. 4; p. 7, sec. 5",hallada,4,,40953cecc9d6bfdf5c171be0ba6ad2c96199f13685e311d0b3f8f17eb6b48cfa
+adjudicacion,R0458,F09,2,process walk-throughs with concurrent video documentation,"p. 4, sec. 4; p. 5, sec. 4; p. 7, sec. 5",hallada,7,,40953cecc9d6bfdf5c171be0ba6ad2c96199f13685e311d0b3f8f17eb6b48cfa

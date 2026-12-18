@@ -1,0 +1,1083 @@
+cuadro,fila,columna,valor
+flujo_por_grupo,Registros únicos cribados por título y resumen,2016–2021,47
+flujo_por_grupo,Registros únicos cribados por título y resumen,2022–2026,410
+flujo_por_grupo,Registros únicos cribados por título y resumen,Total,457
+flujo_por_grupo,Buscados en texto completo,2016–2021,9
+flujo_por_grupo,Buscados en texto completo,2022–2026,152
+flujo_por_grupo,Buscados en texto completo,Total,161
+flujo_por_grupo,Texto completo obtenido y evaluado,2016–2021,5
+flujo_por_grupo,Texto completo obtenido y evaluado,2022–2026,75
+flujo_por_grupo,Texto completo obtenido y evaluado,Total,80
+flujo_por_grupo,No recuperados (modificación 11),2016–2021,4
+flujo_por_grupo,No recuperados (modificación 11),2022–2026,77
+flujo_por_grupo,No recuperados (modificación 11),Total,81
+flujo_por_grupo,Incluidos,2016–2021,0
+flujo_por_grupo,Incluidos,2022–2026,20
+flujo_por_grupo,Incluidos,Total,20
+mapeo_anio,2024,Grupo,2022–2026
+mapeo_anio,2024,Estudios,3
+mapeo_anio,2024,%,"15,0 %"
+mapeo_anio,2025,Grupo,2022–2026
+mapeo_anio,2025,Estudios,6
+mapeo_anio,2025,%,"30,0 %"
+mapeo_anio,2026,Grupo,2022–2026
+mapeo_anio,2026,Estudios,11
+mapeo_anio,2026,%,"55,0 %"
+mapeo_anio,Total,Grupo,—
+mapeo_anio,Total,Estudios,20
+mapeo_anio,Total,%,"100,0 %"
+mapeo_tipo,Artículo,Estudios,7
+mapeo_tipo,Artículo,%,"35,0 %"
+mapeo_tipo,Ponencia,Estudios,13
+mapeo_tipo,Ponencia,%,"65,0 %"
+mapeo_tipo,Total,Estudios,20
+mapeo_tipo,Total,%,"100,0 %"
+mapeo_pais,Alemania,Estudios,5
+mapeo_pais,Alemania,%,"25,0 %"
+mapeo_pais,China,Estudios,3
+mapeo_pais,China,%,"15,0 %"
+mapeo_pais,Estados Unidos,Estudios,3
+mapeo_pais,Estados Unidos,%,"15,0 %"
+mapeo_pais,Francia,Estudios,2
+mapeo_pais,Francia,%,"10,0 %"
+mapeo_pais,No informado,Estudios,2
+mapeo_pais,No informado,%,"10,0 %"
+mapeo_pais,Austria,Estudios,1
+mapeo_pais,Austria,%,"5,0 %"
+mapeo_pais,Corea del Sur,Estudios,1
+mapeo_pais,Corea del Sur,%,"5,0 %"
+mapeo_pais,India,Estudios,1
+mapeo_pais,India,%,"5,0 %"
+mapeo_pais,Japón,Estudios,1
+mapeo_pais,Japón,%,"5,0 %"
+mapeo_pais,Países Bajos,Estudios,1
+mapeo_pais,Países Bajos,%,"5,0 %"
+mapeo_pais,Total,Estudios,20
+mapeo_pais,Total,%,"100,0 %"
+mapeo_diseno,Ciencia del diseño,Estudios,18
+mapeo_diseno,Ciencia del diseño,%,"90,0 %"
+mapeo_diseno,Otro,Estudios,2
+mapeo_diseno,Otro,%,"10,0 %"
+mapeo_diseno,Total,Estudios,20
+mapeo_diseno,Total,%,"100,0 %"
+mapeo_conocimiento,Tácito,Estudios,10
+mapeo_conocimiento,Tácito,%,"50,0 %"
+mapeo_conocimiento,Procedimental,Estudios,11
+mapeo_conocimiento,Procedimental,%,"55,0 %"
+mapeo_conocimiento,Experto o de dominio,Estudios,12
+mapeo_conocimiento,Experto o de dominio,%,"60,0 %"
+mapeo_conocimiento,Otro,Estudios,1
+mapeo_conocimiento,Otro,%,"5,0 %"
+mapeo_modalidades,Voz,Estudios,7
+mapeo_modalidades,Voz,%,"35,0 %"
+mapeo_modalidades,Texto,Estudios,17
+mapeo_modalidades,Texto,%,"85,0 %"
+mapeo_modalidades,Imagen,Estudios,4
+mapeo_modalidades,Imagen,%,"20,0 %"
+mapeo_modalidades,Video,Estudios,5
+mapeo_modalidades,Video,%,"25,0 %"
+mapeo_modalidades,"Otro (sensores, gestos, trazas u otros)",Estudios,5
+mapeo_modalidades,"Otro (sensores, gestos, trazas u otros)",%,"25,0 %"
+mapeo_tecnicas,Reconocimiento de voz,Estudios,5
+mapeo_tecnicas,Reconocimiento de voz,%,"25,0 %"
+mapeo_tecnicas,Modelo de lenguaje,Estudios,19
+mapeo_tecnicas,Modelo de lenguaje,%,"95,0 %"
+mapeo_tecnicas,Modelo de visión y lenguaje,Estudios,1
+mapeo_tecnicas,Modelo de visión y lenguaje,%,"5,0 %"
+mapeo_tecnicas,Algún modelo marcado «generativo»,Estudios,18
+mapeo_tecnicas,Algún modelo marcado «generativo»,%,"90,0 %"
+mapeo_entorno,Artificial,Estudios,16
+mapeo_entorno,Artificial,%,"80,0 %"
+mapeo_entorno,Naturalista,Estudios,1
+mapeo_entorno,Naturalista,%,"5,0 %"
+mapeo_entorno,Ambos,Estudios,1
+mapeo_entorno,Ambos,%,"5,0 %"
+mapeo_entorno,Sin evaluación,Estudios,2
+mapeo_entorno,Sin evaluación,%,"10,0 %"
+mapeo_entorno,Total,Estudios,20
+mapeo_entorno,Total,%,"100,0 %"
+mapeo_tamano,No aplica,Estudios,9
+mapeo_tamano,No aplica,%,"45,0 %"
+mapeo_tamano,No informado,Estudios,7
+mapeo_tamano,No informado,%,"35,0 %"
+mapeo_tamano,Grande,Estudios,2
+mapeo_tamano,Grande,%,"10,0 %"
+mapeo_tamano,PYME sin distinguir,Estudios,1
+mapeo_tamano,PYME sin distinguir,%,"5,0 %"
+mapeo_tamano,Varias (14 empresas descritas solo por número de empleados),Estudios,1
+mapeo_tamano,Varias (14 empresas descritas solo por número de empleados),%,"5,0 %"
+mapeo_tamano,Total,Estudios,20
+mapeo_tamano,Total,%,"100,0 %"
+mapeo_otros,F12 Funcionamiento sin conexión,Valores (estudios),Sí 4 · No 6 · NI 10
+mapeo_otros,F14 Ruido,Valores (estudios),Evaluado 0 · Considerado 0 · No 20
+mapeo_otros,F18 Costo o esfuerzo de documentar medido,Valores (estudios),Sí 1 · No 19
+mapeo_otros,F19 Transferencia medida,Valores (estudios),Sí 3 · No 17
+matriz,Fernandez et al. (2024) [R0228],M01 Tipo de conocimiento,Procedimental ; Experto o de dominio
+matriz,Fernandez et al. (2024) [R0228],M02 Voz,E†
+matriz,Fernandez et al. (2024) [R0228],M03 Imagen o video,N
+matriz,Fernandez et al. (2024) [R0228],M04 IA generativa,D†
+matriz,Fernandez et al. (2024) [R0228],M05 Validación por el experto,E
+matriz,Fernandez et al. (2024) [R0228],M06 Ruido industrial,N
+matriz,Fernandez et al. (2024) [R0228],M07 Idioma distinto del inglés,E
+matriz,Fernandez et al. (2024) [R0228],M08 Micro o pequeña empresa,N
+matriz,Fernandez et al. (2024) [R0228],M09 Conectividad limitada,N
+matriz,Fernandez et al. (2024) [R0228],M10 Costo medido,E†
+matriz,Fernandez et al. (2024) [R0228],M11 Transferencia medida,D‡
+matriz,Fernandez et al. (2024) [R0228],M12 Evaluación en campo,D†
+matriz,Naqvi et al. (2024) [R0217],M01 Tipo de conocimiento,Tácito ; Experto o de dominio
+matriz,Naqvi et al. (2024) [R0217],M02 Voz,D†‡
+matriz,Naqvi et al. (2024) [R0217],M03 Imagen o video,N
+matriz,Naqvi et al. (2024) [R0217],M04 IA generativa,D
+matriz,Naqvi et al. (2024) [R0217],M05 Validación por el experto,E†
+matriz,Naqvi et al. (2024) [R0217],M06 Ruido industrial,N
+matriz,Naqvi et al. (2024) [R0217],M07 Idioma distinto del inglés,D†
+matriz,Naqvi et al. (2024) [R0217],M08 Micro o pequeña empresa,N
+matriz,Naqvi et al. (2024) [R0217],M09 Conectividad limitada,D†‡
+matriz,Naqvi et al. (2024) [R0217],M10 Costo medido,N
+matriz,Naqvi et al. (2024) [R0217],M11 Transferencia medida,D
+matriz,Naqvi et al. (2024) [R0217],M12 Evaluación en campo,D
+matriz,Toma y Serles (2024) [R0192],M01 Tipo de conocimiento,Procedimental
+matriz,Toma y Serles (2024) [R0192],M02 Voz,N
+matriz,Toma y Serles (2024) [R0192],M03 Imagen o video,N
+matriz,Toma y Serles (2024) [R0192],M04 IA generativa,D
+matriz,Toma y Serles (2024) [R0192],M05 Validación por el experto,D
+matriz,Toma y Serles (2024) [R0192],M06 Ruido industrial,N
+matriz,Toma y Serles (2024) [R0192],M07 Idioma distinto del inglés,N
+matriz,Toma y Serles (2024) [R0192],M08 Micro o pequeña empresa,N
+matriz,Toma y Serles (2024) [R0192],M09 Conectividad limitada,N
+matriz,Toma y Serles (2024) [R0192],M10 Costo medido,N
+matriz,Toma y Serles (2024) [R0192],M11 Transferencia medida,D†‡
+matriz,Toma y Serles (2024) [R0192],M12 Evaluación en campo,D
+matriz,Holvoet et al. (2025) [R0134],M01 Tipo de conocimiento,Procedimental
+matriz,Holvoet et al. (2025) [R0134],M02 Voz,D†
+matriz,Holvoet et al. (2025) [R0134],M03 Imagen o video,D
+matriz,Holvoet et al. (2025) [R0134],M04 IA generativa,E†
+matriz,Holvoet et al. (2025) [R0134],M05 Validación por el experto,D
+matriz,Holvoet et al. (2025) [R0134],M06 Ruido industrial,N
+matriz,Holvoet et al. (2025) [R0134],M07 Idioma distinto del inglés,N
+matriz,Holvoet et al. (2025) [R0134],M08 Micro o pequeña empresa,N
+matriz,Holvoet et al. (2025) [R0134],M09 Conectividad limitada,D
+matriz,Holvoet et al. (2025) [R0134],M10 Costo medido,D
+matriz,Holvoet et al. (2025) [R0134],M11 Transferencia medida,D†
+matriz,Holvoet et al. (2025) [R0134],M12 Evaluación en campo,D
+matriz,Ji et al. (2025) [R0063],M01 Tipo de conocimiento,Tácito ; Procedimental
+matriz,Ji et al. (2025) [R0063],M02 Voz,D†
+matriz,Ji et al. (2025) [R0063],M03 Imagen o video,E
+matriz,Ji et al. (2025) [R0063],M04 IA generativa,E†
+matriz,Ji et al. (2025) [R0063],M05 Validación por el experto,D†‡
+matriz,Ji et al. (2025) [R0063],M06 Ruido industrial,N
+matriz,Ji et al. (2025) [R0063],M07 Idioma distinto del inglés,N
+matriz,Ji et al. (2025) [R0063],M08 Micro o pequeña empresa,N
+matriz,Ji et al. (2025) [R0063],M09 Conectividad limitada,N
+matriz,Ji et al. (2025) [R0063],M10 Costo medido,N
+matriz,Ji et al. (2025) [R0063],M11 Transferencia medida,D†
+matriz,Ji et al. (2025) [R0063],M12 Evaluación en campo,D
+matriz,Kaur et al. (2025) [R0180],M01 Tipo de conocimiento,Procedimental ; Otro: declarativo (factual y estilístico)
+matriz,Kaur et al. (2025) [R0180],M02 Voz,D†
+matriz,Kaur et al. (2025) [R0180],M03 Imagen o video,D†
+matriz,Kaur et al. (2025) [R0180],M04 IA generativa,E†
+matriz,Kaur et al. (2025) [R0180],M05 Validación por el experto,N
+matriz,Kaur et al. (2025) [R0180],M06 Ruido industrial,N
+matriz,Kaur et al. (2025) [R0180],M07 Idioma distinto del inglés,D
+matriz,Kaur et al. (2025) [R0180],M08 Micro o pequeña empresa,N
+matriz,Kaur et al. (2025) [R0180],M09 Conectividad limitada,D†
+matriz,Kaur et al. (2025) [R0180],M10 Costo medido,N
+matriz,Kaur et al. (2025) [R0180],M11 Transferencia medida,D
+matriz,Kaur et al. (2025) [R0180],M12 Evaluación en campo,N
+matriz,Morioka et al. (2025) [R0214],M01 Tipo de conocimiento,Experto o de dominio
+matriz,Morioka et al. (2025) [R0214],M02 Voz,N
+matriz,Morioka et al. (2025) [R0214],M03 Imagen o video,N
+matriz,Morioka et al. (2025) [R0214],M04 IA generativa,E
+matriz,Morioka et al. (2025) [R0214],M05 Validación por el experto,E
+matriz,Morioka et al. (2025) [R0214],M06 Ruido industrial,N
+matriz,Morioka et al. (2025) [R0214],M07 Idioma distinto del inglés,E†
+matriz,Morioka et al. (2025) [R0214],M08 Micro o pequeña empresa,N
+matriz,Morioka et al. (2025) [R0214],M09 Conectividad limitada,N
+matriz,Morioka et al. (2025) [R0214],M10 Costo medido,D
+matriz,Morioka et al. (2025) [R0214],M11 Transferencia medida,N
+matriz,Morioka et al. (2025) [R0214],M12 Evaluación en campo,N
+matriz,Naussedat et al. (2025) [R0183],M01 Tipo de conocimiento,Procedimental
+matriz,Naussedat et al. (2025) [R0183],M02 Voz,D
+matriz,Naussedat et al. (2025) [R0183],M03 Imagen o video,E†
+matriz,Naussedat et al. (2025) [R0183],M04 IA generativa,E
+matriz,Naussedat et al. (2025) [R0183],M05 Validación por el experto,D†
+matriz,Naussedat et al. (2025) [R0183],M06 Ruido industrial,N
+matriz,Naussedat et al. (2025) [R0183],M07 Idioma distinto del inglés,D†
+matriz,Naussedat et al. (2025) [R0183],M08 Micro o pequeña empresa,D
+matriz,Naussedat et al. (2025) [R0183],M09 Conectividad limitada,N
+matriz,Naussedat et al. (2025) [R0183],M10 Costo medido,D
+matriz,Naussedat et al. (2025) [R0183],M11 Transferencia medida,D†
+matriz,Naussedat et al. (2025) [R0183],M12 Evaluación en campo,D
+matriz,Y. Liu et al. (2025) [R0105],M01 Tipo de conocimiento,Experto o de dominio
+matriz,Y. Liu et al. (2025) [R0105],M02 Voz,N
+matriz,Y. Liu et al. (2025) [R0105],M03 Imagen o video,N
+matriz,Y. Liu et al. (2025) [R0105],M04 IA generativa,E†
+matriz,Y. Liu et al. (2025) [R0105],M05 Validación por el experto,E
+matriz,Y. Liu et al. (2025) [R0105],M06 Ruido industrial,N
+matriz,Y. Liu et al. (2025) [R0105],M07 Idioma distinto del inglés,D†
+matriz,Y. Liu et al. (2025) [R0105],M08 Micro o pequeña empresa,N
+matriz,Y. Liu et al. (2025) [R0105],M09 Conectividad limitada,D
+matriz,Y. Liu et al. (2025) [R0105],M10 Costo medido,D†‡
+matriz,Y. Liu et al. (2025) [R0105],M11 Transferencia medida,N
+matriz,Y. Liu et al. (2025) [R0105],M12 Evaluación en campo,D†
+matriz,Akbas et al. (2026) [R0152],M01 Tipo de conocimiento,Tácito ; Procedimental
+matriz,Akbas et al. (2026) [R0152],M02 Voz,E†
+matriz,Akbas et al. (2026) [R0152],M03 Imagen o video,D†‡
+matriz,Akbas et al. (2026) [R0152],M04 IA generativa,E†
+matriz,Akbas et al. (2026) [R0152],M05 Validación por el experto,N
+matriz,Akbas et al. (2026) [R0152],M06 Ruido industrial,N
+matriz,Akbas et al. (2026) [R0152],M07 Idioma distinto del inglés,D†
+matriz,Akbas et al. (2026) [R0152],M08 Micro o pequeña empresa,N
+matriz,Akbas et al. (2026) [R0152],M09 Conectividad limitada,N
+matriz,Akbas et al. (2026) [R0152],M10 Costo medido,N
+matriz,Akbas et al. (2026) [R0152],M11 Transferencia medida,D
+matriz,Akbas et al. (2026) [R0152],M12 Evaluación en campo,D†
+matriz,Aryal et al. (2026) [R0132],M01 Tipo de conocimiento,Tácito ; Experto o de dominio
+matriz,Aryal et al. (2026) [R0132],M02 Voz,N
+matriz,Aryal et al. (2026) [R0132],M03 Imagen o video,N
+matriz,Aryal et al. (2026) [R0132],M04 IA generativa,E
+matriz,Aryal et al. (2026) [R0132],M05 Validación por el experto,E†
+matriz,Aryal et al. (2026) [R0132],M06 Ruido industrial,N
+matriz,Aryal et al. (2026) [R0132],M07 Idioma distinto del inglés,N
+matriz,Aryal et al. (2026) [R0132],M08 Micro o pequeña empresa,N
+matriz,Aryal et al. (2026) [R0132],M09 Conectividad limitada,D
+matriz,Aryal et al. (2026) [R0132],M10 Costo medido,D
+matriz,Aryal et al. (2026) [R0132],M11 Transferencia medida,D†
+matriz,Aryal et al. (2026) [R0132],M12 Evaluación en campo,E
+matriz,Badrinarayanan (2026) [R0458],M01 Tipo de conocimiento,Tácito ; Procedimental
+matriz,Badrinarayanan (2026) [R0458],M02 Voz,D
+matriz,Badrinarayanan (2026) [R0458],M03 Imagen o video,D†
+matriz,Badrinarayanan (2026) [R0458],M04 IA generativa,D†
+matriz,Badrinarayanan (2026) [R0458],M05 Validación por el experto,D
+matriz,Badrinarayanan (2026) [R0458],M06 Ruido industrial,N
+matriz,Badrinarayanan (2026) [R0458],M07 Idioma distinto del inglés,D
+matriz,Badrinarayanan (2026) [R0458],M08 Micro o pequeña empresa,D†
+matriz,Badrinarayanan (2026) [R0458],M09 Conectividad limitada,N
+matriz,Badrinarayanan (2026) [R0458],M10 Costo medido,D
+matriz,Badrinarayanan (2026) [R0458],M11 Transferencia medida,E†
+matriz,Badrinarayanan (2026) [R0458],M12 Evaluación en campo,E†
+matriz,Bischoff et al. (2026) [R0009],M01 Tipo de conocimiento,Experto o de dominio
+matriz,Bischoff et al. (2026) [R0009],M02 Voz,N
+matriz,Bischoff et al. (2026) [R0009],M03 Imagen o video,N
+matriz,Bischoff et al. (2026) [R0009],M04 IA generativa,E†
+matriz,Bischoff et al. (2026) [R0009],M05 Validación por el experto,D†
+matriz,Bischoff et al. (2026) [R0009],M06 Ruido industrial,N
+matriz,Bischoff et al. (2026) [R0009],M07 Idioma distinto del inglés,D†
+matriz,Bischoff et al. (2026) [R0009],M08 Micro o pequeña empresa,N
+matriz,Bischoff et al. (2026) [R0009],M09 Conectividad limitada,D
+matriz,Bischoff et al. (2026) [R0009],M10 Costo medido,N
+matriz,Bischoff et al. (2026) [R0009],M11 Transferencia medida,D†
+matriz,Bischoff et al. (2026) [R0009],M12 Evaluación en campo,D
+matriz,Chavan y Krüger (2026) [R0231],M01 Tipo de conocimiento,Procedimental ; Experto o de dominio
+matriz,Chavan y Krüger (2026) [R0231],M02 Voz,E
+matriz,Chavan y Krüger (2026) [R0231],M03 Imagen o video,E
+matriz,Chavan y Krüger (2026) [R0231],M04 IA generativa,E
+matriz,Chavan y Krüger (2026) [R0231],M05 Validación por el experto,E†
+matriz,Chavan y Krüger (2026) [R0231],M06 Ruido industrial,N
+matriz,Chavan y Krüger (2026) [R0231],M07 Idioma distinto del inglés,N
+matriz,Chavan y Krüger (2026) [R0231],M08 Micro o pequeña empresa,N
+matriz,Chavan y Krüger (2026) [R0231],M09 Conectividad limitada,D†
+matriz,Chavan y Krüger (2026) [R0231],M10 Costo medido,D†
+matriz,Chavan y Krüger (2026) [R0231],M11 Transferencia medida,D
+matriz,Chavan y Krüger (2026) [R0231],M12 Evaluación en campo,D†
+matriz,Cho (2026) [R0052],M01 Tipo de conocimiento,Tácito ; Experto o de dominio
+matriz,Cho (2026) [R0052],M02 Voz,N
+matriz,Cho (2026) [R0052],M03 Imagen o video,N
+matriz,Cho (2026) [R0052],M04 IA generativa,E
+matriz,Cho (2026) [R0052],M05 Validación por el experto,E†
+matriz,Cho (2026) [R0052],M06 Ruido industrial,N
+matriz,Cho (2026) [R0052],M07 Idioma distinto del inglés,E
+matriz,Cho (2026) [R0052],M08 Micro o pequeña empresa,D
+matriz,Cho (2026) [R0052],M09 Conectividad limitada,D†
+matriz,Cho (2026) [R0052],M10 Costo medido,D†
+matriz,Cho (2026) [R0052],M11 Transferencia medida,N
+matriz,Cho (2026) [R0052],M12 Evaluación en campo,D†
+matriz,Finkel y Wurster (2026) [R0457],M01 Tipo de conocimiento,Tácito
+matriz,Finkel y Wurster (2026) [R0457],M02 Voz,D
+matriz,Finkel y Wurster (2026) [R0457],M03 Imagen o video,D†
+matriz,Finkel y Wurster (2026) [R0457],M04 IA generativa,D
+matriz,Finkel y Wurster (2026) [R0457],M05 Validación por el experto,D†
+matriz,Finkel y Wurster (2026) [R0457],M06 Ruido industrial,N
+matriz,Finkel y Wurster (2026) [R0457],M07 Idioma distinto del inglés,N
+matriz,Finkel y Wurster (2026) [R0457],M08 Micro o pequeña empresa,D†
+matriz,Finkel y Wurster (2026) [R0457],M09 Conectividad limitada,N
+matriz,Finkel y Wurster (2026) [R0457],M10 Costo medido,D†
+matriz,Finkel y Wurster (2026) [R0457],M11 Transferencia medida,D
+matriz,Finkel y Wurster (2026) [R0457],M12 Evaluación en campo,D
+matriz,Huang et al. (2026) [R0027],M01 Tipo de conocimiento,Tácito ; Experto o de dominio
+matriz,Huang et al. (2026) [R0027],M02 Voz,N
+matriz,Huang et al. (2026) [R0027],M03 Imagen o video,N
+matriz,Huang et al. (2026) [R0027],M04 IA generativa,E
+matriz,Huang et al. (2026) [R0027],M05 Validación por el experto,E†
+matriz,Huang et al. (2026) [R0027],M06 Ruido industrial,N
+matriz,Huang et al. (2026) [R0027],M07 Idioma distinto del inglés,N
+matriz,Huang et al. (2026) [R0027],M08 Micro o pequeña empresa,N
+matriz,Huang et al. (2026) [R0027],M09 Conectividad limitada,N
+matriz,Huang et al. (2026) [R0027],M10 Costo medido,D
+matriz,Huang et al. (2026) [R0027],M11 Transferencia medida,N
+matriz,Huang et al. (2026) [R0027],M12 Evaluación en campo,N
+matriz,Ren et al. (2026) [R0034],M01 Tipo de conocimiento,Experto o de dominio
+matriz,Ren et al. (2026) [R0034],M02 Voz,N
+matriz,Ren et al. (2026) [R0034],M03 Imagen o video,N
+matriz,Ren et al. (2026) [R0034],M04 IA generativa,E†
+matriz,Ren et al. (2026) [R0034],M05 Validación por el experto,E†
+matriz,Ren et al. (2026) [R0034],M06 Ruido industrial,N
+matriz,Ren et al. (2026) [R0034],M07 Idioma distinto del inglés,E†‡
+matriz,Ren et al. (2026) [R0034],M08 Micro o pequeña empresa,N
+matriz,Ren et al. (2026) [R0034],M09 Conectividad limitada,D
+matriz,Ren et al. (2026) [R0034],M10 Costo medido,D†
+matriz,Ren et al. (2026) [R0034],M11 Transferencia medida,N
+matriz,Ren et al. (2026) [R0034],M12 Evaluación en campo,D†
+matriz,Sun et al. (2026) [R0358],M01 Tipo de conocimiento,Tácito ; Procedimental ; Experto o de dominio
+matriz,Sun et al. (2026) [R0358],M02 Voz,N
+matriz,Sun et al. (2026) [R0358],M03 Imagen o video,E†
+matriz,Sun et al. (2026) [R0358],M04 IA generativa,E
+matriz,Sun et al. (2026) [R0358],M05 Validación por el experto,E
+matriz,Sun et al. (2026) [R0358],M06 Ruido industrial,N
+matriz,Sun et al. (2026) [R0358],M07 Idioma distinto del inglés,N
+matriz,Sun et al. (2026) [R0358],M08 Micro o pequeña empresa,N
+matriz,Sun et al. (2026) [R0358],M09 Conectividad limitada,N
+matriz,Sun et al. (2026) [R0358],M10 Costo medido,D
+matriz,Sun et al. (2026) [R0358],M11 Transferencia medida,E†
+matriz,Sun et al. (2026) [R0358],M12 Evaluación en campo,D
+matriz,Ulan uulu et al. (2026) [R0220],M01 Tipo de conocimiento,Tácito ; Procedimental ; Experto o de dominio
+matriz,Ulan uulu et al. (2026) [R0220],M02 Voz,D†
+matriz,Ulan uulu et al. (2026) [R0220],M03 Imagen o video,N
+matriz,Ulan uulu et al. (2026) [R0220],M04 IA generativa,D†
+matriz,Ulan uulu et al. (2026) [R0220],M05 Validación por el experto,E
+matriz,Ulan uulu et al. (2026) [R0220],M06 Ruido industrial,N
+matriz,Ulan uulu et al. (2026) [R0220],M07 Idioma distinto del inglés,N
+matriz,Ulan uulu et al. (2026) [R0220],M08 Micro o pequeña empresa,N
+matriz,Ulan uulu et al. (2026) [R0220],M09 Conectividad limitada,N
+matriz,Ulan uulu et al. (2026) [R0220],M10 Costo medido,D†‡
+matriz,Ulan uulu et al. (2026) [R0220],M11 Transferencia medida,E†
+matriz,Ulan uulu et al. (2026) [R0220],M12 Evaluación en campo,D†
+matriz,Total E (n = 20),M01 Tipo de conocimiento,—
+matriz,Total E (n = 20),M02 Voz,3
+matriz,Total E (n = 20),M03 Imagen o video,4
+matriz,Total E (n = 20),M04 IA generativa,14
+matriz,Total E (n = 20),M05 Validación por el experto,11
+matriz,Total E (n = 20),M06 Ruido industrial,0
+matriz,Total E (n = 20),M07 Idioma distinto del inglés,4
+matriz,Total E (n = 20),M08 Micro o pequeña empresa,0
+matriz,Total E (n = 20),M09 Conectividad limitada,0
+matriz,Total E (n = 20),M10 Costo medido,1
+matriz,Total E (n = 20),M11 Transferencia medida,3
+matriz,Total E (n = 20),M12 Evaluación en campo,2
+matriz,Total D (n = 20),M01 Tipo de conocimiento,—
+matriz,Total D (n = 20),M02 Voz,8
+matriz,Total D (n = 20),M03 Imagen o video,5
+matriz,Total D (n = 20),M04 IA generativa,6
+matriz,Total D (n = 20),M05 Validación por el experto,7
+matriz,Total D (n = 20),M06 Ruido industrial,0
+matriz,Total D (n = 20),M07 Idioma distinto del inglés,7
+matriz,Total D (n = 20),M08 Micro o pequeña empresa,4
+matriz,Total D (n = 20),M09 Conectividad limitada,9
+matriz,Total D (n = 20),M10 Costo medido,13
+matriz,Total D (n = 20),M11 Transferencia medida,12
+matriz,Total D (n = 20),M12 Evaluación en campo,15
+matriz,Total N (n = 20),M01 Tipo de conocimiento,—
+matriz,Total N (n = 20),M02 Voz,9
+matriz,Total N (n = 20),M03 Imagen o video,11
+matriz,Total N (n = 20),M04 IA generativa,0
+matriz,Total N (n = 20),M05 Validación por el experto,2
+matriz,Total N (n = 20),M06 Ruido industrial,20
+matriz,Total N (n = 20),M07 Idioma distinto del inglés,9
+matriz,Total N (n = 20),M08 Micro o pequeña empresa,16
+matriz,Total N (n = 20),M09 Conectividad limitada,11
+matriz,Total N (n = 20),M10 Costo medido,6
+matriz,Total N (n = 20),M11 Transferencia medida,5
+matriz,Total N (n = 20),M12 Evaluación en campo,3
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M01 Tipo de conocimiento,Procedimental (núcleo) ; Tácito y procedimental (campo)
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M02 Voz,Prevista: núcleo y campo
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M03 Imagen o video,Prevista: núcleo y campo
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M04 IA generativa,Prevista: núcleo y campo
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M05 Validación por el experto,Prevista: campo
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M06 Ruido industrial,Prevista: núcleo (ruido del taller mezclado) y campo
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M07 Idioma distinto del inglés,Prevista: núcleo y campo
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M08 Micro o pequeña empresa,Prevista: campo
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M09 Conectividad limitada,Prevista: núcleo (cortes simulados; verificación) y campo
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M10 Costo medido,Prevista: campo
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M11 Transferencia medida,Prevista: extensión
+matriz,Esta tesis (lo que se propone evaluar; sin resultados),M12 Evaluación en campo,Prevista: campo
+robustez · Principal (n = 20),M02 Voz,n E,3
+robustez · Principal (n = 20),M02 Voz,Límite (no E),5
+robustez · Principal (n = 20),M02 Voz,Desacuerdo (no E),1
+robustez · Principal (n = 20),M02 Voz,E lectura 7b,8
+robustez · Principal (n = 20),M02 Voz,E lectura mod. 14,8
+robustez · Principal (n = 20),M02 Voz,Conclusión,no es brecha
+robustez · Principal (n = 20),M03 Imagen o video,n E,4
+robustez · Principal (n = 20),M03 Imagen o video,Límite (no E),4
+robustez · Principal (n = 20),M03 Imagen o video,Desacuerdo (no E),1
+robustez · Principal (n = 20),M03 Imagen o video,E lectura 7b,8
+robustez · Principal (n = 20),M03 Imagen o video,E lectura mod. 14,8
+robustez · Principal (n = 20),M03 Imagen o video,Conclusión,no es brecha
+robustez · Principal (n = 20),M04 IA generativa,n E,14
+robustez · Principal (n = 20),M04 IA generativa,Límite (no E),3
+robustez · Principal (n = 20),M04 IA generativa,Desacuerdo (no E),0
+robustez · Principal (n = 20),M04 IA generativa,E lectura 7b,17
+robustez · Principal (n = 20),M04 IA generativa,E lectura mod. 14,17
+robustez · Principal (n = 20),M04 IA generativa,Conclusión,no es brecha
+robustez · Principal (n = 20),M05 Validación por el experto,n E,11
+robustez · Principal (n = 20),M05 Validación por el experto,Límite (no E),4
+robustez · Principal (n = 20),M05 Validación por el experto,Desacuerdo (no E),1
+robustez · Principal (n = 20),M05 Validación por el experto,E lectura 7b,15
+robustez · Principal (n = 20),M05 Validación por el experto,E lectura mod. 14,15
+robustez · Principal (n = 20),M05 Validación por el experto,Conclusión,no es brecha
+robustez · Principal (n = 20),M06 Ruido industrial,n E,0
+robustez · Principal (n = 20),M06 Ruido industrial,Límite (no E),0
+robustez · Principal (n = 20),M06 Ruido industrial,Desacuerdo (no E),0
+robustez · Principal (n = 20),M06 Ruido industrial,E lectura 7b,0
+robustez · Principal (n = 20),M06 Ruido industrial,E lectura mod. 14,0
+robustez · Principal (n = 20),M06 Ruido industrial,Conclusión,brecha robusta
+robustez · Principal (n = 20),M07 Idioma distinto del inglés,n E,4
+robustez · Principal (n = 20),M07 Idioma distinto del inglés,Límite (no E),5
+robustez · Principal (n = 20),M07 Idioma distinto del inglés,Desacuerdo (no E),0
+robustez · Principal (n = 20),M07 Idioma distinto del inglés,E lectura 7b,9
+robustez · Principal (n = 20),M07 Idioma distinto del inglés,E lectura mod. 14,9
+robustez · Principal (n = 20),M07 Idioma distinto del inglés,Conclusión,no es brecha
+robustez · Principal (n = 20),M08 Micro o pequeña empresa,n E,0
+robustez · Principal (n = 20),M08 Micro o pequeña empresa,Límite (no E),2
+robustez · Principal (n = 20),M08 Micro o pequeña empresa,Desacuerdo (no E),0
+robustez · Principal (n = 20),M08 Micro o pequeña empresa,E lectura 7b,2
+robustez · Principal (n = 20),M08 Micro o pequeña empresa,E lectura mod. 14,2
+robustez · Principal (n = 20),M08 Micro o pequeña empresa,Conclusión,brecha no robusta: informar las dos lecturas
+robustez · Principal (n = 20),M09 Conectividad limitada,n E,0
+robustez · Principal (n = 20),M09 Conectividad limitada,Límite (no E),4
+robustez · Principal (n = 20),M09 Conectividad limitada,Desacuerdo (no E),1
+robustez · Principal (n = 20),M09 Conectividad limitada,E lectura 7b,4
+robustez · Principal (n = 20),M09 Conectividad limitada,E lectura mod. 14,4
+robustez · Principal (n = 20),M09 Conectividad limitada,Conclusión,brecha no robusta: informar las dos lecturas
+robustez · Principal (n = 20),M10 Costo medido,n E,1
+robustez · Principal (n = 20),M10 Costo medido,Límite (no E),6
+robustez · Principal (n = 20),M10 Costo medido,Desacuerdo (no E),2
+robustez · Principal (n = 20),M10 Costo medido,E lectura 7b,7
+robustez · Principal (n = 20),M10 Costo medido,E lectura mod. 14,7
+robustez · Principal (n = 20),M10 Costo medido,Conclusión,no es brecha
+robustez · Principal (n = 20),M11 Transferencia medida,n E,3
+robustez · Principal (n = 20),M11 Transferencia medida,Límite (no E),6
+robustez · Principal (n = 20),M11 Transferencia medida,Desacuerdo (no E),2
+robustez · Principal (n = 20),M11 Transferencia medida,E lectura 7b,9
+robustez · Principal (n = 20),M11 Transferencia medida,E lectura mod. 14,10
+robustez · Principal (n = 20),M11 Transferencia medida,Conclusión,no es brecha
+robustez · Principal (n = 20),M12 Evaluación en campo,n E,2
+robustez · Principal (n = 20),M12 Evaluación en campo,Límite (no E),7
+robustez · Principal (n = 20),M12 Evaluación en campo,Desacuerdo (no E),0
+robustez · Principal (n = 20),M12 Evaluación en campo,E lectura 7b,9
+robustez · Principal (n = 20),M12 Evaluación en campo,E lectura mod. 14,9
+robustez · Principal (n = 20),M12 Evaluación en campo,Conclusión,no es brecha
+robustez · Sin el tercio inferior (n = 13),M02 Voz,n E,2
+robustez · Sin el tercio inferior (n = 13),M02 Voz,Límite (no E),3
+robustez · Sin el tercio inferior (n = 13),M02 Voz,Desacuerdo (no E),1
+robustez · Sin el tercio inferior (n = 13),M02 Voz,E lectura 7b,5
+robustez · Sin el tercio inferior (n = 13),M02 Voz,E lectura mod. 14,5
+robustez · Sin el tercio inferior (n = 13),M02 Voz,Conclusión,no es brecha
+robustez · Sin el tercio inferior (n = 13),M03 Imagen o video,n E,3
+robustez · Sin el tercio inferior (n = 13),M03 Imagen o video,Límite (no E),2
+robustez · Sin el tercio inferior (n = 13),M03 Imagen o video,Desacuerdo (no E),1
+robustez · Sin el tercio inferior (n = 13),M03 Imagen o video,E lectura 7b,5
+robustez · Sin el tercio inferior (n = 13),M03 Imagen o video,E lectura mod. 14,5
+robustez · Sin el tercio inferior (n = 13),M03 Imagen o video,Conclusión,no es brecha
+robustez · Sin el tercio inferior (n = 13),M04 IA generativa,n E,10
+robustez · Sin el tercio inferior (n = 13),M04 IA generativa,Límite (no E),1
+robustez · Sin el tercio inferior (n = 13),M04 IA generativa,Desacuerdo (no E),0
+robustez · Sin el tercio inferior (n = 13),M04 IA generativa,E lectura 7b,11
+robustez · Sin el tercio inferior (n = 13),M04 IA generativa,E lectura mod. 14,11
+robustez · Sin el tercio inferior (n = 13),M04 IA generativa,Conclusión,no es brecha
+robustez · Sin el tercio inferior (n = 13),M05 Validación por el experto,n E,9
+robustez · Sin el tercio inferior (n = 13),M05 Validación por el experto,Límite (no E),3
+robustez · Sin el tercio inferior (n = 13),M05 Validación por el experto,Desacuerdo (no E),1
+robustez · Sin el tercio inferior (n = 13),M05 Validación por el experto,E lectura 7b,12
+robustez · Sin el tercio inferior (n = 13),M05 Validación por el experto,E lectura mod. 14,12
+robustez · Sin el tercio inferior (n = 13),M05 Validación por el experto,Conclusión,no es brecha
+robustez · Sin el tercio inferior (n = 13),M06 Ruido industrial,n E,0
+robustez · Sin el tercio inferior (n = 13),M06 Ruido industrial,Límite (no E),0
+robustez · Sin el tercio inferior (n = 13),M06 Ruido industrial,Desacuerdo (no E),0
+robustez · Sin el tercio inferior (n = 13),M06 Ruido industrial,E lectura 7b,0
+robustez · Sin el tercio inferior (n = 13),M06 Ruido industrial,E lectura mod. 14,0
+robustez · Sin el tercio inferior (n = 13),M06 Ruido industrial,Conclusión,brecha robusta
+robustez · Sin el tercio inferior (n = 13),M07 Idioma distinto del inglés,n E,3
+robustez · Sin el tercio inferior (n = 13),M07 Idioma distinto del inglés,Límite (no E),3
+robustez · Sin el tercio inferior (n = 13),M07 Idioma distinto del inglés,Desacuerdo (no E),0
+robustez · Sin el tercio inferior (n = 13),M07 Idioma distinto del inglés,E lectura 7b,6
+robustez · Sin el tercio inferior (n = 13),M07 Idioma distinto del inglés,E lectura mod. 14,6
+robustez · Sin el tercio inferior (n = 13),M07 Idioma distinto del inglés,Conclusión,no es brecha
+robustez · Sin el tercio inferior (n = 13),M08 Micro o pequeña empresa,n E,0
+robustez · Sin el tercio inferior (n = 13),M08 Micro o pequeña empresa,Límite (no E),1
+robustez · Sin el tercio inferior (n = 13),M08 Micro o pequeña empresa,Desacuerdo (no E),0
+robustez · Sin el tercio inferior (n = 13),M08 Micro o pequeña empresa,E lectura 7b,1
+robustez · Sin el tercio inferior (n = 13),M08 Micro o pequeña empresa,E lectura mod. 14,1
+robustez · Sin el tercio inferior (n = 13),M08 Micro o pequeña empresa,Conclusión,brecha no robusta: informar las dos lecturas
+robustez · Sin el tercio inferior (n = 13),M09 Conectividad limitada,n E,0
+robustez · Sin el tercio inferior (n = 13),M09 Conectividad limitada,Límite (no E),3
+robustez · Sin el tercio inferior (n = 13),M09 Conectividad limitada,Desacuerdo (no E),1
+robustez · Sin el tercio inferior (n = 13),M09 Conectividad limitada,E lectura 7b,3
+robustez · Sin el tercio inferior (n = 13),M09 Conectividad limitada,E lectura mod. 14,3
+robustez · Sin el tercio inferior (n = 13),M09 Conectividad limitada,Conclusión,brecha no robusta: informar las dos lecturas
+robustez · Sin el tercio inferior (n = 13),M10 Costo medido,n E,0
+robustez · Sin el tercio inferior (n = 13),M10 Costo medido,Límite (no E),5
+robustez · Sin el tercio inferior (n = 13),M10 Costo medido,Desacuerdo (no E),1
+robustez · Sin el tercio inferior (n = 13),M10 Costo medido,E lectura 7b,5
+robustez · Sin el tercio inferior (n = 13),M10 Costo medido,E lectura mod. 14,5
+robustez · Sin el tercio inferior (n = 13),M10 Costo medido,Conclusión,brecha no robusta: informar las dos lecturas
+robustez · Sin el tercio inferior (n = 13),M11 Transferencia medida,n E,2
+robustez · Sin el tercio inferior (n = 13),M11 Transferencia medida,Límite (no E),3
+robustez · Sin el tercio inferior (n = 13),M11 Transferencia medida,Desacuerdo (no E),0
+robustez · Sin el tercio inferior (n = 13),M11 Transferencia medida,E lectura 7b,5
+robustez · Sin el tercio inferior (n = 13),M11 Transferencia medida,E lectura mod. 14,5
+robustez · Sin el tercio inferior (n = 13),M11 Transferencia medida,Conclusión,no es brecha
+robustez · Sin el tercio inferior (n = 13),M12 Evaluación en campo,n E,1
+robustez · Sin el tercio inferior (n = 13),M12 Evaluación en campo,Límite (no E),5
+robustez · Sin el tercio inferior (n = 13),M12 Evaluación en campo,Desacuerdo (no E),0
+robustez · Sin el tercio inferior (n = 13),M12 Evaluación en campo,E lectura 7b,6
+robustez · Sin el tercio inferior (n = 13),M12 Evaluación en campo,E lectura mod. 14,6
+robustez · Sin el tercio inferior (n = 13),M12 Evaluación en campo,Conclusión,no es brecha
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M02 Voz,n E,3
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M02 Voz,Límite (no E),5
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M02 Voz,Desacuerdo (no E),1
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M02 Voz,E lectura 7b,8
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M02 Voz,E lectura mod. 14,8
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M02 Voz,Conclusión,no es brecha
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M03 Imagen o video,n E,4
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M03 Imagen o video,Límite (no E),4
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M03 Imagen o video,Desacuerdo (no E),1
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M03 Imagen o video,E lectura 7b,8
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M03 Imagen o video,E lectura mod. 14,8
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M03 Imagen o video,Conclusión,no es brecha
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M04 IA generativa,n E,14
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M04 IA generativa,Límite (no E),3
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M04 IA generativa,Desacuerdo (no E),0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M04 IA generativa,E lectura 7b,17
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M04 IA generativa,E lectura mod. 14,17
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M04 IA generativa,Conclusión,no es brecha
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M05 Validación por el experto,n E,11
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M05 Validación por el experto,Límite (no E),4
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M05 Validación por el experto,Desacuerdo (no E),1
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M05 Validación por el experto,E lectura 7b,15
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M05 Validación por el experto,E lectura mod. 14,15
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M05 Validación por el experto,Conclusión,no es brecha
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M06 Ruido industrial,n E,0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M06 Ruido industrial,Límite (no E),0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M06 Ruido industrial,Desacuerdo (no E),0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M06 Ruido industrial,E lectura 7b,0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M06 Ruido industrial,E lectura mod. 14,0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M06 Ruido industrial,Conclusión,brecha robusta
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M07 Idioma distinto del inglés,n E,4
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M07 Idioma distinto del inglés,Límite (no E),5
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M07 Idioma distinto del inglés,Desacuerdo (no E),0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M07 Idioma distinto del inglés,E lectura 7b,9
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M07 Idioma distinto del inglés,E lectura mod. 14,9
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M07 Idioma distinto del inglés,Conclusión,no es brecha
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M08 Micro o pequeña empresa,n E,0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M08 Micro o pequeña empresa,Límite (no E),2
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M08 Micro o pequeña empresa,Desacuerdo (no E),0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M08 Micro o pequeña empresa,E lectura 7b,2
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M08 Micro o pequeña empresa,E lectura mod. 14,2
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M08 Micro o pequeña empresa,Conclusión,brecha no robusta: informar las dos lecturas
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M09 Conectividad limitada,n E,0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M09 Conectividad limitada,Límite (no E),4
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M09 Conectividad limitada,Desacuerdo (no E),1
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M09 Conectividad limitada,E lectura 7b,4
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M09 Conectividad limitada,E lectura mod. 14,4
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M09 Conectividad limitada,Conclusión,brecha no robusta: informar las dos lecturas
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M10 Costo medido,n E,1
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M10 Costo medido,Límite (no E),6
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M10 Costo medido,Desacuerdo (no E),2
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M10 Costo medido,E lectura 7b,7
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M10 Costo medido,E lectura mod. 14,7
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M10 Costo medido,Conclusión,no es brecha
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M11 Transferencia medida,n E,3
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M11 Transferencia medida,Límite (no E),6
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M11 Transferencia medida,Desacuerdo (no E),2
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M11 Transferencia medida,E lectura 7b,9
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M11 Transferencia medida,E lectura mod. 14,10
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M11 Transferencia medida,Conclusión,no es brecha
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M12 Evaluación en campo,n E,2
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M12 Evaluación en campo,Límite (no E),7
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M12 Evaluación en campo,Desacuerdo (no E),0
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M12 Evaluación en campo,E lectura 7b,9
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M12 Evaluación en campo,E lectura mod. 14,9
+robustez · Sin tesis sin revisión por pares (n = 20; 0 tesis),M12 Evaluación en campo,Conclusión,no es brecha
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M02 Voz,n E,3
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M02 Voz,Límite (no E),5
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M02 Voz,Desacuerdo (no E),1
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M02 Voz,E lectura 7b,8
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M02 Voz,E lectura mod. 14,8
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M02 Voz,Conclusión,no es brecha
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M03 Imagen o video,n E,4
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M03 Imagen o video,Límite (no E),3
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M03 Imagen o video,Desacuerdo (no E),1
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M03 Imagen o video,E lectura 7b,7
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M03 Imagen o video,E lectura mod. 14,7
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M03 Imagen o video,Conclusión,no es brecha
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M04 IA generativa,n E,14
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M04 IA generativa,Límite (no E),2
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M04 IA generativa,Desacuerdo (no E),0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M04 IA generativa,E lectura 7b,16
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M04 IA generativa,E lectura mod. 14,16
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M04 IA generativa,Conclusión,no es brecha
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M05 Validación por el experto,n E,11
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M05 Validación por el experto,Límite (no E),4
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M05 Validación por el experto,Desacuerdo (no E),1
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M05 Validación por el experto,E lectura 7b,15
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M05 Validación por el experto,E lectura mod. 14,15
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M05 Validación por el experto,Conclusión,no es brecha
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M06 Ruido industrial,n E,0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M06 Ruido industrial,Límite (no E),0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M06 Ruido industrial,Desacuerdo (no E),0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M06 Ruido industrial,E lectura 7b,0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M06 Ruido industrial,E lectura mod. 14,0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M06 Ruido industrial,Conclusión,brecha robusta
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M07 Idioma distinto del inglés,n E,4
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M07 Idioma distinto del inglés,Límite (no E),5
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M07 Idioma distinto del inglés,Desacuerdo (no E),0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M07 Idioma distinto del inglés,E lectura 7b,9
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M07 Idioma distinto del inglés,E lectura mod. 14,9
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M07 Idioma distinto del inglés,Conclusión,no es brecha
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M08 Micro o pequeña empresa,n E,0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M08 Micro o pequeña empresa,Límite (no E),1
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M08 Micro o pequeña empresa,Desacuerdo (no E),0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M08 Micro o pequeña empresa,E lectura 7b,1
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M08 Micro o pequeña empresa,E lectura mod. 14,1
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M08 Micro o pequeña empresa,Conclusión,brecha no robusta: informar las dos lecturas
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M09 Conectividad limitada,n E,0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M09 Conectividad limitada,Límite (no E),4
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M09 Conectividad limitada,Desacuerdo (no E),1
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M09 Conectividad limitada,E lectura 7b,4
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M09 Conectividad limitada,E lectura mod. 14,4
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M09 Conectividad limitada,Conclusión,brecha no robusta: informar las dos lecturas
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M10 Costo medido,n E,1
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M10 Costo medido,Límite (no E),6
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M10 Costo medido,Desacuerdo (no E),2
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M10 Costo medido,E lectura 7b,7
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M10 Costo medido,E lectura mod. 14,7
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M10 Costo medido,Conclusión,no es brecha
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M11 Transferencia medida,n E,2
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M11 Transferencia medida,Límite (no E),6
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M11 Transferencia medida,Desacuerdo (no E),2
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M11 Transferencia medida,E lectura 7b,8
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M11 Transferencia medida,E lectura mod. 14,9
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M11 Transferencia medida,Conclusión,no es brecha
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M12 Evaluación en campo,n E,1
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M12 Evaluación en campo,Límite (no E),7
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M12 Evaluación en campo,Desacuerdo (no E),0
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M12 Evaluación en campo,E lectura 7b,8
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M12 Evaluación en campo,E lectura mod. 14,8
+"robustez · Sin R0458, depósito de Zenodo retirado; no registrado (n = 19)",M12 Evaluación en campo,Conclusión,no es brecha
+conjunciones,Voz y imagen o video (M02 y M03),Lectura principal (solo E),1 (R0231)
+conjunciones,Voz y imagen o video (M02 y M03),Lectura amplia (E + Límite + desacuerdo),"4 (R0063, R0152, R0180, R0231)"
+conjunciones,"Ruido, micro o pequeña empresa o conectividad (alguna de M06, M08, M09)",Lectura principal (solo E),0
+conjunciones,"Ruido, micro o pequeña empresa o conectividad (alguna de M06, M08, M09)",Lectura amplia (E + Límite + desacuerdo),"6 (R0052, R0180, R0217, R0231, R0457, R0458)"
+conjunciones,Voz en ruido industrial (M02 y M06),Lectura principal (solo E),0
+conjunciones,Voz en ruido industrial (M02 y M06),Lectura amplia (E + Límite + desacuerdo),0
+conjunciones,Voz en un idioma distinto del inglés (M02 y M07),Lectura principal (solo E),1 (R0228)
+conjunciones,Voz en un idioma distinto del inglés (M02 y M07),Lectura amplia (E + Límite + desacuerdo),"3 (R0152, R0217, R0228)"
+conjunciones,Validación del experto en campo (M05 y M12),Lectura principal (solo E),1 (R0132)
+conjunciones,Validación del experto en campo (M05 y M12),Lectura amplia (E + Límite + desacuerdo),"7 (R0034, R0052, R0105, R0132, R0220, R0228, R0231)"
+conjunciones,Costo medido en campo (M10 y M12),Lectura principal (solo E),0
+conjunciones,Costo medido en campo (M10 y M12),Lectura amplia (E + Límite + desacuerdo),"6 (R0034, R0052, R0105, R0220, R0228, R0231)"
+conjunciones,Máximo de las 11 condiciones M02–M12 con E en un estudio · lectura principal,Lectura principal (solo E),4
+conjunciones,Máximo de las 11 condiciones M02–M12 con E en un estudio · lectura principal,Lectura amplia (E + Límite + desacuerdo),"R0228, R0231, R0358"
+conjunciones,Máximo de las 11 condiciones M02–M12 con E en un estudio · lectura amplia,Lectura principal (solo E),7
+conjunciones,Máximo de las 11 condiciones M02–M12 con E en un estudio · lectura amplia,Lectura amplia (E + Límite + desacuerdo),"R0228, R0231"
+calidad,Toma y Serles (2024) [R0192],Q01,0
+calidad,Toma y Serles (2024) [R0192],Q02,1
+calidad,Toma y Serles (2024) [R0192],Q03,1
+calidad,Toma y Serles (2024) [R0192],Q04,0
+calidad,Toma y Serles (2024) [R0192],Q05,0
+calidad,Toma y Serles (2024) [R0192],Q06,0
+calidad,Toma y Serles (2024) [R0192],Q07,0
+calidad,Toma y Serles (2024) [R0192],Q08,0
+calidad,Toma y Serles (2024) [R0192],Q09,0
+calidad,Toma y Serles (2024) [R0192],Q10,0
+calidad,Toma y Serles (2024) [R0192],Q11,1
+calidad,Toma y Serles (2024) [R0192],Total,3
+calidad,Toma y Serles (2024) [R0192],Filtro,2
+calidad,Toma y Serles (2024) [R0192],Rigor,0
+calidad,Toma y Serles (2024) [R0192],Credibilidad,0
+calidad,Toma y Serles (2024) [R0192],Relevancia,1
+calidad,Toma y Serles (2024) [R0192],Tercio inferior,sí
+calidad,Holvoet et al. (2025) [R0134],Q01,1
+calidad,Holvoet et al. (2025) [R0134],Q02,1
+calidad,Holvoet et al. (2025) [R0134],Q03,1
+calidad,Holvoet et al. (2025) [R0134],Q04,0
+calidad,Holvoet et al. (2025) [R0134],Q05,0
+calidad,Holvoet et al. (2025) [R0134],Q06,0
+calidad,Holvoet et al. (2025) [R0134],Q07,0
+calidad,Holvoet et al. (2025) [R0134],Q08,0
+calidad,Holvoet et al. (2025) [R0134],Q09,0
+calidad,Holvoet et al. (2025) [R0134],Q10,0
+calidad,Holvoet et al. (2025) [R0134],Q11,1
+calidad,Holvoet et al. (2025) [R0134],Total,4
+calidad,Holvoet et al. (2025) [R0134],Filtro,3
+calidad,Holvoet et al. (2025) [R0134],Rigor,0
+calidad,Holvoet et al. (2025) [R0134],Credibilidad,0
+calidad,Holvoet et al. (2025) [R0134],Relevancia,1
+calidad,Holvoet et al. (2025) [R0134],Tercio inferior,sí
+calidad,Badrinarayanan (2026) [R0458],Q01,0
+calidad,Badrinarayanan (2026) [R0458],Q02,1
+calidad,Badrinarayanan (2026) [R0458],Q03,1
+calidad,Badrinarayanan (2026) [R0458],Q04,0
+calidad,Badrinarayanan (2026) [R0458],Q05,0
+calidad,Badrinarayanan (2026) [R0458],Q06,0
+calidad,Badrinarayanan (2026) [R0458],Q07,0
+calidad,Badrinarayanan (2026) [R0458],Q08,0
+calidad,Badrinarayanan (2026) [R0458],Q09,0
+calidad,Badrinarayanan (2026) [R0458],Q10,1
+calidad,Badrinarayanan (2026) [R0458],Q11,1
+calidad,Badrinarayanan (2026) [R0458],Total,4
+calidad,Badrinarayanan (2026) [R0458],Filtro,2
+calidad,Badrinarayanan (2026) [R0458],Rigor,0
+calidad,Badrinarayanan (2026) [R0458],Credibilidad,1
+calidad,Badrinarayanan (2026) [R0458],Relevancia,1
+calidad,Badrinarayanan (2026) [R0458],Tercio inferior,sí
+calidad,Kaur et al. (2025) [R0180],Q01,1
+calidad,Kaur et al. (2025) [R0180],Q02,1
+calidad,Kaur et al. (2025) [R0180],Q03,1
+calidad,Kaur et al. (2025) [R0180],Q04,1
+calidad,Kaur et al. (2025) [R0180],Q05,0
+calidad,Kaur et al. (2025) [R0180],Q06,0
+calidad,Kaur et al. (2025) [R0180],Q07,1
+calidad,Kaur et al. (2025) [R0180],Q08,0
+calidad,Kaur et al. (2025) [R0180],Q09,0
+calidad,Kaur et al. (2025) [R0180],Q10,0
+calidad,Kaur et al. (2025) [R0180],Q11,1
+calidad,Kaur et al. (2025) [R0180],Total,6
+calidad,Kaur et al. (2025) [R0180],Filtro,3
+calidad,Kaur et al. (2025) [R0180],Rigor,2
+calidad,Kaur et al. (2025) [R0180],Credibilidad,0
+calidad,Kaur et al. (2025) [R0180],Relevancia,1
+calidad,Kaur et al. (2025) [R0180],Tercio inferior,sí
+calidad,Naussedat et al. (2025) [R0183],Q01,1
+calidad,Naussedat et al. (2025) [R0183],Q02,1
+calidad,Naussedat et al. (2025) [R0183],Q03,0
+calidad,Naussedat et al. (2025) [R0183],Q04,1
+calidad,Naussedat et al. (2025) [R0183],Q05,0
+calidad,Naussedat et al. (2025) [R0183],Q06,0
+calidad,Naussedat et al. (2025) [R0183],Q07,1
+calidad,Naussedat et al. (2025) [R0183],Q08,0
+calidad,Naussedat et al. (2025) [R0183],Q09,0
+calidad,Naussedat et al. (2025) [R0183],Q10,1
+calidad,Naussedat et al. (2025) [R0183],Q11,1
+calidad,Naussedat et al. (2025) [R0183],Total,6
+calidad,Naussedat et al. (2025) [R0183],Filtro,2
+calidad,Naussedat et al. (2025) [R0183],Rigor,2
+calidad,Naussedat et al. (2025) [R0183],Credibilidad,1
+calidad,Naussedat et al. (2025) [R0183],Relevancia,1
+calidad,Naussedat et al. (2025) [R0183],Tercio inferior,sí
+calidad,Y. Liu et al. (2025) [R0105],Q01,1
+calidad,Y. Liu et al. (2025) [R0105],Q02,1
+calidad,Y. Liu et al. (2025) [R0105],Q03,1
+calidad,Y. Liu et al. (2025) [R0105],Q04,1
+calidad,Y. Liu et al. (2025) [R0105],Q05,0
+calidad,Y. Liu et al. (2025) [R0105],Q06,1
+calidad,Y. Liu et al. (2025) [R0105],Q07,0
+calidad,Y. Liu et al. (2025) [R0105],Q08,0
+calidad,Y. Liu et al. (2025) [R0105],Q09,0
+calidad,Y. Liu et al. (2025) [R0105],Q10,1
+calidad,Y. Liu et al. (2025) [R0105],Q11,1
+calidad,Y. Liu et al. (2025) [R0105],Total,7
+calidad,Y. Liu et al. (2025) [R0105],Filtro,3
+calidad,Y. Liu et al. (2025) [R0105],Rigor,2
+calidad,Y. Liu et al. (2025) [R0105],Credibilidad,1
+calidad,Y. Liu et al. (2025) [R0105],Relevancia,1
+calidad,Y. Liu et al. (2025) [R0105],Tercio inferior,sí
+calidad,Fernandez et al. (2024) [R0228],Q01,1
+calidad,Fernandez et al. (2024) [R0228],Q02,1
+calidad,Fernandez et al. (2024) [R0228],Q03,0
+calidad,Fernandez et al. (2024) [R0228],Q04,1
+calidad,Fernandez et al. (2024) [R0228],Q05,0
+calidad,Fernandez et al. (2024) [R0228],Q06,1
+calidad,Fernandez et al. (2024) [R0228],Q07,1
+calidad,Fernandez et al. (2024) [R0228],Q08,0
+calidad,Fernandez et al. (2024) [R0228],Q09,0
+calidad,Fernandez et al. (2024) [R0228],Q10,1
+calidad,Fernandez et al. (2024) [R0228],Q11,1
+calidad,Fernandez et al. (2024) [R0228],Total,7
+calidad,Fernandez et al. (2024) [R0228],Filtro,2
+calidad,Fernandez et al. (2024) [R0228],Rigor,3
+calidad,Fernandez et al. (2024) [R0228],Credibilidad,1
+calidad,Fernandez et al. (2024) [R0228],Relevancia,1
+calidad,Fernandez et al. (2024) [R0228],Tercio inferior,sí
+calidad,Bischoff et al. (2026) [R0009],Q01,1
+calidad,Bischoff et al. (2026) [R0009],Q02,1
+calidad,Bischoff et al. (2026) [R0009],Q03,1
+calidad,Bischoff et al. (2026) [R0009],Q04,1
+calidad,Bischoff et al. (2026) [R0009],Q05,1
+calidad,Bischoff et al. (2026) [R0009],Q06,0
+calidad,Bischoff et al. (2026) [R0009],Q07,1
+calidad,Bischoff et al. (2026) [R0009],Q08,0
+calidad,Bischoff et al. (2026) [R0009],Q09,0
+calidad,Bischoff et al. (2026) [R0009],Q10,1
+calidad,Bischoff et al. (2026) [R0009],Q11,1
+calidad,Bischoff et al. (2026) [R0009],Total,8
+calidad,Bischoff et al. (2026) [R0009],Filtro,3
+calidad,Bischoff et al. (2026) [R0009],Rigor,3
+calidad,Bischoff et al. (2026) [R0009],Credibilidad,1
+calidad,Bischoff et al. (2026) [R0009],Relevancia,1
+calidad,Bischoff et al. (2026) [R0009],Tercio inferior,no
+calidad,Huang et al. (2026) [R0027],Q01,1
+calidad,Huang et al. (2026) [R0027],Q02,1
+calidad,Huang et al. (2026) [R0027],Q03,1
+calidad,Huang et al. (2026) [R0027],Q04,1
+calidad,Huang et al. (2026) [R0027],Q05,0
+calidad,Huang et al. (2026) [R0027],Q06,1
+calidad,Huang et al. (2026) [R0027],Q07,1
+calidad,Huang et al. (2026) [R0027],Q08,0
+calidad,Huang et al. (2026) [R0027],Q09,0
+calidad,Huang et al. (2026) [R0027],Q10,1
+calidad,Huang et al. (2026) [R0027],Q11,1
+calidad,Huang et al. (2026) [R0027],Total,8
+calidad,Huang et al. (2026) [R0027],Filtro,3
+calidad,Huang et al. (2026) [R0027],Rigor,3
+calidad,Huang et al. (2026) [R0027],Credibilidad,1
+calidad,Huang et al. (2026) [R0027],Relevancia,1
+calidad,Huang et al. (2026) [R0027],Tercio inferior,no
+calidad,Aryal et al. (2026) [R0132],Q01,1
+calidad,Aryal et al. (2026) [R0132],Q02,1
+calidad,Aryal et al. (2026) [R0132],Q03,1
+calidad,Aryal et al. (2026) [R0132],Q04,1
+calidad,Aryal et al. (2026) [R0132],Q05,0
+calidad,Aryal et al. (2026) [R0132],Q06,1
+calidad,Aryal et al. (2026) [R0132],Q07,1
+calidad,Aryal et al. (2026) [R0132],Q08,1
+calidad,Aryal et al. (2026) [R0132],Q09,0
+calidad,Aryal et al. (2026) [R0132],Q10,0
+calidad,Aryal et al. (2026) [R0132],Q11,1
+calidad,Aryal et al. (2026) [R0132],Total,8
+calidad,Aryal et al. (2026) [R0132],Filtro,3
+calidad,Aryal et al. (2026) [R0132],Rigor,4
+calidad,Aryal et al. (2026) [R0132],Credibilidad,0
+calidad,Aryal et al. (2026) [R0132],Relevancia,1
+calidad,Aryal et al. (2026) [R0132],Tercio inferior,no
+calidad,Akbas et al. (2026) [R0152],Q01,1
+calidad,Akbas et al. (2026) [R0152],Q02,1
+calidad,Akbas et al. (2026) [R0152],Q03,1
+calidad,Akbas et al. (2026) [R0152],Q04,1
+calidad,Akbas et al. (2026) [R0152],Q05,0
+calidad,Akbas et al. (2026) [R0152],Q06,1
+calidad,Akbas et al. (2026) [R0152],Q07,1
+calidad,Akbas et al. (2026) [R0152],Q08,1
+calidad,Akbas et al. (2026) [R0152],Q09,0
+calidad,Akbas et al. (2026) [R0152],Q10,1
+calidad,Akbas et al. (2026) [R0152],Q11,1
+calidad,Akbas et al. (2026) [R0152],Total,9
+calidad,Akbas et al. (2026) [R0152],Filtro,3
+calidad,Akbas et al. (2026) [R0152],Rigor,4
+calidad,Akbas et al. (2026) [R0152],Credibilidad,1
+calidad,Akbas et al. (2026) [R0152],Relevancia,1
+calidad,Akbas et al. (2026) [R0152],Tercio inferior,no
+calidad,Chavan y Krüger (2026) [R0231],Q01,1
+calidad,Chavan y Krüger (2026) [R0231],Q02,1
+calidad,Chavan y Krüger (2026) [R0231],Q03,1
+calidad,Chavan y Krüger (2026) [R0231],Q04,1
+calidad,Chavan y Krüger (2026) [R0231],Q05,1
+calidad,Chavan y Krüger (2026) [R0231],Q06,1
+calidad,Chavan y Krüger (2026) [R0231],Q07,1
+calidad,Chavan y Krüger (2026) [R0231],Q08,0
+calidad,Chavan y Krüger (2026) [R0231],Q09,0
+calidad,Chavan y Krüger (2026) [R0231],Q10,1
+calidad,Chavan y Krüger (2026) [R0231],Q11,1
+calidad,Chavan y Krüger (2026) [R0231],Total,9
+calidad,Chavan y Krüger (2026) [R0231],Filtro,3
+calidad,Chavan y Krüger (2026) [R0231],Rigor,4
+calidad,Chavan y Krüger (2026) [R0231],Credibilidad,1
+calidad,Chavan y Krüger (2026) [R0231],Relevancia,1
+calidad,Chavan y Krüger (2026) [R0231],Tercio inferior,no
+calidad,Finkel y Wurster (2026) [R0457],Q01,1
+calidad,Finkel y Wurster (2026) [R0457],Q02,1
+calidad,Finkel y Wurster (2026) [R0457],Q03,1
+calidad,Finkel y Wurster (2026) [R0457],Q04,1
+calidad,Finkel y Wurster (2026) [R0457],Q05,1
+calidad,Finkel y Wurster (2026) [R0457],Q06,0
+calidad,Finkel y Wurster (2026) [R0457],Q07,1
+calidad,Finkel y Wurster (2026) [R0457],Q08,1
+calidad,Finkel y Wurster (2026) [R0457],Q09,0
+calidad,Finkel y Wurster (2026) [R0457],Q10,1
+calidad,Finkel y Wurster (2026) [R0457],Q11,1
+calidad,Finkel y Wurster (2026) [R0457],Total,9
+calidad,Finkel y Wurster (2026) [R0457],Filtro,3
+calidad,Finkel y Wurster (2026) [R0457],Rigor,4
+calidad,Finkel y Wurster (2026) [R0457],Credibilidad,1
+calidad,Finkel y Wurster (2026) [R0457],Relevancia,1
+calidad,Finkel y Wurster (2026) [R0457],Tercio inferior,no
+calidad,Ren et al. (2026) [R0034],Q01,1
+calidad,Ren et al. (2026) [R0034],Q02,1
+calidad,Ren et al. (2026) [R0034],Q03,1
+calidad,Ren et al. (2026) [R0034],Q04,1
+calidad,Ren et al. (2026) [R0034],Q05,0
+calidad,Ren et al. (2026) [R0034],Q06,1
+calidad,Ren et al. (2026) [R0034],Q07,1
+calidad,Ren et al. (2026) [R0034],Q08,1
+calidad,Ren et al. (2026) [R0034],Q09,1
+calidad,Ren et al. (2026) [R0034],Q10,1
+calidad,Ren et al. (2026) [R0034],Q11,1
+calidad,Ren et al. (2026) [R0034],Total,10
+calidad,Ren et al. (2026) [R0034],Filtro,3
+calidad,Ren et al. (2026) [R0034],Rigor,4
+calidad,Ren et al. (2026) [R0034],Credibilidad,2
+calidad,Ren et al. (2026) [R0034],Relevancia,1
+calidad,Ren et al. (2026) [R0034],Tercio inferior,no
+calidad,Cho (2026) [R0052],Q01,1
+calidad,Cho (2026) [R0052],Q02,1
+calidad,Cho (2026) [R0052],Q03,1
+calidad,Cho (2026) [R0052],Q04,1
+calidad,Cho (2026) [R0052],Q05,1
+calidad,Cho (2026) [R0052],Q06,1
+calidad,Cho (2026) [R0052],Q07,1
+calidad,Cho (2026) [R0052],Q08,1
+calidad,Cho (2026) [R0052],Q09,0
+calidad,Cho (2026) [R0052],Q10,1
+calidad,Cho (2026) [R0052],Q11,1
+calidad,Cho (2026) [R0052],Total,10
+calidad,Cho (2026) [R0052],Filtro,3
+calidad,Cho (2026) [R0052],Rigor,5
+calidad,Cho (2026) [R0052],Credibilidad,1
+calidad,Cho (2026) [R0052],Relevancia,1
+calidad,Cho (2026) [R0052],Tercio inferior,no
+calidad,Ji et al. (2025) [R0063],Q01,1
+calidad,Ji et al. (2025) [R0063],Q02,1
+calidad,Ji et al. (2025) [R0063],Q03,1
+calidad,Ji et al. (2025) [R0063],Q04,1
+calidad,Ji et al. (2025) [R0063],Q05,1
+calidad,Ji et al. (2025) [R0063],Q06,0
+calidad,Ji et al. (2025) [R0063],Q07,1
+calidad,Ji et al. (2025) [R0063],Q08,1
+calidad,Ji et al. (2025) [R0063],Q09,1
+calidad,Ji et al. (2025) [R0063],Q10,1
+calidad,Ji et al. (2025) [R0063],Q11,1
+calidad,Ji et al. (2025) [R0063],Total,10
+calidad,Ji et al. (2025) [R0063],Filtro,3
+calidad,Ji et al. (2025) [R0063],Rigor,4
+calidad,Ji et al. (2025) [R0063],Credibilidad,2
+calidad,Ji et al. (2025) [R0063],Relevancia,1
+calidad,Ji et al. (2025) [R0063],Tercio inferior,no
+calidad,Morioka et al. (2025) [R0214],Q01,1
+calidad,Morioka et al. (2025) [R0214],Q02,1
+calidad,Morioka et al. (2025) [R0214],Q03,1
+calidad,Morioka et al. (2025) [R0214],Q04,1
+calidad,Morioka et al. (2025) [R0214],Q05,1
+calidad,Morioka et al. (2025) [R0214],Q06,0
+calidad,Morioka et al. (2025) [R0214],Q07,1
+calidad,Morioka et al. (2025) [R0214],Q08,1
+calidad,Morioka et al. (2025) [R0214],Q09,1
+calidad,Morioka et al. (2025) [R0214],Q10,1
+calidad,Morioka et al. (2025) [R0214],Q11,1
+calidad,Morioka et al. (2025) [R0214],Total,10
+calidad,Morioka et al. (2025) [R0214],Filtro,3
+calidad,Morioka et al. (2025) [R0214],Rigor,4
+calidad,Morioka et al. (2025) [R0214],Credibilidad,2
+calidad,Morioka et al. (2025) [R0214],Relevancia,1
+calidad,Morioka et al. (2025) [R0214],Tercio inferior,no
+calidad,Sun et al. (2026) [R0358],Q01,1
+calidad,Sun et al. (2026) [R0358],Q02,1
+calidad,Sun et al. (2026) [R0358],Q03,1
+calidad,Sun et al. (2026) [R0358],Q04,1
+calidad,Sun et al. (2026) [R0358],Q05,1
+calidad,Sun et al. (2026) [R0358],Q06,1
+calidad,Sun et al. (2026) [R0358],Q07,1
+calidad,Sun et al. (2026) [R0358],Q08,1
+calidad,Sun et al. (2026) [R0358],Q09,0
+calidad,Sun et al. (2026) [R0358],Q10,1
+calidad,Sun et al. (2026) [R0358],Q11,1
+calidad,Sun et al. (2026) [R0358],Total,10
+calidad,Sun et al. (2026) [R0358],Filtro,3
+calidad,Sun et al. (2026) [R0358],Rigor,5
+calidad,Sun et al. (2026) [R0358],Credibilidad,1
+calidad,Sun et al. (2026) [R0358],Relevancia,1
+calidad,Sun et al. (2026) [R0358],Tercio inferior,no
+calidad,Naqvi et al. (2024) [R0217],Q01,1
+calidad,Naqvi et al. (2024) [R0217],Q02,1
+calidad,Naqvi et al. (2024) [R0217],Q03,1
+calidad,Naqvi et al. (2024) [R0217],Q04,1
+calidad,Naqvi et al. (2024) [R0217],Q05,1
+calidad,Naqvi et al. (2024) [R0217],Q06,1
+calidad,Naqvi et al. (2024) [R0217],Q07,1
+calidad,Naqvi et al. (2024) [R0217],Q08,1
+calidad,Naqvi et al. (2024) [R0217],Q09,1
+calidad,Naqvi et al. (2024) [R0217],Q10,1
+calidad,Naqvi et al. (2024) [R0217],Q11,1
+calidad,Naqvi et al. (2024) [R0217],Total,11
+calidad,Naqvi et al. (2024) [R0217],Filtro,3
+calidad,Naqvi et al. (2024) [R0217],Rigor,5
+calidad,Naqvi et al. (2024) [R0217],Credibilidad,2
+calidad,Naqvi et al. (2024) [R0217],Relevancia,1
+calidad,Naqvi et al. (2024) [R0217],Tercio inferior,no
+calidad,Ulan uulu et al. (2026) [R0220],Q01,1
+calidad,Ulan uulu et al. (2026) [R0220],Q02,1
+calidad,Ulan uulu et al. (2026) [R0220],Q03,1
+calidad,Ulan uulu et al. (2026) [R0220],Q04,1
+calidad,Ulan uulu et al. (2026) [R0220],Q05,1
+calidad,Ulan uulu et al. (2026) [R0220],Q06,1
+calidad,Ulan uulu et al. (2026) [R0220],Q07,1
+calidad,Ulan uulu et al. (2026) [R0220],Q08,1
+calidad,Ulan uulu et al. (2026) [R0220],Q09,1
+calidad,Ulan uulu et al. (2026) [R0220],Q10,1
+calidad,Ulan uulu et al. (2026) [R0220],Q11,1
+calidad,Ulan uulu et al. (2026) [R0220],Total,11
+calidad,Ulan uulu et al. (2026) [R0220],Filtro,3
+calidad,Ulan uulu et al. (2026) [R0220],Rigor,5
+calidad,Ulan uulu et al. (2026) [R0220],Credibilidad,2
+calidad,Ulan uulu et al. (2026) [R0220],Relevancia,1
+calidad,Ulan uulu et al. (2026) [R0220],Tercio inferior,no
+calidad,Estudios con 1 punto,Q01,18
+calidad,Estudios con 1 punto,Q02,20
+calidad,Estudios con 1 punto,Q03,18
+calidad,Estudios con 1 punto,Q04,17
+calidad,Estudios con 1 punto,Q05,9
+calidad,Estudios con 1 punto,Q06,11
+calidad,Estudios con 1 punto,Q07,16
+calidad,Estudios con 1 punto,Q08,10
+calidad,Estudios con 1 punto,Q09,5
+calidad,Estudios con 1 punto,Q10,16
+calidad,Estudios con 1 punto,Q11,20
+calidad,Estudios con 1 punto,Total,—
+calidad,Estudios con 1 punto,Filtro,—
+calidad,Estudios con 1 punto,Rigor,—
+calidad,Estudios con 1 punto,Credibilidad,—
+calidad,Estudios con 1 punto,Relevancia,—
+calidad,Estudios con 1 punto,Tercio inferior,—
+calidad_distribucion,3,Estudios,1
+calidad_distribucion,4,Estudios,2
+calidad_distribucion,6,Estudios,2
+calidad_distribucion,7,Estudios,2
+calidad_distribucion,8,Estudios,3
+calidad_distribucion,9,Estudios,3
+calidad_distribucion,10,Estudios,5
+calidad_distribucion,11,Estudios,2
+fiabilidad,Principal · M_3_categorias,Estudios,20
+fiabilidad,Principal · M_3_categorias,Acuerdos/pares,211/220
+fiabilidad,Principal · M_3_categorias,p₀ (IC 95 %),"0,959 (0,932 a 0,982)"
+fiabilidad,Principal · M_3_categorias,κ (IC 95 %),"0,936 (0,894 a 0,971)"
+fiabilidad,Principal · M_3_categorias,PABAK (IC 95 %),"0,939 (0,898 a 0,973)"
+fiabilidad,Principal · M_binaria,Estudios,20
+fiabilidad,Principal · M_binaria,Acuerdos/pares,217/220
+fiabilidad,Principal · M_binaria,p₀ (IC 95 %),"0,986 (0,973 a 1,000)"
+fiabilidad,Principal · M_binaria,κ (IC 95 %),"0,956 (0,906 a 1,000)"
+fiabilidad,Principal · M_binaria,PABAK (IC 95 %),"0,973 (0,945 a 1,000)"
+fiabilidad,Principal · Q,Estudios,20
+fiabilidad,Principal · Q,Acuerdos/pares,213/220
+fiabilidad,Principal · Q,p₀ (IC 95 %),"0,968 (0,945 a 0,991)"
+fiabilidad,Principal · Q,κ (IC 95 %),"0,921 (0,845 a 0,975)"
+fiabilidad,Principal · Q,PABAK (IC 95 %),"0,936 (0,891 a 0,982)"
+fiabilidad,Sin los 3 del piloto (no registrado) · M_3_categorias,Estudios,17
+fiabilidad,Sin los 3 del piloto (no registrado) · M_3_categorias,Acuerdos/pares,180/187
+fiabilidad,Sin los 3 del piloto (no registrado) · M_3_categorias,p₀ (IC 95 %),"0,963 (0,936 a 0,984)"
+fiabilidad,Sin los 3 del piloto (no registrado) · M_3_categorias,κ (IC 95 %),"0,941 (0,897 a 0,976)"
+fiabilidad,Sin los 3 del piloto (no registrado) · M_3_categorias,PABAK (IC 95 %),"0,944 (0,904 a 0,976)"
+fiabilidad,Sin los 3 del piloto (no registrado) · M_binaria,Estudios,17
+fiabilidad,Sin los 3 del piloto (no registrado) · M_binaria,Acuerdos/pares,185/187
+fiabilidad,Sin los 3 del piloto (no registrado) · M_binaria,p₀ (IC 95 %),"0,989 (0,973 a 1,000)"
+fiabilidad,Sin los 3 del piloto (no registrado) · M_binaria,κ (IC 95 %),"0,966 (0,913 a 1,000)"
+fiabilidad,Sin los 3 del piloto (no registrado) · M_binaria,PABAK (IC 95 %),"0,979 (0,947 a 1,000)"
+fiabilidad,Sin los 3 del piloto (no registrado) · Q,Estudios,17
+fiabilidad,Sin los 3 del piloto (no registrado) · Q,Acuerdos/pares,180/187
+fiabilidad,Sin los 3 del piloto (no registrado) · Q,p₀ (IC 95 %),"0,963 (0,936 a 0,989)"
+fiabilidad,Sin los 3 del piloto (no registrado) · Q,κ (IC 95 %),"0,908 (0,819 a 0,972)"
+fiabilidad,Sin los 3 del piloto (no registrado) · Q,PABAK (IC 95 %),"0,925 (0,872 a 0,979)"
+adjudicaciones,Filas F cambiadas por R3 · principal (n = 400),Valor,"4 (1,0 %): 3 «Corregir valor», 1 «Corregir página o evidencia»"
+adjudicaciones,Filas F cambiadas por R3 · sin_piloto (n = 340),Valor,"3 (0,9 %): 2 «Corregir valor», 1 «Corregir página o evidencia»"
+adjudicaciones,Adjudicaciones · bloque F,Valor,"3: a favor de R2 0, de R3 3, tercer valor 0; elección A 2, B 1"
+adjudicaciones,Adjudicaciones · bloque M,Valor,"9: a favor de R2 3, de R3 6, tercer valor 0; elección A 1, B 8"
+adjudicaciones,Adjudicaciones · bloque Q,Valor,"7: a favor de R2 3, de R3 4, tercer valor 0; elección A 4, B 3"
+adjudicaciones,Adjudicaciones · bloque total,Valor,"19: a favor de R2 6, de R3 13, tercer valor 0; elección A 7, B 12"

@@ -1,0 +1,23 @@
+id,campo,valor,paginas,evidencia
+R0063,M02,D,7,"Límite: la voz solo se usa como comandos para controlar la guía, no para capturar conocimiento; ""They then practice ceramic-making by hand while using voice commands"""
+R0063,M03,E,8,"""The hardware includes a pottery wheel, a webcam, and a Quest 3 headset as the display device."""
+R0063,M04,E,7; 13,"Límite: el modelo generativo produce sugerencias de guía, evaluadas solo por percepción de usuarios en la encuesta (p. 13); ""text-based suggestions are generated using personalized prompts of different skill levels with OpenAI API"""
+R0063,M05,E,13,"Límite: practicantes experimentados e instructores usan el sistema y comentan sus sugerencias, sin revisión sistemática del contenido; ""Four participants felt that the instructions were not personalized and contextualized beyond shape-based feedback"""
+R0063,M06,N,buscado en pp. 1-25,Ausencia: no se trata el ruido acústico del entorno
+R0063,M07,N,buscado en pp. 1-25,Ausencia: no se trata un idioma del conocimiento distinto del inglés
+R0063,M08,N,buscado en pp. 1-25,Ausencia: no se trata el tamaño de empresa (micro o pequeña)
+R0063,M09,N,buscado en pp. 1-25,Ausencia: no se trata la conectividad limitada ni el funcionamiento sin conexión
+R0063,M10,N,buscado en pp. 1-25,Ausencia: no se mide el costo ni el esfuerzo de documentar o capturar el conocimiento
+R0063,M11,D,20,"Límite: la encuesta recoge mejora percibida de habilidades de novatos, pero los autores declaran que no miden resultados de aprendizaje; ""While these methods revealed rich perceptions and interactions, they do not capture the effectiveness of system features or learning outcomes."""
+R0063,M12,D,19,"""this setting may not fully reflect the complexities of real-world craft learning"""
+R0063,Q01,1,11,"""Additionally, we used a modified System Usability Scale (SUS) survey with a 5-point Likert scale"""
+R0063,Q02,1,2,"""To address this gap, we present an AI-MR ceramic guiding system as a design probe to examine its implications for craft learning"""
+R0063,Q03,1,9,"""six participants in the experienced group (two instructors, two proficient practitioners, and two experienced practitioners"""
+R0063,Q04,1,3,"""We position our system as a design probe, a tool to initiate dialogue with the target group, deepen understanding of human experiences"""
+R0063,Q05,1,9,"""by attracting participants from different backgrounds and ensuring they had no prior exposure to the system"""
+R0063,Q06,0,buscado en pp. 1-25,Ausencia: no hay condición de comparación; los autores declaran que no hubo comparación con línea base (p. 11)
+R0063,Q07,1,10,"""During the task sessions, we took handwritten notes to document the activities of participants"""
+R0063,Q08,1,10,"""The first and third authors collaboratively coded the transcripts."""
+R0063,Q09,0,buscado en pp. 1-25,Ausencia: los autores no examinan su propio papel ni su posible sesgo al evaluar su propio artefacto
+R0063,Q10,1,20,"""Novices learners view the system as a complementary tool to human instructors"""
+R0063,Q11,1,20,"""Designing for inclusive use offers promising directions for future research."""

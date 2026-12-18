@@ -1,0 +1,23 @@
+id,campo,valor,paginas,evidencia
+R0192,M02,N,buscado en pp. 1-5,Ausencia: captura o procesamiento de habla de personas
+R0192,M03,N,buscado en pp. 1-5,Ausencia: captura o procesamiento de imágenes o video
+R0192,M04,D,3,"Límite: ""This module is particularly important to ensure the correctness of (semi-)automatically generated knowledge."" El agente LLM del prototipo solo presenta conocimiento ya almacenado; no se evalúa ninguna salida generada"
+R0192,M05,D,3,"""This module enables domain experts to validate and approve generated knowledge [4]."""
+R0192,M06,N,buscado en pp. 1-5,Ausencia: ruido acústico del entorno
+R0192,M07,N,buscado en pp. 1-5,Ausencia: idioma del conocimiento capturado distinto del inglés
+R0192,M08,N,buscado en pp. 1-5,Ausencia: empresa micro o pequeña
+R0192,M09,N,buscado en pp. 1-5,Ausencia: funcionamiento sin conexión o en el borde
+R0192,M10,N,buscado en pp. 1-5,Ausencia: medición del costo o el esfuerzo de documentar o capturar el conocimiento
+R0192,M11,D,1,"Límite: ""PERKS aims to improve operational efficiency and worker performance while enabling knowledge transfer across industries."""
+R0192,M12,D,2,"Límite: ""will implement a first version of the digital solution to be deployed and tested in BEKO Europe, Fagor Automation and Siemens"""
+R0192,Q01,0,buscado en pp. 1-5,Ausencia: datos empíricos recogidos y analizados; solo describe el proyecto y un ejemplo de ejecución del prototipo
+R0192,Q02,1,1,"""PERKS objectives are standardizing the digital representation of procedures, investigating the best methods and technologies to elicit procedures from documents and people experience"""
+R0192,Q03,1,3,"Límite: ""Beko Europe manufactures home appliances in large factories."" Sector y tipo de organización explícitos; la fuente de los datos (procedimientos LOTO) solo se describe en general"
+R0192,Q04,0,buscado en pp. 1-5,Ausencia: diseño de evaluación y su justificación
+R0192,Q05,0,buscado en pp. 1-5,Ausencia: estrategia de selección de participantes casos o datos
+R0192,Q06,0,buscado en pp. 1-5,Ausencia: condición de comparación
+R0192,Q07,0,buscado en pp. 1-5,Ausencia: descripción de la recogida de datos y medidas definidas
+R0192,Q08,0,buscado en pp. 1-5,Ausencia: proceso de análisis de datos y datos que sostengan hallazgos
+R0192,Q09,0,buscado en pp. 1-5,Ausencia: examen crítico del papel o sesgo de los investigadores
+R0192,Q10,0,buscado en pp. 1-5,Ausencia: hallazgos apoyados en resultados; solo afirmaciones sobre la ventaja del enfoque
+R0192,Q11,1,2,"""represent a blueprint for a large set of corporate scenarios beyond the boundaries of the project scope"""

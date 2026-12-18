@@ -1,0 +1,111 @@
+{
+  "modo": "test-retest de R2",
+  "n": 50,
+  "binario_principal": {
+    "n": 50,
+    "categorias": [
+      "Pasa",
+      "Excluir"
+    ],
+    "filas": "R2 vigente",
+    "columnas": "R2 retest",
+    "p0": 0.96,
+    "pe": 0.596,
+    "kappa": 0.9009900990099009,
+    "nivel_McHugh": "fuerte",
+    "IC95_bootstrap_percentil": [
+      0.7319034852546918,
+      1.0
+    ],
+    "B": 2000,
+    "semilla": 20261101,
+    "remuestras_indefinidas": 0,
+    "tabla": [
+      [
+        13,
+        2
+      ],
+      [
+        0,
+        35
+      ]
+    ],
+    "prevalencia": {
+      "R2 vigente": {
+        "Pasa": 0.3,
+        "Excluir": 0.7
+      },
+      "R2 retest": {
+        "Pasa": 0.26,
+        "Excluir": 0.74
+      }
+    },
+    "PABAK": 0.9199999999999999,
+    "Byrt_indice_prevalencia": -0.44,
+    "Byrt_indice_sesgo": 0.04
+  },
+  "tres_categorias": {
+    "n": 50,
+    "categorias": [
+      "Incluir",
+      "Dudoso",
+      "Excluir"
+    ],
+    "filas": "R2 vigente",
+    "columnas": "R2 retest",
+    "p0": 0.94,
+    "pe": 0.5724,
+    "kappa": 0.8596819457436855,
+    "nivel_McHugh": "fuerte",
+    "IC95_bootstrap_percentil": [
+      0.6695931147622894,
+      1.0
+    ],
+    "B": 2000,
+    "semilla": 20261101,
+    "remuestras_indefinidas": 0,
+    "tabla": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        10,
+        2
+      ],
+      [
+        0,
+        0,
+        35
+      ]
+    ],
+    "prevalencia": {
+      "R2 vigente": {
+        "Incluir": 0.04,
+        "Dudoso": 0.26,
+        "Excluir": 0.7
+      },
+      "R2 retest": {
+        "Incluir": 0.06,
+        "Dudoso": 0.2,
+        "Excluir": 0.74
+      }
+    },
+    "PABAK": 0.9099999999999999
+  },
+  "procedencia": {
+    "fecha": "2026-11-15T13:22:26-05:00",
+    "script_commit": "b5251a143597ad707a315f276b8b050efdde6901",
+    "script_con_cambios_sin_commit": false,
+    "python": "3.13.9",
+    "numpy": "2.5.4",
+    "entradas_sha256": {
+      "R2_cribado_TR_20261101_v3.csv": "3ac41aa6ddf74779d14db2002aed61c08849641cf12b44d0c24c967684f334d6",
+      "R2_lote_retest_20261115.csv": "b1c4b806b47abfc0c1f50bfb683b42e7a60389dc2ebd12a3ba2fcad813eff8dd",
+      "RSL_unicos_20261101_revisado.csv": "0f738da8c1e57e29a014e7f65e6a77d71bc892fcdd3706e119af828e2eaf4f5a",
+      "lista_retest_20261115.md": "6e311e02de6f14b7afc279252015c85b6d2bf559ad05c549c4dc3394524a1817"
+    }
+  }
+}

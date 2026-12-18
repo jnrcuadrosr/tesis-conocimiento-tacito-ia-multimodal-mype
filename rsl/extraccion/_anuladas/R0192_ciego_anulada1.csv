@@ -1,0 +1,22 @@
+id,campo,valor,paginas,evidencia
+R0192,M02,N,buscado en pp. 1-5,Ausencia: no se captura ni procesa habla; el agente conversacional es textual
+R0192,M03,N,buscado en pp. 1-5,Ausencia: no se capturan ni procesan imágenes ni video
+R0192,M05,D,3,"""This module enables domain experts to validate and approve generated knowledge"""
+R0192,M06,N,buscado en pp. 1-5,Ausencia: no se trata el ruido acústico del entorno
+R0192,M07,N,buscado en pp. 1-5,Ausencia: no se declara el idioma del conocimiento ni se trata un idioma distinto del inglés
+R0192,M08,N,buscado en pp. 1-5,Ausencia: no se trata la micro o pequeña empresa; el caso es una empresa con fábricas grandes
+R0192,M09,N,buscado en pp. 1-5,Ausencia: no se trata el funcionamiento sin conexión ni la conectividad
+R0192,M10,N,buscado en pp. 1-5,Ausencia: no se trata ni se mide el costo o el esfuerzo de documentar o capturar el conocimiento
+R0192,M11,D,1,"Límite: transferencia entre industrias y desempeño del trabajador como objetivo, sin medición; ""PERKS aims to improve operational efficiency and worker performance while enabling knowledge transfer across industries"""
+R0192,M12,D,2,"""The developed tools will be integrated into real-world industrial settings to assess their impact"""
+R0192,Q01,0,buscado en pp. 1-5,Ausencia: no presenta datos empíricos recogidos y analizados; describe el proyecto y un prototipo con un ejemplo de ejecución
+R0192,Q02,1,2,"Límite: objetivos del proyecto, justificados en el resumen por la dificultad de gestionar el conocimiento procedimental; ""PERKS objectives are standardizing the digital representation of procedures, investigating the best methods and technologies to elicit procedures from documents and people experience"""
+R0192,Q03,0,buscado en pp. 1-5,Ausencia: identifica el sector y la empresa (procedimientos LOTO) pero no quiénes son los expertos o participantes ni de dónde vienen los datos del prototipo
+R0192,Q04,0,buscado en pp. 1-5,Ausencia: no hay diseño de investigación ni justificación de los métodos
+R0192,Q05,0,buscado en pp. 1-5,Ausencia: no se explica la selección de participantes, casos o datos
+R0192,Q06,0,buscado en pp. 1-5,Ausencia: no hay evaluación ni condición de comparación
+R0192,Q07,0,buscado en pp. 1-5,Ausencia: no se describe la recogida de datos ni se definen medidas
+R0192,Q08,0,buscado en pp. 1-5,Ausencia: no hay análisis de datos
+R0192,Q09,0,buscado en pp. 1-5,Ausencia: los autores no examinan su propio papel ni su posible sesgo
+R0192,Q10,0,buscado en pp. 1-5,Ausencia: no hay hallazgos derivados de resultados; solo se describe el prototipo y su ventaja
+R0192,Q11,1,2,"""Those represent a blueprint for a large set of corporate scenarios beyond the boundaries of the project scope"""

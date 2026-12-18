@@ -1,0 +1,4 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0324,Excluir,EC1,"Dataset y benchmark de visión para reconocer pasos de ensamblaje y errores en video; no captura ni transfiere conocimiento experto.","p. 1, Abstract; p. 3, sec. 3.1; p. 8, sec. 6","1-11"
+R0358,Incluir,,"VLM ajustado con trazas de expertos patronistas capturadas en CAD para transferir conocimiento tácito a novatos; confección de prendas; evaluado con usuarios.","p. 1-2, Abstract y sec. 1; p. 6, sec. 4.2; p. 8-9, sec. 5.2-5.3","1-13"
+R0409,Excluir,EC2,"Límite: minería de texto y clustering de artículos en una biblioteca digital académica; sin componente manufacturero ni artesanal; tampoco captura pericia humana (EC1).","p. 1, Resumo; p. 7, sec. 3; p. 18, sec. 6","1-20"

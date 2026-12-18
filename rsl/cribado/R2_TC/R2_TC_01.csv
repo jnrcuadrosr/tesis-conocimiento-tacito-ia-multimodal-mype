@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0042,Excluir,EC1,"Límite: marco conceptual LLM convierte discusiones de expertos en requisitos para instanciar simulaciones; no hace reutilizable el saber hacer experto; caso teórico sin implementación.","p. 1, resumen; p. 3, sec. 3.2; p. 5, sec. 4; p. 6, sec. 5","1-6"
+R0055,Excluir,EC1,"Asistentes GPT-4 con RAG sobre artículos científicos y manuales de máquinas; no capturan experiencia de expertos u operarios, solo documentación existente.","p. 3, sec. 2.1; p. 4, sec. 4.1; p. 8, sec. 8.4.1","1-24"
+R0102,Excluir,EC1,"Benchmark de traducción por LLM de premisas sintéticas (rangos de parámetros de vehículos) a código Python; no captura conocimiento humano real. PDF: preprint arXiv.","p. 3, sec. 2.6; p. 7, sec. 7","1-8"
+R0110,Excluir,IC2,"Extracción por LLM de conocimiento procedimental a grafo, pero sobre procedimientos domésticos de WikiHow; contexto industrial solo como trabajo futuro. PDF: preprint arXiv.","p. 5, sec. 3; p. 15, sec. 9","1-19"
+R0112,Excluir,EC1,"Límite: grafo de conocimiento construido por LLM desde artículos, revisiones y guías de mecanizado CNC; no captura saber de expertos u operarios. PDF: preprint arXiv.","p. 6, sec. 3.2; p. 9-10, sec. 4.1, tabla 1","1-20"

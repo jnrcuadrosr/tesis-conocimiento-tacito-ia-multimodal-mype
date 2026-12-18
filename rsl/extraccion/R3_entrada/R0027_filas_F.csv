@@ -1,0 +1,21 @@
+id,campo,valor,paginas,evidencia
+R0027,F01,"Huang, Z.; Luo, J.; Fu, H.; Kong, C.; Zhang, Z.; Hu, X.; Yang, S.; Cao, Y. Automated Text-to-SWRL Rule Generation for Tolerance Specification Knowledge Graphs with LLM and RAG. Procedia CIRP 145 (2026) 67–72","p. 1, encabezado","""Automated Text-to-SWRL Rule Generation for Tolerance Specification Knowledge Graphs with LLM and RAG"""
+R0027,F02,2026,línea del registro,"El PDF muestra el mismo año (p. 1): ""Procedia CIRP 145 (2026) 67–72"""
+R0027,F03,China,"p. 1, afiliaciones","""School of Mechanical Engineering, Zhejiang University, Hangzhou, 310058, China"""
+R0027,F04,Ponencia,línea del registro,"El PDF coincide (p. 1): ""19th CIRP Conference on Computer-Aided Tolerancing (CAT 2026)"""
+R0027,F05,Ciencia del diseño,"p. 1, resumen","""this paper proposes a novel framework that integrates Large Language Models (LLMs) with Retrieval-Augmented Generation (RAG) to automate the generation of executable SWRL"""
+R0027,F06,especificación de tolerancias en diseño y fabricación de productos (manufactura),"p. 1, sec. 1","""Tolerance specification is a critical and knowledge-intensive task in product design and manufacturing"""
+R0027,F07,No aplica,buscado en pp. 1-6,Ausencia: no hay empresa en el caso; los datos son reglas tomadas de normas ISO/ASME y de literatura industrial (pp. 5-6)
+R0027,F08,Tácito ; Experto o de dominio,"p. 6, Conclusion; p. 1, resumen","Límite: «tacit» aparece solo en la conclusión; los datos evaluados son reglas de normas y literatura (experto o de dominio, resumen p. 1). ""transforming the tacit knowledge of"""
+R0027,F09,Texto,"p. 1, resumen","""to automate the generation of executable SWRL from natural language descriptions"""
+R0027,F10,"Modelo de lenguaje (DeepSeek-R1-Distill-Qwen32B, generativo) ; Otro: recuperación aumentada (RAG) con modelo de embeddings densos (bge-M3)","p. 4, sec. 4.2 y 4.3","""The generator core utilizes the DeepSeek-R1-Distill-Qwen32B model."""
+R0027,F11,Sí: en el Workflow3 (Human-in-the-Loop) una persona selecciona la regla final entre los candidatos generados,"p. 6, sec. 6","Límite: no se dice que la persona sea experta del dominio ni quién es. ""requiring only minimal human oversight to finalize"""
+R0027,F12,NI,buscado en pp. 1-6,Ausencia: no se informa si el sistema funciona sin conexión ni dónde se ejecuta el modelo
+R0027,F13,NI,"buscado en pp. 1-6; ejemplos en pp. 3, 5","Límite: ejemplos en inglés (Fig. 1, Tabla 1). Ausencia: no se declara el idioma del conocimiento capturado"
+R0027,F14,No,buscado en pp. 1-6,Ausencia: no se trata el ruido acústico
+R0027,F15,Artificial,"p. 5, sec. 6","""We evaluated the framework using a dataset of 105 tolerance specification rules collected from ISO/ASME standards"""
+R0027,F16,Execution Accuracy (EX),"p. 6, sec. 6","""Accuracy (EX), which verifies the functional correctness of generated SWRL rules by executing them"""
+R0027,F17,"Execution Accuracy sobre 105 reglas: Workflow1 (generación única, línea base) 39.05%; Workflow2 (filtrado de k = 10 candidatos por un agente LLM) 68.57%; Workflow3 (Human-in-the-Loop) 88.57%. Errores restantes: omisión de clase y confusión semántica. En los 3 casos, Protégé señaló errores sintácticos corregidos a mano.","p. 6, sec. 6 y Fig. 5; p. 5, sec. 5","Paráfrasis: Fig. 5 y texto de la sec. 6 dan 39.05%, 68.57% y 88.57% para los tres flujos; sec. 5 describe la corrección manual tras la verificación en Protégé"
+R0027,F18,No,buscado en pp. 1-6,"Ausencia: no se mide el costo ni el esfuerzo de documentar; los autores afirman, sin medirlo, que se reduce el trabajo de redactar reglas a mano (p. 6)"
+R0027,F19,No,buscado en pp. 1-6,Ausencia: no se mide la transferencia del conocimiento a otras personas
+R0027,F20,Persisten alucinaciones residuales: clases confundidas u omitidas (errores de omisión de clase y de confusión semántica).,"p. 6, sec. 6 y Conclusion","""However, residual hallucinations such as confused or missing classes still occur."""

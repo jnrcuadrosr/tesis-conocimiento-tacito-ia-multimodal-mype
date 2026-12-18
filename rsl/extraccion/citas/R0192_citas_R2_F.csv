@@ -1,0 +1,21 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0192,F01,1,PERKS: Eliciting and Exploiting Procedural Knowledge in Industry 5.0,p. 1,hallada,1,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F02,1,© 2024 Copyright for this paper by its authors.,línea del registro,hallada,1,sin página en paginas,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F03,1,"Onlim GmbH, Weintraubengasse 22, A-1020 Wien, Austria","p. 1, afiliaciones",hallada,1,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F04,1,RuleML+RR'24: Companion Proceedings of the 8th International Joint Conference on Rules and Reasoning,línea del registro,hallada,1,sin página en paginas,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F05,1,This paper presents the PERKS research project,"p. 1, sec. 1; p. 3, sec. 4.2",hallada,1,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F06,1,Beko Europe manufactures home appliances in large factories.,"p. 3, sec. 4.2",hallada,3,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F08,1,The PERKS project supports the holistic governance of industrial Procedural Knowledge (PK),"p. 1, sec. 1",hallada,1,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F09,1,automated extraction of procedural knowledge from unstructured text,"p. 2, sec. 4.1",hallada,2,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F10,1,We prototyped an LLM-based conversational agent that can make use of the procedural knowledge stored in a knowledge graph,"p. 3, sec. 4.2; p. 4",hallada,3,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F11,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F12,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F13,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F14,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F15,1,Listing 2 shows an excerpt from a run of the agent,"p. 4, sec. 4.2",hallada en otra página (5),5,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F16,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F17,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F18,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F19,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F20,1,This prototype only implements the conversational AI module supported by a primitive representation of a procedure,"p. 3, sec. 4.2",hallada,3,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b

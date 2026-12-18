@@ -1,0 +1,21 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0063,F01,1,"Hongfei Ji, Peiyu Hu, and Dina EL-Zanfaly. 2025. Reshaping Craft Learning","p. 1, ACM Reference Format",hallada,1,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F02,1,© 2025 Copyright held by the owner/author(s).,línea del registro,hallada,1,sin página en paginas,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F03,1,"Pittsburgh, Pennsylvania, USA","p. 1, afiliaciones",hallada,1,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F04,1,Designing Interactive Systems Conference,línea del registro,hallada,"1, 21, 22",sin página en paginas,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F05,1,"We adopt a Research through Design (RtD) process, a research approach that","p. 4, sec. 3",hallada,4,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F06,1,"Ceramics, and particularly wheel-throwing, a foundational technique in ceramics","p. 2, sec. 1",hallada,2,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F07,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F08,1,The system should support the transfer of both explicit and tacit knowledge by providing structured processes for practitioners at all skill levels.,"p. 6, sec. 3.1.4",hallada,6,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F09,1,capture the outline of the object being shaped and identify critical features,"p. 7, sec. 3.2.1-3.2.2; p. 5, sec. 3.1.3",hallada,7,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F10,1,text-based suggestions are generated using personalized prompts of different skill levels with OpenAI API,"p. 7, sec. 3.2.2; p. 8, fig. 6",hallada,7,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F11,1,"In addition, we consulted with our instructor for professional feedback using a demo video of the system.","p. 4, sec. 3.1.2; pp. 9, 13",hallada,4,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F12,1,text-based suggestions are generated using personalized prompts of different skill levels with OpenAI API,"p. 7, sec. 3.2.2",hallada,7,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F13,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F14,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F15,1,The user study was conducted primarily in a controlled lab environment with a limited number of participants.,"p. 19, sec. 5.4.3",hallada,19,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F16,1,we used a modified System Usability Scale (SUS) survey with a 5-point Likert scale,"p. 11, sec. 3.3.3; pp. 12-14",hallada,11,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F17,1,"Based on the survey results, the MR system significantly reduced the perceived difficulty of learning wheel-throwing","p. 11, sec. 3.3.3; p. 12, sec. 4.1.2; p. 13, sec. 4.2.1 y 4.3",hallada,12,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F18,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F19,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec
+R2,R0063,F20,1,this setting may not fully reflect the complexities of real-world craft learning.,"p. 19, sec. 5.4.1-5.4.3; p. 20",hallada,19,,51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec

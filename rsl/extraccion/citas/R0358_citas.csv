@@ -1,0 +1,94 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0358,F01,1,TailorCoPilot: Enabling Agentic Pattern Making with Version-Controlled State Tracking,"p. 1; p. 2, ACM Reference Format",hallada,"1, 2, 3, 5, 7, 9, 11, 13",,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F02,1,© 2026 Copyright held by the owner/author(s).,línea del registro,hallada,1,sin página en paginas,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F03,1,"Shanghai, China","p. 1, afiliaciones",hallada,1,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F04,1,The 39th Annual ACM Symposium on User Interface Software and Technology,línea del registro,hallada,2,sin página en paginas,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F05,1,"we present TailorCoPilot, an agentic pattern-making system built upon a specially designed","p. 1, Abstract",hallada,1,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F06,1,"Experience-driven manufacturing, such as garment pattern making, faces a severe generational skills gap","p. 1, Abstract",hallada,1,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F07,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F08,1,"To digitize tacit pattern-making knowledge, TailorTrace follows","p. 5, sec. 4.1.2; p. 9, sec. 5.3 y 6.1",hallada,5,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F08,2,expert-authored TailorTrace data offers critical procedural guidance,"p. 5, sec. 4.1.2; p. 9, sec. 5.3 y 6.1",hallada,9,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F08,3,making expert process knowledge usable during pattern making,"p. 5, sec. 4.1.2; p. 9, sec. 5.3 y 6.1",hallada,9,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F09,1,with parameters defined by mouse or keyboard input events,"p. 5, sec. 4.1.1-4.1.2; p. 6, sec. 4.2",hallada,5,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F09,2,rendered images of the 3D garment,"p. 5, sec. 4.1.1-4.1.2; p. 6, sec. 4.2",hallada,5,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F09,3,comprising 56 foundational traces sourced from pattern-making textbooks,"p. 5, sec. 4.1.1-4.1.2; p. 6, sec. 4.2",hallada,6,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F10,1,"we utilized this dataset to fine-tune the Qwen3-VL-8B [57] model, yielding the core reasoning engine for TailorCoPilot","p. 6, sec. 4.2",hallada,6,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F10,2,"we utilized Gemini [9, 16] to generate unstructured, natural language descriptions","p. 6, sec. 4.2",hallada,6,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F11,1,which domain experts manually verified and corrected when necessary for technical accuracy and authentic terminology,"p. 6, sec. 4.2; p. 8, sec. 5.1",hallada,6,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F11,2,each sampled artifact was independently rated by two experts,"p. 6, sec. 4.2; p. 8, sec. 5.1",hallada,8,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F12,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F13,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F14,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F15,1,The current evidence is limited to bounded pattern-revision tasks in a controlled setting,"p. 2, nota 1; p. 10, sec. 6.3",hallada,2,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F16,1,"We measured task success, completion time, expert-rated artifact quality, and NASA-TLX [20].","p. 8, sec. 5.1-5.2; p. 9, sec. 5.3; p. 10, Tabla 2",hallada,8,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F17,0,,"p. 8, sec. 5.2; p. 9, sec. 5.2-5.3; p. 10, Tabla 2",no aplica,,evidencia «Paráfrasis:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F18,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F19,1,evaluating its capacity to close the generational knowledge gap between experts and beginners,"p. 7, sec. 5; p. 10, sec. 6.3",hallada,7,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,F20,1,"Given the modest dataset of 93 traces and approximately 2,500 derived training pairs, our claims are limited to operation synthesis on held-out traces","p. 10, sec. 6.3; p. 11, Figura 9",hallada,10,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M02,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M03,1,"Garment Comparison, where a VLM pinpoints discrepancies between the input and the retrieved garment","p. 7, Figura 4; p. 4, Tabla 1",hallada,7,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M04,1,F met the criterion in 10 tasks (66.7%) and scored significantly higher on expert evaluation,"p. 9, sec. 5.3",hallada,9,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M05,1,all outputs were expert-evaluated using the same protocol as in the main study,"p. 8, sec. 5.1; p. 9, sec. 5.3",hallada,9,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M05,2,each sampled artifact was independently rated by two experts,"p. 8, sec. 5.1; p. 9, sec. 5.3",hallada,8,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M06,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M07,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M08,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M09,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M10,1,A core interaction goal of TailorTrace is to introduce minimal additional friction into existing workflows,"p. 5, sec. 4.1.4",hallada,5,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M11,1,evaluating its capacity to close the generational knowledge gap between experts and beginners,"p. 7, sec. 5; p. 9, Figura 6; p. 10, sec. 6.3",hallada,7,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,M12,1,broader deployment in professional prototyping and small-batch production remains to be validated,"p. 10, sec. 6.3",hallada,10,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q01,1,"We collected interview transcripts, task recordings, and resulting 2D and 3D artifacts","p. 4, sec. 3.1; p. 8, sec. 5.1",hallada,4,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q02,1,We evaluate TailorCoPilot through a user study involving novice and advanced-novice pattern makers,"p. 2, sec. 1",hallada,2,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q02,2,"As senior practitioners retire and fewer newcomers enter these trades, a large body of practical knowledge faces the risk of being lost","p. 2, sec. 1",hallada,2,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q03,1,"we recruited a new pool of 20 participants, including 10 novices","p. 1, Abstract; p. 6, sec. 4.2; p. 7, sec. 5.1",hallada,7,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q04,1,Workflow order was counterbalanced across participants using an AB/BA scheme at the block level to reduce context switching between workflows.,"p. 7, sec. 5.1",hallada,7,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q05,1,"We recruited 13 participants through purposive sampling, following the early stages of the Dreyfus model of skill acquisition","p. 3, sec. 3.1; p. 7, sec. 5.1",hallada,3,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q06,1,"participants were allowed to choose the baseline pattern-making tools they could use, including AI [42, 65] and CAD [55]","p. 7, sec. 5.1; p. 9, sec. 5.3",hallada,7,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q07,1,Success was defined as producing a structurally valid final pattern within the allotted time.,"p. 8, sec. 5.1",hallada,8,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q08,1,"linear mixed-effects models for completion time, artifact quality, and NASA-TLX","p. 8, sec. 5.1-5.2; p. 10, Tabla 2",hallada,8,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q09,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q10,1,These results indicate that expert-authored TailorTrace data offers critical procedural guidance that extends beyond static LLM knowledge and textbook materials,"p. 9, sec. 5.3",hallada,9,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R2,R0358,Q11,1,TailorCoPilot is better understood as support for apprenticeship than as a substitute for expertise,"p. 10, sec. 6.2",hallada,10,,482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158
+R3_ciego,R0358,M02,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,M03,1,"All conditions used identical target references, base patterns, and inference budgets",9,hallada,9,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,M04,1,the reasoning module then analyzes the desired modifications to be made and proposes a sequence of stepwise editable operations,7; 9,hallada,6,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,M05,1,all outputs were expert-evaluated using the same protocol as in the main study,9,hallada,9,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,M06,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,M07,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,M08,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,M09,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,M10,1,A core interaction goal of TailorTrace is to introduce minimal additional friction into existing workflows,5,hallada,5,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,M11,1,TailorCoPilot significantly increased the odds of task success relative to the baseline,8,hallada,8,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,M12,1,broader deployment in professional prototyping and small-batch production remains to be validated,10,hallada,10,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q01,1,"We measured task success, completion time, expert-rated artifact quality, and NASA-TLX",8,hallada,8,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q02,1,faces a severe generational skills gap because its core expertise relies on undocumented tacit knowledge,1,hallada,1,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q03,1,who were senior pattern makers or pattern-making educators with more than 5 years of industry experience,3,hallada,3,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q04,1,Workflow order was counterbalanced across participants using an AB/BA scheme at the block level,7,hallada,7,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q05,0,,buscado en pp. 3; 7,no aplica,,evidencia «Ausencia:…» (no se busca),51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q06,1,"participants were allowed to choose the baseline pattern-making tools they could use, including AI",7,hallada,7,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q07,1,Success was defined as producing a structurally valid final pattern within the allotted time.,8,hallada,8,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q08,1,"linear mixed-effects models for completion time, artifact quality, and NASA-TLX",8,hallada,8,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q09,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q10,1,These results indicate that expert-authored TailorTrace data offers critical procedural guidance that extends beyond static LLM knowledge and textbook materials,9,hallada,9,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_ciego,R0358,Q11,1,our findings point to a promising direction for supporting both apprenticeship and future AI systems,11,hallada,11,sin página en paginas,51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4
+R3_verificacion,R0358,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+R3_verificacion,R0358,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,01253da8c8ad2749f22ca63ffca533eeb4295f3adcd210cc3920e772535cd5d0
+adjudicacion,R0358,Q05,1,"We recruited 13 participants through purposive sampling, following the early stages of the Dreyfus model of skill acquisition","p. 3, sec. 3.1; p. 7, sec. 5.1",hallada,3,,47dbec913f3f1033296e7a7592b5c345b960b832bb2d8001621300fed7fca4a6

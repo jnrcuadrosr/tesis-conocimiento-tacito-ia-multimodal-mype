@@ -1,0 +1,53 @@
+{
+  "plan": "protocolo_RSL.md, ampliación de la modificación 7 (05/11/2026): n, p0, tabla, kappa de Cohen binario (Incluir frente a Excluir) y PABAK, solo descriptivos, sin IC ni nivel de McHugh; modificación 10: solo los 10 del piloto",
+  "script": "01_SEMINARIO_CURSO/03_LABORATORIOS_PROPIOS/fuente/lab06/analisis/acuerdo_TC_piloto_kappa.py",
+  "script_sha256": "8dd83faff04d274c168d22964d84730fdcbf05331720beb93c565d0df25df0c3",
+  "commit": "7b4c6c487c325dfa010e0947a970a8b07348c2de",
+  "entradas": {
+    "03_LITERATURA/05_RSL_PRISMA/cribado/CUADROS_JHUNIOR_Cribado_TC_R1_piloto.xlsx": {
+      "sha256": "7dfa14c463d6c49a34ca668d7440bf8f50f6a7f13cf3fb76d02ffc3270ab00bb",
+      "versionado": true,
+      "sin_cambios_locales": true
+    },
+    "03_LITERATURA/05_RSL_PRISMA/cribado/R2_TC/R2_TC_piloto.csv": {
+      "sha256": "3138e454f1f1ff3a6ab138093e7cc0414165570504b81bc32139360d951844a7",
+      "versionado": true,
+      "sin_cambios_locales": true
+    },
+    "03_LITERATURA/05_RSL_PRISMA/texto_completo/piloto_TC_ids.txt": {
+      "sha256": "e5c7d50fc564b37bafbe24a11e722e0185e2bc425ef329ce5db0b3dc8d8d68d1",
+      "versionado": true,
+      "sin_cambios_locales": true
+    },
+    "03_LITERATURA/05_RSL_PRISMA/cribado/acuerdo/acuerdo_TC_piloto_20261130.json": {
+      "sha256": "ef24fab8fee7f21907124b3b468da6505833cc647fab04246cdf65a51bbf228b",
+      "versionado": true,
+      "sin_cambios_locales": true
+    }
+  },
+  "n": 10,
+  "acuerdos": 8,
+  "p0": 0.8,
+  "tabla_R1_filas_R2_columnas": {
+    "Incluir": {
+      "Incluir": 3,
+      "Excluir": 2
+    },
+    "Excluir": {
+      "Incluir": 0,
+      "Excluir": 5
+    }
+  },
+  "marginales_R1": {
+    "Incluir": 5,
+    "Excluir": 5
+  },
+  "marginales_R2": {
+    "Incluir": 3,
+    "Excluir": 7
+  },
+  "pe": 0.5,
+  "kappa": 0.6,
+  "pabak": 0.6,
+  "nota": "Con n = 10 no se interpretan; sin IC ni nivel de McHugh por plan."
+}

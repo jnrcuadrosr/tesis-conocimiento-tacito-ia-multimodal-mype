@@ -1,0 +1,86 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0034,F01,0,,p. 1,no aplica,,evidencia «Paráfrasis:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F02,1,Published online: 23 July 2026,línea del registro,no hallada,,sin página en paginas,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F03,1,"Erlangen, Germany","p. 1, afiliaciones",hallada,1,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F05,1,We evaluate the pipeline as a proof-of-concept case study on a networked mobile robot platform,"p. 2, sec. 1",hallada,2,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F06,1,The experiment uses three mobile robots in a networked environment.,"p. 4, sec. 4",hallada,4,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F07,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F08,1,The expert knowledge extraction module converts informal human expertise into structured maintenance knowledge.,"p. 3, sec. 3.2",hallada,3,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F09,1,two researchers manually summarized and standardized the questionnaire responses into consistent diagnostic terminology,"p. 4, sec. 3.2",hallada,4,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F10,1,the reference answer and the generated answer are decomposed into diagnostic items,"p. 5, sec. 4.2-4.3",hallada,5,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F11,1,computed as the average of two human expert ratings,"p. 6, sec. 4.3",hallada,6,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F12,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F13,1,after removing the English and German expert knowledge files,"p. 5, sec. 4.3",hallada,5,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F14,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F15,1,a controlled proof-of-concept setting,"p. 4, sec. 4",hallada,4,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F16,0,,"pp. 5-6, sec. 4.3, Tablas 3-6",no aplica,,evidencia «Paráfrasis:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F17,0,,"p. 6, sec. 4.3, Tablas 3-5",no aplica,,evidencia «Paráfrasis:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F18,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F19,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F20,1,This study is a proof-of-concept evaluation rather than comprehensive industrial validation.,"p. 7, sec. 5.2",hallada,7,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M02,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M03,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M04,1,the reference answer and the generated answer are decomposed into diagnostic items,"p. 5, sec. 4.3",hallada,5,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M05,1,computed as the average of two human expert ratings,"p. 6, sec. 4.3",hallada,6,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M06,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M07,1,after removing the English and German expert knowledge files,"p. 5, sec. 4.3",hallada,5,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M08,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M09,1,All inference runs are executed on a standard PC with an NVIDIA RTX4000 GPU (8GB),"p. 4, sec. 4",hallada,4,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M10,1,but they are labor-intensive to build and maintain,"p. 1, sec. 1",hallada,1,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M11,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,M12,1,This study is a proof-of-concept evaluation rather than comprehensive industrial validation.,"p. 7, sec. 5.2",hallada,7,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q01,1,"61 basic inference tasks that map to individual knowledge points, 20 complex inference tasks","p. 5, sec. 4.3",hallada,5,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q02,1,The evaluation tests whether retrieved expert knowledge improves LLM-based failure prediction and diagnosis,"p. 4, sec. 4; p. 1, sec. 1",hallada,4,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q03,1,Five domain experts with experience in mobile robotic systems contributed to identifying critical failure modes,"p. 3, sec. 3.2",hallada,3,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q04,1,This fixed retrieval depth was used for all models to keep the prompt construction comparable.,"p. 5, sec. 4.2",hallada,5,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q05,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q06,1,The main ablation compares prompts with and without retrieved expert knowledge.,"p. 4, sec. 4; p. 3, sec. 2.4",hallada,4,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q07,1,Robot time-series data were collected with a sliding window and converted into text for analysis.,"p. 5, sec. 4.1",hallada,5,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q08,1,Table 3 shows that retrieved expert knowledge improves all metrics for the basic task set.,"p. 6, sec. 4.3, Tablas 3-6",hallada,6,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q09,1,the current study does not yet include blinded assessment or inter-rater agreement statistics,"p. 7, sec. 5.2",hallada,7,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q10,1,The results show that retrieved expert knowledge improves LLM-based answers,"p. 7, sec. 6",hallada,7,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,Q11,1,The main implication is that LLM-based and rule-based reasoning are complementary rather than interchangeable.,"p. 7, sec. 6",hallada,7,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R3_ciego,R0034,M02,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,M03,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,M04,1,Table 3 shows that retrieved expert knowledge improves all metrics for the basic task set.,6,hallada,6,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,M05,1,computed as the average of two human expert ratings,6,hallada,6,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,M06,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,M07,1,removing the English and German expert knowledge files,5,hallada,5,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,M08,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,M09,1,"All inference runs are executed on a standard PC with an NVIDIA RTX4000 GPU (8GB), and the LLMs are deployed through Ollama",4,hallada,4,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,M10,1,but they are labor-intensive to build and maintain,1,hallada,1,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,M11,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,M12,1,This study is a proof-of-concept evaluation rather than comprehensive industrial validation.,7,hallada,7,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q01,1,The experiment uses three mobile robots in a networked environment.,4,hallada,4,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q02,1,The evaluation tests whether retrieved expert knowledge improves LLM-based failure prediction and diagnosis in a controlled proof-of-concept setting,4,hallada,4,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q03,1,Five domain experts with experience in mobile robotic systems contributed to identifying critical failure modes in a networked multi-robot platform,3,hallada,3,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q04,1,"To isolate the role of expert knowledge, we also construct a public-document",5,hallada,5,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q05,0,,"3, 5; buscado en pp. 1-8",no aplica,,evidencia «Remite a:…» (no se busca),eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q06,1,The main ablation compares prompts with and without retrieved expert knowledge.,4,hallada,4,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q07,1,"61 basic inference tasks that map to individual knowledge points, 20 complex inference tasks",5,hallada,5,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q08,1,the reference answer and the generated answer are decomposed into diagnostic items,5,hallada,5,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q09,1,because the current study does not yet include blinded assessment or inter-rater agreement statistics.,7,hallada,7,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q10,1,"The results show that retrieved expert knowledge improves LLM-based answers, while the knowledge-graph baseline remains strong for explicit rule-based and threshold-driven questions.",7,hallada,7,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_ciego,R0034,Q11,1,The main implication is that LLM-based and rule-based reasoning are complementary rather than interchangeable.,7,hallada,7,sin página en paginas,eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd
+R3_verificacion,R0034,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+R3_verificacion,R0034,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6bafb43fed605e5dc114b6a721310767013bdb8de219fa8f3c7a07b1f71e6fa7
+adjudicacion,R0034,M07,1,we also construct a public-document KG-R after removing the English and German expert knowledge files,"p. 5, sec. 4.3",hallada,5,,df7881c831ddae33164466a3e03c109b2ec2a8f123c130350c6e07eb1b873cff

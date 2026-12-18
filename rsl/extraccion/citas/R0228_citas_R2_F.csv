@@ -1,0 +1,24 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0228,F01,1,"Proceedings of the 25th Annual Meeting of the Special Interest Group on Discourse and Dialogue, pages 92–102",p. 1,hallada,1,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F02,1,"September 18–20, 2024",línea del registro,hallada,1,sin página en paginas,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F03,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F04,1,Proceedings of the 25th Annual Meeting of the Special Interest Group on Discourse and Dialogue,línea del registro,hallada,1,sin página en paginas,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F05,1,This work introduces a knowledge graph-based method for managing the knowledge base of a task-oriented dialogue system for industrial,"p. 8, sec. 5",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F06,1,is about CNC programming to manufacture a piece on an IKASMAK 5.1 milling machine,"p. 6, sec. 4.1",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F07,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F08,1,failing to capture the expert human knowledge of the factory that is not documented,"p. 1, sec. 1; p. 4, sec. 3.1",hallada,1,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F08,2,the relevant procedures have been defined by the experts by using an interface designed to simplify,"p. 1, sec. 1; p. 4, sec. 3.1",hallada,4,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F09,1,leveraging spoken natural language interaction,"p. 1, resumen; p. 5, sec. 3.2",hallada,1,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F09,2,a graphical interface has been developed so that it enables the user to indicate their disagreement with the content,"p. 1, resumen; p. 5, sec. 3.2",hallada,5,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F10,1,the GPT-3.5 Turbo model has been adapted through the in-context learning prompting strategy,"p. 6, sec. 3.3; p. 5, fig. 4",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F11,1,"the total of 551 turns were marked as the response from the system was not valid, which triggered an expert review","p. 6, sec. 4.1; p. 5, sec. 3.2",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F12,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F13,1,The language used in this scenario was Spanish.,"p. 6, sec. 4.1; p. 7, sec. 4.2",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F14,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F15,1,The system has been evaluated in two real-world industrial settings,"p. 6, sec. 4; p. 8, sec. 5",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F16,0,,"pp. 6-8, sec. 4, tablas 1-3",no aplica,,evidencia «Paráfrasis:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F17,1,the LLM-based method outperforms the rule-based approach by a 33.5% in terms of fully detected key elements,"pp. 6-8, sec. 4 y 5, tablas 1-3",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F18,1,the time required for the review and update of the knowledge graph has not exceeded 5 hours,"p. 6, sec. 4.1",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F19,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F20,1,"is limited. Due to this, and in order to provide more insights","p. 6, sec. 4; p. 8, sec. 5",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F20,2,which will be evaluated in a new experimentation task as part of future work.,"p. 6, sec. 4; p. 8, sec. 5",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be

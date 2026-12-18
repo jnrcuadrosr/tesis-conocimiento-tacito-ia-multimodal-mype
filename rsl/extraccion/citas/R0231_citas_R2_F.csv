@@ -1,0 +1,25 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0231,F01,1,AI-based worker guidance in assembly and disassembly operations using multimodal ego/exo-centric data capture and structured task knowledge,p. 1,hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F03,1,"Automation Technology Division, Fraunhofer IPK, Berlin, Germany",p. 1,hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F05,1,This paper presents a data-centric approach for extracting structured task knowledge from expert demonstrations using egocentric and exocentric recordings.,"p. 1, resumen",hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F06,1,"For this case study, we focus on the disassembly of a workstation computer as a representative WEEE processing task.","p. 3, sec. 3.1",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F08,1,The proposed approach automatically extracts procedural knowledge from expert demonstrations,"p. 4, sec. 5; p. 1, resumen",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F08,2,"Assembly and disassembly processes rely on expert knowledge that is difficult to document, reuse, and transfer.","p. 4, sec. 5; p. 1, resumen",hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F09,1,"capturing first-person video, eye gaze, and audio narration, as well as head and hand motion signals","p. 2, sec. 2.1",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F10,1,expert narration from raw egocentric recordings is transcribed using WhisperX [18],"p. 2, secs. 2.2-2.3; p. 3, sec. 3.1",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F10,2,"The transcript is processed by LLaMA 3.1 (8B) [19], which leverages in-context learning and zero-shot reasoning to extract tasks and task structure.","p. 2, secs. 2.2-2.3; p. 3, sec. 3.1",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F10,3,We employ the VJEPA-2 model [6],"p. 2, secs. 2.2-2.3; p. 3, sec. 3.1",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F10,4,the AI-generated outputs are compared against manually annotated ground-truth sequences,"p. 2, secs. 2.2-2.3; p. 3, sec. 3.1",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F11,1,"The graph is reviewed and, if required, corrected by the expert to ensure procedural validity.","p. 2, sec. 2.2; p. 3, sec. 3.2",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F12,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F13,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F14,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F15,1,egocentric and exocentric recordings of industrial assembly and disassembly tasks performed by expert users in laboratory environments,"p. 3, sec. 3.1; p. 4, sec. 4",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F16,0,,"p. 4, Tabla 1",no aplica,,evidencia «Paráfrasis:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F17,0,,"p. 4, Tabla 1; p. 3, sec. 3.1",no aplica,,evidencia «Paráfrasis:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F18,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F19,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F20,1,"During deployment, real-time performance depends on system latency and the user interface, which are outside the scope of this work.","p. 4, secs. 4 y 5",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36

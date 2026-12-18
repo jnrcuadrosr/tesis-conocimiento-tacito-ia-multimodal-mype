@@ -1,0 +1,31 @@
+{
+ "fecha": "20261101",
+ "exportados_por_base": {
+  "Scopus": 273,
+  "IEEE": 143,
+  "ACM": 30,
+  "LAReferencia": 79,
+  "Otras": 2
+ },
+ "total_exportados": 527,
+ "duplicados_internos_por_base": {
+  "Scopus": 3,
+  "IEEE": 0,
+  "ACM": 0,
+  "LAReferencia": 5,
+  "Otras": 0
+ },
+ "registros_en_mas_de_una_base": 61,
+ "duplicados_eliminados": 69,
+ "registros_unicos": 458,
+ "unicos_con_resumen": 454,
+ "posibles_duplicados_para_R1": [
+  {
+   "a": "R0393",
+   "b": "R0394",
+   "similitud": 0.97,
+   "titulo_a": "Inteligencia Artificial - IS229 - 202102",
+   "titulo_b": "Inteligencia Artificial - IS229 - 202101"
+  }
+ ]
+}

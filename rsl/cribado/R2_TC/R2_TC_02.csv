@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0127,Excluir,IC2,"Límite: LLM convierte videos instructivos de expertos en instrucciones y diálogos, pero en tareas cotidianas (cocina, plantas, cambio de neumático), no contexto industrial.","p. 1, resumen; p. 4, sec. 3.1; p. 9, sec. 4.3","1-15"
+R0196,,,"Problema de PDF: el título del PDF difiere del registro («Tacit know-how made visible...»); sin DOI que confirme que es el mismo trabajo.","p. 1, título y resumen","1-7"
+R0220,Excluir,IC2,"Límite: agente LLM con reglas de expertos codificadas para visualización de datos de simulación CAE; no es manufactura, mantenimiento ni pyme.","p. 2, sec. 3; p. 3, sec. 3.1.1; p. 7, sec. 6.2.1; p. 10, sec. 8.0.2","1-11"
+R0231,Incluir,,"Transcripción (WhisperX) y LLM extraen conocimiento procedimental de demostraciones de expertos en grafo e instrucciones para guiar operarios en desensamblaje industrial.","p. 1, resumen; p. 2, sec. 2.2; p. 22, sec. 4 y tabla 1","19-23 (PDF 1-5)"
+R0325,Excluir,EC1,"Construye grafo de conocimiento de escenas domésticas para robots con LLM; no captura conocimiento experto ni procedimental de personas.","p. 1, resumen; p. 3, sec. III; p. 7, sec. V","1-14"

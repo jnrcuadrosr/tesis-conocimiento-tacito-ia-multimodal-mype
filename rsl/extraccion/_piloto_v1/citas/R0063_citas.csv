@@ -1,0 +1,88 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0063,F01,1,"Hongfei Ji, Peiyu Hu, and Dina EL-Zanfaly. 2025.",p. 1,hallada,1,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F02,0,,línea del registro,no aplica,,dato de la línea del registro (F02 y F04),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F03,1,"Pittsburgh, Pennsylvania, USA",p. 1,hallada,1,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F04,0,,línea del registro,no aplica,,dato de la línea del registro (F02 y F04),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F05,1,We adopt a Research through Design (RtD) process,"p. 4, sec. 3",hallada,4,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F06,1,"Ceramics, and particularly wheel-throwing, a foundational technique in ceramics","p. 2, sec. 1",hallada,2,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F07,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F08,1,The system should support the transfer of both explicit and tacit knowledge by providing structured processes for practitioners at all skill levels.,"p. 6, sec. 3.1.4",hallada,6,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F09,0,,"p. 7, sec. 3.2.2; p. 8, Fig. 6 y sec. 3.2.3",no aplica,,evidencia «Paráfrasis:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F10,1,text-based suggestions are generated using personalized prompts of different skill levels with OpenAI API,"p. 7, sec. 3.2.2; p. 8, Fig. 6",hallada,7,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F11,1,with our instructor for professional feedback using a demo video of the system,"p. 4, sec. 3.1.1-3.1.2; p. 13, sec. 4.3",hallada,4,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F12,1,using personalized prompts of different skill levels with OpenAI API,"p. 7, sec. 3.2.2; p. 8, Fig. 6",hallada,7,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F13,1,You are a tutor teaching novice artists how to make ceramics.,"p. 23, Apéndice A; pp. 11-15",hallada,23,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F14,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F15,1,While our study was conducted primarily in a controlled setting,"p. 20, sec. 6; p. 6, sec. 3.2.1",hallada,20,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F16,1,we used a modified System Usability Scale (SUS) survey with a 5-point Likert scale,"p. 10, sec. 3.3.3; p. 11",hallada,11,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F17,1,"reducing perceived difficulty from (M = 3.57, SD = 0.85) to (M = 2.36, SD = 0.93)","p. 11, sec. 3.3.3; p. 13, sec. 4.2.1 y 4.3",hallada,13,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F18,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F19,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,F20,1,"While these methods revealed rich perceptions and interactions, they do not capture the effectiveness of system features or learning outcomes.","pp. 19-20, sec. 5.4",hallada,20,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M02,1,"practice ceramic-making by hand while using voice commands (see Fig. 7, 8) to control the guidance progress.","p. 7, sec. 3.2.1",hallada,7,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M03,1,capture the outline of the object being shaped and identify critical features,"p. 7, sec. 3.2.2",hallada,7,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M04,1,"shape guidance (M = 3.14, SD = 0.95), suggestions (M = 3.00, SD = 0.96) and corrections (M = 2.86, SD = 0.77)","p. 13, sec. 4.3",hallada,13,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M05,1,because it was all things that I know theoretically,"p. 13, sec. 4.3",hallada,13,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M06,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M07,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M08,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M09,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M10,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M11,1,"observations, learning assessments, and co-design workshops with instructors and learners","p. 20, sec. 5.4.3",hallada,20,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,M12,1,in-the-wild deployments with more participants,"p. 19, sec. 5.4.3",hallada,19,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q01,1,"After the session, we conducted a 20-minute semi-structured interview with each participant.","p. 10, sec. 3.3.2",hallada,10,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q02,1,"What does the interplay between AI-augmented Mixed Reality systems and embodied craft practices reveal about the evolving roles of systems, learners, and practitioners?","p. 2, sec. 1",hallada,2,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q03,1,"Ultimately, we invited 20 participants, divided into two groups","p. 9, sec. 3.3.1; p. 9-10, Tablas 1-2",hallada,9,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q04,1,employs methods from design practice as a legitimate method of inquiry,"p. 4, sec. 3",hallada,4,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q05,1,screened participants with different skill levels,"p. 9, sec. 3.3.1",hallada,9,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q06,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q07,1,We recorded the semi-structured interviews and transcribed them using Otter.ai.,"p. 10, sec. 3.3.3",hallada,10,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q08,1,The first and third authors collaboratively coded the transcripts.,"p. 10, sec. 3.3.3",hallada,10,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q09,1,"and a designer/developer, mediating between expert craft makers and the technical design process","p. 4, sec. 3.1.1; p. 9, sec. 3.3.1",hallada,4,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q10,1,Novices learners view the system as a complementary tool to human instructors,"p. 20, sec. 6",hallada,20,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R2,R0063,Q11,1,We provide design insights for leveraging AI-augmented MR for embodied craft learning,"p. 2, sec. 1",no hallada,,,aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e
+R3_ciego,R0063,M02,1,They then practice ceramic-making by hand while using voice commands,7,hallada,7,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,M03,1,"The hardware includes a pottery wheel, a webcam, and a Quest 3 headset as the display device.",8,hallada,8,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,M04,1,text-based suggestions are generated using personalized prompts of different skill levels with OpenAI API,7; 13,hallada,7,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,M05,1,Four participants felt that the instructions were not personalized and contextualized beyond shape-based feedback,13,hallada,13,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,M06,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,M07,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,M08,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,M09,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,M10,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,M11,1,"While these methods revealed rich perceptions and interactions, they do not capture the effectiveness of system features or learning outcomes.",20,hallada,20,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,M12,1,this setting may not fully reflect the complexities of real-world craft learning,19,hallada,19,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q01,1,"Additionally, we used a modified System Usability Scale (SUS) survey with a 5-point Likert scale",11,hallada,11,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q02,1,"To address this gap, we present an AI-MR ceramic guiding system as a design probe to examine its implications for craft learning",2,hallada,2,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q03,1,"six participants in the experienced group (two instructors, two proficient practitioners, and two experienced practitioners",9,hallada,9,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q04,1,"We position our system as a design probe, a tool to initiate dialogue with the target group, deepen understanding of human experiences",3,hallada,3,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q05,1,by attracting participants from different backgrounds and ensuring they had no prior exposure to the system,9,hallada,9,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q06,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q07,1,"During the task sessions, we took handwritten notes to document the activities of participants",10,hallada,10,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q08,1,The first and third authors collaboratively coded the transcripts.,10,hallada,10,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q09,0,,buscado en pp. 1-25,no aplica,,evidencia «Ausencia:…» (no se busca),1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q10,1,Novices learners view the system as a complementary tool to human instructors,20,hallada,20,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_ciego,R0063,Q11,1,Designing for inclusive use offers promising directions for future research.,20,hallada,20,sin página en paginas,1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d
+R3_verificacion,R0063,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+R3_verificacion,R0063,F20,1,"While our AI-MR system offers promising support for ceramics learning, it cannot replace two aspects of the process","pp. 19-20, sec. 5.4",hallada,19,,474d7d91e007e57cba06bbef6e3b68b314fb9dbf7851c1638a09549e357ca415
+adjudicacion,R0063,F20,1,"While our AI-MR system offers promising support for ceramics learning, it cannot replace two aspects of the process","pp. 19-20, sec. 5.4",hallada,19,,2b93337456a50eeb49e186ea6680333fb175effcceb810b98e4ec07abf4c0206
+adjudicacion,R0063,Q09,1,This approach positions the researcher as both an 'expert learner' [104] and a designer/developer,"p. 4, sec. 3.1.1; p. 9, sec. 3.3.1; p. 10, sec. 3.3.2",hallada,4,,2b93337456a50eeb49e186ea6680333fb175effcceb810b98e4ec07abf4c0206
+adjudicacion,R0063,Q09,2,Cold recruitment helped mitigate bias,"p. 4, sec. 3.1.1; p. 9, sec. 3.3.1; p. 10, sec. 3.3.2",hallada,9,,2b93337456a50eeb49e186ea6680333fb175effcceb810b98e4ec07abf4c0206

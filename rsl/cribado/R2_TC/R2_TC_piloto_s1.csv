@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0129,Excluir,IC1,"Límite: digitaliza diagramas de mantenimiento con YOLOv8 y OCR (visión clásica); los VLM solo son línea base, no el método propuesto.","p. 1, resumen; pp. 6-9, sec. 3.2-3.4; p. 10, tabla 3","1-15"
+R0134,Incluir,,"LLM con RAG y ontología genera instrucciones de ensamblaje paso a paso desde explicaciones habladas de un operario; manufactura; demostración a pequeña escala.","p. 225, sec. 1; pp. 226-229, sec. 3-4; p. 230, sec. 5","224-233"
+R0228,Incluir,,"Diálogo hablado con LLM integra el saber de operarios expertos a un grafo de conocimiento en programación CNC; evaluado. Extiende KIDE4I previo.","p. 92, resumen; pp. 94-96, sec. 3; pp. 97-98, sec. 4.1","92-102"
+R0250,Excluir,EC1,"LLM mapea tipos de datos entre sistemas de ingeniería en pymes; no captura saber experto; el experto solo verifica los mapeos.","pp. 4-5, sec. 4 y fig. 2; p. 6, sec. 6","1-8"
+R0301,Excluir,EC1,"LLM regulado por DSL convierte hojas de ruta en restricciones de programación de talleres; datos sintéticos; no captura experiencia humana.","p. 1, resumen; p. 3, sec. II-A; p. 8, sec. IV-A","1-16"

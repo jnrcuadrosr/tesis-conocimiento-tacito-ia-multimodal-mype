@@ -1,0 +1,5 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0367,Excluir,EC2,"Reconocimiento de actividades de enfermería con video egocéntrico, MLLM y RAG en entorno clínico; contexto sanitario sin componente de manufactura ni oficio.","p. 1, Abstract e Introduction; p. 3, sec. 4 y 5","1-4"
+R0382,Excluir,IC3,"Texto completo redactado en francés (solo el resumen está en inglés); idioma fuera de inglés, español o portugués.","p. 1, título, Abstract e Introduction; pp. 1-4, cuerpo en francés","1-4"
+R0407,Excluir,EC1,"Límite: guía conceptual de gestión del conocimiento e Industria 4.0; no captura saber experto ni usa IA para ello; además sin método empírico.","p. 3, sec. 2 Metodología; pp. 8-11, Guía de integración; pp. 13-14, sec. 4 Conclusiones","1-17"
+R0457,Incluir,,"Límite: estudio DSR con talleres en 14 manufactureras que propone artefacto conceptual LLM con captura tácita por voz; sin implementación ni evaluación.","p. 3, sec. 3; p. 8, sec. 5, Tablas 7-8 (FT2, FT3); p. 9, sec. 6-7","1-10"

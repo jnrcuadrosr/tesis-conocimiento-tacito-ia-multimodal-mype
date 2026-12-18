@@ -1,0 +1,21 @@
+id,campo,valor,paginas,evidencia
+R0214,F01,"Morioka, T., Kono, T. y Nishida, T. Automatic construction of asset knowledge graph with large language model. Procedia CIRP 135 (2025) 762–767 (32nd CIRP Conference on Life Cycle Engineering, LCE 2025)",p. 1,"""Tomoaki Morioka*, Toshiaki Kono, Takehisa Nishida"""
+R0214,F02,2025,línea del registro,"Paráfrasis: el PDF (p. 1) muestra «Procedia CIRP 135 (2025) 762–767», coincide con el registro"
+R0214,F03,Japón,p. 1,"""Hitachi Ltd., 7-1-1 Omika-cho, Hitachi, 319-1292, Japan"""
+R0214,F04,Ponencia,línea del registro,"Paráfrasis: el PDF (p. 1) indica «32nd CIRP Conference on Life Cycle Engineering (LCE 2025)», coincide con el registro"
+R0214,F05,Ciencia del diseño,"p. 1, sec. 1","""we propose a method to automate this process by generating a digital asset knowledge graph"""
+R0214,F06,mantenimiento de equipos (ventilador eléctrico e interruptor de gas),"p. 1, resumen; p. 4, sec. 4.1","""Effective and reliable maintenance necessitates expert knowledge of the equipment."""
+R0214,F07,NI,buscado en pp. 1-6,Ausencia: no se informa el tamaño de ninguna empresa del caso
+R0214,F08,Experto o de dominio,"p. 1, resumen","""This study proposes a method for the automated construction of expert knowledge related to maintenance"""
+R0214,F09,Texto,"p. 3, sec. 3.2","""the FMEA sheet developed up to the previous phase, along with additional information, such as component descriptions or relevant documents, is provided as input"""
+R0214,F10,"Modelo de lenguaje (GPT-4, generativo)","p. 4, sec. 4.1","""we utilized the Azure OpenAI GPT-4 model as the large language model (LLM)"""
+R0214,F11,Sí: expertos califican cada salida del LLM con una escala de tres puntos (Good/Neutral/Bad) frente a datos correctos; en el método los expertos revisan y editan la salida en cada fase,"p. 4, sec. 4.1; p. 3, sec. 3.2","""Experts manually assessed the outputs using a three-point scale"""
+R0214,F12,NI,buscado en pp. 1-6,Límite: Ausencia: no declara funcionamiento sin conexión ni dependencia de la nube; solo indica que el modelo GPT-4 es «provided by Azure OpenAI» (p. 4)
+R0214,F13,Japonés,"p. 5, sec. 4.2","Límite: el idioma se declara para las salidas evaluadas del LLM: ""Note that the outputs were originally in Japanese and have been translated into English."""
+R0214,F14,No,buscado en pp. 1-6,Ausencia: no se trata el ruido acústico del entorno
+R0214,F15,Artificial,"p. 4, sec. 4.1","""The evaluation is therefore limited to analyzing the AI's output generated from existing knowledge and instruction prompts."""
+R0214,F16,precision ; recall ; number of failure modes (GenAI outputs / Manual outputs),"p. 4, sec. 4.1; p. 5, tabla 3","""In this study, precision and recall were used as evaluation metrics for the generative AI's output."""
+R0214,F17,Ventilador: 124 modos de falla de la IA frente a 125 manuales; precision 0.662 (Good) y 0.909 (Good o Neutral); recall 0.810 y 0.968. Interruptor de gas: 548 frente a 110 manuales (4.98 veces más); precision 0.490 y 0.731; recall 0.481 y 0.657. Comparador: datos correctos creados manualmente,"p. 5, tabla 3, sec. 4.2","Paráfrasis: la tabla 3 da salidas de la IA, salidas manuales, precision y recall (Good; Good o Neutral) por equipo"
+R0214,F18,No,buscado en pp. 1-6,Ausencia: no se mide el costo ni el esfuerzo de construir el conocimiento; los autores solo afirman que el método reduce el esfuerzo
+R0214,F19,No,buscado en pp. 1-6,Ausencia: no se mide la transferencia del conocimiento a otras personas
+R0214,F20,Evaluación limitada a la salida de la IA sin interacción de usuarios (solo UC2); los evaluadores de cada equipo usaron focos distintos; el recall del ventilador es mayor porque los datos correctos se revisaron tras ver la salida de la IA; cerca de la mitad de las salidas requiere corrección; falta información detallada de componentes y conexiones,"p. 4, sec. 4.1; pp. 5-6, sec. 4.3","""As noted in Section 4.1, evaluator of each equipment assessed equipment correctness based on differing focal points."""

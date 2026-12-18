@@ -1,0 +1,22 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0134,F01,0,,p. 1,no aplica,,evidencia «Paráfrasis:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F03,1,"TNO, Anna van Buerenplein 1, 2595 DA The Hague, The Netherlands",p. 1,hallada,1,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F05,1,we propose a pipeline that uses structured data (i.e. an ontology) as external knowledge,"p. 3, sec. 3.1; p. 5, sec. 4",hallada,3,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F05,2,Experiment,"p. 3, sec. 3.1; p. 5, sec. 4",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F06,1,using the TurtleBot Burger Robot [26] assembly instructions as our dataset,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F07,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F08,1,we apply an LLM to generate step-by-step instructions from unstructured instruction text,"p. 2, sec. 1",hallada,2,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F09,1,The input data was created by writing an unstructured text that contains assembly instructions,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F10,1,"model based on Llama2 [27], called Xwin-LM [28]. To minimize memory consumption and inference time, a quantized [29] version of this model was used","p. 3, sec. 3.1; p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F11,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F12,1,because it would allow the model to be run locally and it would not put any private company data at risk,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F13,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F14,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F15,1,we have created an example implementation using the TurtleBot Burger Robot [26] assembly instructions as our dataset,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F16,1,"After the experiments, it was observed that:","p. 6, sec. 4.2",hallada,6,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F17,1,Inverting the traditional RAG structure proved to work well.,"pp. 6-7, sec. 4.2",hallada,6,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F18,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F19,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F20,1,"Our current, limited setup is therefor a first step towards a more elaborate investigation of our approach","pp. 6-8, sec. 4.2 y 5",hallada,8,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67

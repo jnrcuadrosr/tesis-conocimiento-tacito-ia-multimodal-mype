@@ -1,0 +1,38 @@
+# Metadatos para citar este repositorio (Citation File Format 1.2.0).
+# PENDIENTE del autor antes del primer release (ver PENDIENTES_TESISTA.md, que no se publica):
+#   - ORCID: añadir bajo «authors» la línea  orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"  con el ORCID real.
+#   - repository-code: añadir la URL del repositorio en GitHub cuando exista.
+#   - doi: añadir el DOI que asigne Zenodo al publicar el release (no se inventa).
+#   - version y date-released: actualizarlos al publicar cada release.
+cff-version: 1.2.0
+message: "Si usa estos materiales, cítelos con estos metadatos. If you use these materials, please cite them using these metadata."
+type: dataset
+title: "Captura de conocimiento tácito con modelos generativos multimodales en microempresas manufactureras: materiales abiertos y reproducibles de una tesis de maestría"
+version: 0.1.0
+date-released: "2026-12-17"
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: Cuadros Ramos
+    given-names: Kent Jhunior
+    affiliation: "Universidad Nacional Mayor de San Marcos, Facultad de Ingeniería de Sistemas e Informática, Unidad de Posgrado"
+abstract: >-
+  Materiales abiertos de una tesis de Maestría en Inteligencia Artificial (UNMSM):
+  datos, protocolo, materiales y scripts de una revisión sistemática registrada en OSF
+  (DOI 10.17605/OSF.IO/USF8A) sobre la captura del conocimiento tácito y procedimental de
+  expertos con inteligencia artificial en la manufactura y las pequeñas empresas, con una
+  prueba que regenera sus datos finales y cuadros; y la descripción del estudio de la tesis
+  (núcleo controlado y caso de campo), cuyos materiales se añadirán en versiones posteriores.
+  Open materials of a master's thesis in artificial intelligence: data, protocol, materials and
+  scripts of a systematic review registered on OSF, with a regeneration test.
+keywords:
+  - tacit knowledge
+  - knowledge capture
+  - micro-enterprises
+  - manufacturing
+  - multimodal generative models
+  - systematic review
+  - PRISMA 2020
+  - design science research
+  - reproducibility

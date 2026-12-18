@@ -1,0 +1,22 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0052,F01,0,,p. 1,no aplica,,evidencia «Paráfrasis:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F02,1,Published: 16 February 2026,línea del registro,hallada,1,sin página en paginas,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F03,1,"Cheonan-si 31056, Republic of Korea","p. 1, afiliación",hallada,1,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F04,1,Article,línea del registro,hallada,"1, 7",sin página en paginas,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F05,1,the objective of this study is to develop a structured information extraction framework that automatically converts unstructured equipment maintenance texts,"p. 3, sec. 1.1",hallada,3,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F06,1,"This study targets equipment management text data within the MES operated by Company A, which produces automotive parts.","p. 3, sec. 1.2",hallada,3,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F07,1,a major automotive parts manufacturer,"p. 1, Abstract",hallada,1,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F08,1,The proposed system converts tacit knowledge,"p. 1, Abstract; p. 2, sec. 1.1",hallada,1,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F08,2,contextual information and expert knowledge about manufacturing processes,"p. 1, Abstract; p. 2, sec. 1.1",hallada,2,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F09,1,to structure unstructured text data in the equipment management field,"p. 12, sec. 4.1",hallada,12,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F10,0,,"p. 12, sec. 4.1; p. 13, Tabla 2",no aplica,,evidencia «Paráfrasis:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F11,1,"In cases where the two experts disagreed, consensus was reached through discussion","pp. 12-13, sec. 4.1",hallada,13,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F12,1,GPT-4 was accessed via the OpenAI API to generate,"p. 1, Abstract; p. 27, Apéndice B.1; p. 22, sec. 6.2",hallada,27,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F13,1,Qwen is suitable for processing Korean manufacturing maintenance texts,"p. 11, sec. 3.2",hallada,11,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F14,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F15,1,Model performance evaluation was conducted on a total of 800 test data records,"p. 16, sec. 5.1",hallada,16,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F16,1,"extraction-aligned metrics including Exact Match (EM) and token-level Precision, Recall, and F1-score","p. 17, sec. 5",hallada,17,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F17,0,,"p. 18, Tabla 6",no aplica,,evidencia «Paráfrasis:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F18,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F19,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F20,1,"this study evaluates generalization only within a single company and a specific industrial domain; therefore, external validity is inherently limited","pp. 24-25, sec. 7.2",hallada,25,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014

@@ -1,0 +1,23 @@
+id,campo,valor,paginas,evidencia
+R0034,M02,N,buscado en pp. 1-8,Ausencia: no se captura ni procesa habla; el conocimiento se obtiene por cuestionarios Delphi
+R0034,M03,N,buscado en pp. 1-8,Ausencia: no se capturan ni procesan imágenes o video en la evaluación; la entrada es telemetría convertida en texto
+R0034,M04,E,6,"Límite: el LLM genera respuestas diagnósticas a partir del conocimiento ya estructurado por los investigadores. ""Table 3 shows that retrieved expert knowledge improves all metrics for the basic task set."""
+R0034,M05,E,6,"""computed as the average of two human expert ratings"""
+R0034,M06,N,buscado en pp. 1-8,Ausencia: no se trata el ruido acústico del entorno
+R0034,M07,E,5,"Límite: se mencionan archivos de conocimiento experto en alemán, sin precisar qué parte de la evaluación los usa. ""removing the English and German expert knowledge files"""
+R0034,M08,N,buscado en pp. 1-8,Ausencia: no hay empresa ni tamaño de empresa; caso de laboratorio con robots móviles
+R0034,M09,D,4,"""All inference runs are executed on a standard PC with an NVIDIA RTX4000 GPU (8GB), and the LLMs are deployed through Ollama"""
+R0034,M10,D,1,"Límite: solo se menciona como motivación el esfuerzo de construir bases de conocimiento; no se mide. ""but they are labor-intensive to build and maintain"""
+R0034,M11,N,buscado en pp. 1-8,Ausencia: no se trata ni mide la transferencia del conocimiento a otras personas
+R0034,M12,D,7,"""This study is a proof-of-concept evaluation rather than comprehensive industrial validation."""
+R0034,Q01,1,4,"""The experiment uses three mobile robots in a networked environment."""
+R0034,Q02,1,4,"""The evaluation tests whether retrieved expert knowledge improves LLM-based failure prediction and diagnosis in a controlled proof-of-concept setting"""
+R0034,Q03,1,3,"""Five domain experts with experience in mobile robotic systems contributed to identifying critical failure modes in a networked multi-robot platform"""
+R0034,Q04,1,5,"""To isolate the role of expert knowledge, we also construct a public-document"""
+R0034,Q05,0,"3, 5; buscado en pp. 1-8","Remite a: Ren et al. (2024), referencia [22], para el estudio Delphi; no se explica cómo ni por qué se eligieron los expertos, los dos evaluadores humanos ni las tareas"
+R0034,Q06,1,4,"Comparador: modelo o sistema base. ""The main ablation compares prompts with and without retrieved expert knowledge."""
+R0034,Q07,1,5,"""61 basic inference tasks that map to individual knowledge points, 20 complex inference tasks"""
+R0034,Q08,1,5,"Límite: análisis descriptivo, sin pruebas estadísticas ni acuerdo entre evaluadores. ""the reference answer and the generated answer are decomposed into diagnostic items"""
+R0034,Q09,1,7,"Límite: reconocen la falta de evaluación ciega como sesgo posible. ""because the current study does not yet include blinded assessment or inter-rater agreement statistics."""
+R0034,Q10,1,7,"""The results show that retrieved expert knowledge improves LLM-based answers, while the knowledge-graph baseline remains strong for explicit rule-based and threshold-driven questions."""
+R0034,Q11,1,7,"""The main implication is that LLM-based and rule-based reasoning are complementary rather than interchangeable."""

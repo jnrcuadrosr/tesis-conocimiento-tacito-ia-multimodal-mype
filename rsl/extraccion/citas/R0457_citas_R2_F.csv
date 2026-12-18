@@ -1,0 +1,21 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0457,F01,1,"Unlocking Tacit Knowledge in Industrial Production: Exploring Barriers, Practices, and LLM-Driven Potentials for Knowledge Management",p. 1,hallada,1,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F02,1,Proceedings of the 59th Hawaii International Conference on System Sciences | 2026,línea del registro,hallada,1,sin página en paginas,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F03,1,Kempten University of Applied Sciences,"p. 1; pp. 3-4, sec. 3.3",hallada,"1, 4",,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F04,1,Proceedings of the 59th Hawaii International Conference on System Sciences | 2026,línea del registro,hallada,1,sin página en paginas,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F05,1,"this study adopts a DSR approach (Hevner et al., 2004; Peffers et al., 2007)","p. 3, sec. 3; p. 9, sec. 6",hallada,3,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F06,1,Workshop 1 had 13 senior managers from nine German manufacturers and technology providers,"p. 3, sec. 3.2",hallada,3,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F07,0,,"p. 3, tabla 1; p. 4, tabla 2",no aplica,,evidencia «Paráfrasis:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F08,1,much of the knowledge is tacitly gained through years of hands-on experience rather than formal documentation,"p. 1, resumen",hallada,1,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F09,1,"a capture Layer (speech-to-text, dialog-based input, manual ingestion)","p. 9, sec. 5",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F10,1,"By integrating voice capture, GenAI-enhanced retrieval, and embedded training, the artifact aligns with practitioner needs","p. 9, sec. 5",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F11,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F12,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F13,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F14,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F15,1,The subsequent steps of demonstration and evaluation have not yet been conducted.,"p. 9, sec. 6",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F16,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F17,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F18,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F19,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F20,1,"The sample size, while diverse, was limited to German companies and mid-to-senior management levels.","p. 9, sec. 6",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582

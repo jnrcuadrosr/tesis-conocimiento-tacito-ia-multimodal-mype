@@ -1,0 +1,9 @@
+# Entorno de este repositorio (probado con Python 3.13.9 en Windows 11).
+# Solo lo que usan los scripts de src/rsl/ y rsl/sintesis/; versiones exactas, con la transitiva de openpyxl.
+#   python -m venv .venv
+#   Windows:       .venv\Scripts\python -m pip install -r requirements.txt
+#   Linux / macOS: .venv/bin/python -m pip install -r requirements.txt
+openpyxl==3.1.5      # libro de búsqueda y hojas de cribado (.xlsx)
+et-xmlfile==2.0.0    # dependencia de openpyxl
+numpy==2.5.4         # intervalos bootstrap del acuerdo (extraccion_acuerdo.py)
+pypdf==7.2.0         # comprobación de citas contra el PDF (extraccion_citas.py; los PDF no se publican)

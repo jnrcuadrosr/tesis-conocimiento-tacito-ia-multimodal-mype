@@ -1,0 +1,87 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0027,F01,1,Automated Text-to-SWRL Rule Generation for Tolerance Specification Knowledge Graphs with LLM and RAG,p. 1,hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F02,1,Procedia CIRP 145 (2026) 67–72,línea del registro,hallada,"1, 2, 3, 4, 5, 6",sin página en paginas,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F03,1,"School of Mechanical Engineering, Zhejiang University, Hangzhou, 310058, China","p. 1, afiliaciones",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F04,1,19th CIRP Conference on Computer-Aided Tolerancing (CAT 2026),línea del registro,hallada,1,sin página en paginas,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F05,1,"To address this challenge, this paper proposes a novel framework that integrates Large Language Models (LLMs) with Retrieval-Augmented Generation (RAG)","p. 1, Abstract",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F06,1,Tolerance specification is a critical and knowledge-intensive task in product design and manufacturing,"p. 1, sec. 1",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F07,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F08,1,low-barrier paradigm for transforming the tacit knowledge of,"p. 6, Conclusion",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F08,2,tácito,"p. 6, Conclusion",no hallada,,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F08,3,domain experts knowledge,"p. 6, Conclusion",hallada en otra página (1),1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F09,1,to automate the generation of executable SWRL from natural language descriptions,"p. 1, Abstract",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F10,1,The generator core utilizes the DeepSeek-R1-Distill-Qwen-32B model.,"p. 4, sec. 4.3 y 4.2",hallada,4,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F11,1,Allowing human selection from the candidate pool. Workflow 3 attained the highest accuracy of 88.57%.,"p. 6, sec. 6; p. 5, sec. 5",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F12,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F13,0,,"p. 5, Tabla 1",no aplica,,evidencia «Paráfrasis:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F14,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F15,1,results on a dataset of 105 representative tolerance rules showed that the framework achieves a final execution accuracy of 88.57%,"p. 6, Conclusion",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F16,1,"Accuracy (EX), which verifies the functional correctness of generated SWRL rules by executing them within the Protégé reasoner","p. 6, sec. 6",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F17,0,,"p. 6, Fig. 5 y sec. 6",no aplica,,evidencia «Paráfrasis:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F18,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F19,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F20,1,"However, residual hallucinations such as confused or missing classes still occur.","p. 6, Conclusion; p. 5, sec. 5",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M02,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M03,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M04,1,a generator module that employs designed prompting to construct the SWRL rules,"p. 1, Abstract; p. 6, sec. 6",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M05,1,Allowing human selection from the candidate pool. Workflow 3 attained the highest accuracy of 88.57%.,"p. 6, sec. 6",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M06,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M07,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M08,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M09,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M10,1,drastically reducing the labor-intensive process of manual authoring from scratch,"p. 6, sec. 6",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M11,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,M12,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q01,1,results on a dataset of 105 representative tolerance rules showed that the framework achieves a final execution accuracy of 88.57%,"p. 6, Conclusion",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q02,1,"However, the manual authoring of SWRL remains a significant bottleneck, being time-consuming, error-prone, and requiring specialized expertise.","p. 1, Abstract",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q03,1,Tolerance specification is a critical and knowledge-intensive task in product design and manufacturing,"p. 1, sec. 1; pp. 5-6, sec. 6",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q04,1,"Unlike model fine-tuning, which incurs high retraining costs","p. 2, sec. 1",hallada,2,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q05,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q06,1,"accuracy, establishing a baseline for automated generation","p. 6, sec. 6",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q07,1,"Accuracy (EX), which verifies the functional correctness of generated SWRL rules by executing them within the Protégé reasoner","p. 6, sec. 6",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q08,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q09,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q10,1,results on a dataset of 105 representative tolerance rules showed that the framework achieves a final execution accuracy of 88.57%,"p. 6, Conclusion",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,Q11,1,focus on optimizing the current framework by utilizing expert corrections via Reinforcement Learning from Human Feedback (RLHF),"p. 6, Conclusion",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R3_ciego,R0027,M02,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,M03,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,M04,1,"The primary evaluation metric is Execution Accuracy (EX), which verifies the functional correctness of generated SWRL rules",6,hallada,6,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,M05,1,Allowing human selection from the candidate pool. Workflow 3 attained the highest accuracy of 88.57%.,6,hallada,6,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,M06,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,M07,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,M08,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,M09,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,M10,1,drastically reducing the labor-intensive process of manual authoring from scratch,6,hallada,6,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,M11,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,M12,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q01,1,Workflow 3 attained the highest accuracy of 88.57%.,6,hallada,6,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q02,1,The framework aims to automate the conversion of natural language tolerance descriptions into executable SWRL rules.,2,hallada,2,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q03,1,We evaluated the framework using a dataset of 105 tolerance specification rules collected from ISO/ASME standards,5,hallada,5,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q04,1,"Unlike model fine-tuning, which incurs high retraining costs, RAG offers an adaptable approach by dynamically retrieving from an external, easily updatable knowledge base.",2,hallada,2,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q05,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q06,1,"A direct single-pass generation which chieved 39.05% accuracy, establishing a baseline for automated generation.",6,hallada,6,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q07,1,"The primary evaluation metric is Execution Accuracy (EX), which verifies the functional correctness of generated SWRL rules",6,hallada,6,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q08,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q09,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q10,1,Experimental results on a dataset of 105 representative tolerance rules showed that the framework achieves a final execution accuracy of 88.57%.,6,hallada,6,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_ciego,R0027,Q11,1,future work will focus on optimizing the current framework by utilizing expert corrections via Reinforcement Learning from Human Feedback,6,hallada,6,sin página en paginas,9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec
+R3_verificacion,R0027,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd
+R3_verificacion,R0027,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,784a42a1bd57ebee3224870a68578be473c1c7d2543d95cc51566091bbae1bdd

@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0255,Excluir,EC1,"Límite: el LLM genera instrucciones de montaje a partir de datos de diseño (CAD, planos, BOM); no captura saber hacer de expertos u operarios.","p. 2, sec. 2 y 4.1; p. 3, sec. 4.2; p. 6, sec. 7","1-6"
+R0305,Excluir,EC1,"Límite: asignación de recursos de logística de producción con GCN; el LLM solo resume recomendaciones. Es control/optimización de proceso, no captura de conocimiento experto.","p. 3, sec. III; p. 6, ec. 15; p. 7-8, sec. V-A","1-13"
+R0362,Excluir,EC2,"Límite: minería de conocimiento tácito con LLM y grafo, pero los datos provienen de un centro de servicios financieros compartidos (oficina) de una eléctrica.","p. 129, sec. 3.1; p. 127, sec. 2.2","126-132"
+R0365,Excluir,IC2,"Expertos virtuales con LLM y grafo a partir de publicaciones de investigadores de NASA; contexto de investigación y bibliotecas digitales, no manufactura ni mantenimiento.","p. 1, resumen e introd.; p. 6, sec. 5.1; p. 10, sec. 9","1-12"
+R0366,Excluir,EC1,"Límite: RAG sobre manuales silvícolas publicados con AR; no captura saber hacer de expertos u operarios; además contexto forestal ajeno a manufactura.","p. 3, sec. 3; p. 5, sec. 5-6","1-6"

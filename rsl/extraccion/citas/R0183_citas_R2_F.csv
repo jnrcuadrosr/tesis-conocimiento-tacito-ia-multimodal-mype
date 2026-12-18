@@ -1,0 +1,26 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0183,F01,1,Next-Gen Assembly Assistance: An AI-Driven System for Industry 5.0,p. 1,hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F01,2,Procedia CIRP 134 (2025) 307–312,p. 1,hallada,"1, 2, 3, 4, 5, 6",,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F02,1,Procedia CIRP 134 (2025) 307–312,línea del registro,hallada,"1, 2, 3, 4, 5, 6",sin página en paginas,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F03,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F04,1,Proceedings of the 58th CIRP Conference on Manufacturing Systems 2025,línea del registro,hallada,1,sin página en paginas,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F05,1,This study focuses on the preliminary tests conducted as part of the preparatory phase for developing the proposed system.,"p. 1, resumen; p. 3, sec. 4.1",hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F06,1,This paper examines the use of Industry 5.0 and artificial intelligence (AI) in the field of manual assembly.,"p. 1, sec. 1",hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F07,1,manual assembly in SMEs faces considerable challenges in terms of flexibility and efficiency,"pp. 1, 3-4, sec. 1 y 4.1",hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F08,1,had the task of creating assembly instructions based on these,"p. 4, sec. 4.1",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F09,1,ChatGPT 4o received PDF documents with detailed information and,"pp. 2-4, sec. 3.2 y 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F09,2,photographs of the product and had the task of creating assembly instructions,"pp. 2-4, sec. 3.2 y 4.1",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F09,3,"The system analyzes the video, transcribes the spoken language into text","pp. 2-4, sec. 3.2 y 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F10,1,ChatGPT 4o was selected for the series of tests to be carried out,"pp. 1-3, sec. 1, 3.2, 3.3 y 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F10,2,"The use of generative AI models, in particular LLMs, and computer vision approaches","pp. 1-3, sec. 1, 3.2, 3.3 y 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F10,3,transcribes the spoken language into text,"pp. 1-3, sec. 1, 3.2, 3.3 y 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F11,1,"The role of the engineer thus shifts to recording assembly videos, entering relevant data and critically reviewing and, if necessary, correcting the automatically generated content.","p. 3, sec. 3.2-3.3, fig. 1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F12,1,"This system is characterized by its centralized, cloud-based platform for the provision of work instructions","p. 2, sec. 3.1",hallada,2,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F13,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F14,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F15,1,an initial series of tests was carried out to investigate the extent to which current LLMs are already capable of performing the tasks,"p. 3, sec. 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F16,1,Correctness (R) and feasibility (D) were given a binary rating of 0 or 1.,"pp. 4-5, sec. 4.2-4.3, fig. 2",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F17,1,The average score achieved was 15.48. The maximum score of 30 was achieved in 16.7% of the trials,"pp. 4-5, sec. 4.3, fig. 2",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F18,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F19,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F20,1,One major limitation is that the system is currently unable to autonomously recognize precedence diagrams or complex assembly hierarchies,"p. 5, sec. 5",hallada,5,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1

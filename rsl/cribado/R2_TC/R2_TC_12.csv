@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0166,Excluir,EC1,"Límite: el LLM genera conocimiento FMECA desde ontología, BOM y prompts; los expertos solo revisan; no se captura saber de expertos u operadores.","p. 403-404, sec. 3.1, 3.2 y 4.1","1-6"
+R0167,Excluir,EC1,"Límite: asistente RAG construido sobre manuales oficiales AMM y FIM; no captura experiencia de técnicos ni registros de expertos para hacerla reutilizable.","p. 3-4, sec. 3 y 3.1; p. 5, sec. 4","1-7"
+R0168,Excluir,EC1,"Estudio de diseño de instrucciones inclusivas en papel para ensamblaje con neurodiversidad; no captura conocimiento experto ni usa IA.","p. 2287, sec. 2; p. 2288, sec. 4","1-6"
+R0180,Incluir,,"Conocimiento procedimental de artesanos recogido en entrevistas se representa con LLM y grafo (KAG) y se transfiere mediante guía con Whisper; evaluado con F1.","p. 4, sec. 3.2-3.3; p. 5, sec. 4.1-4.3","1-8"
+R0183,Incluir,,"Límite: sistema LLM para pymes que transcribe vídeos anotados del ingeniero en instrucciones de montaje; pruebas previas con ChatGPT evaluadas por puntuación.","p. 309, sec. 3.2; p. 309-311, sec. 4","1-6"

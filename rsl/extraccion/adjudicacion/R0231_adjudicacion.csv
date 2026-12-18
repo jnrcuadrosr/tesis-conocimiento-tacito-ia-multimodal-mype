@@ -1,0 +1,2 @@
+id,campo,eleccion,valor_final,paginas,evidencia,motivo
+R0231,Q07,B,1,2; 3; 4,"Límite: ""For verification and validation, the AI-generated outputs are compared against manually annotated ground-truth sequences""","La recogida está descrita (gafas egocéntricas con narración y cámara exocéntrica, p. 2; cuatro grabaciones más una grabación de ejecución aparte, p. 4), y las medidas son métricas estándar (IoU, Edge F1, accuracy) contra anotaciones manuales de referencia (pp. 3-4, Tabla 1). Es límite porque step coverage no se define, pero el conjunto sostiene mejor el 1."

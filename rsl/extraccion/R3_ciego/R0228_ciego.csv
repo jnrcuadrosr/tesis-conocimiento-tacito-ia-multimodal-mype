@@ -1,0 +1,23 @@
+id,campo,valor,paginas,evidencia
+R0228,M02,E,7,"Límite: ""involves not only voice commands but also gestures to indicate the destination"" (escenario de evaluación del NLU); no se informa cómo se capturó ni transcribió el habla y la Figura 5 muestra una interfaz de chat"
+R0228,M03,N,buscado en pp. 1-11,"Ausencia: no se capturan ni procesan imágenes o video en la evaluación; los gestos se detectan solo por frases como ""here"" o ""this"""
+R0228,M04,D,6,"Límite: ""More specifically, the GPT-3.5 Turbo model has been adapted through the in-context learning prompting strategy."" El LLM interpreta órdenes (polaridad y extracción de elementos); el conocimiento lo añaden la confirmación del usuario y el experto"
+R0228,M05,E,6,"""22 of the total of 551 turns were marked as the response from the system was not valid, which triggered an expert review."""
+R0228,M06,N,buscado en pp. 1-11,Ausencia: no se trata el ruido acústico del entorno
+R0228,M07,E,6,"""The language used in this scenario was Spanish."""
+R0228,M08,N,buscado en pp. 1-11,Ausencia: no se declara el tamaño de ninguna empresa
+R0228,M09,N,buscado en pp. 1-11,Ausencia: no se trata el funcionamiento sin conexión ni el efecto de la conectividad
+R0228,M10,E,6,"Límite: ""the time required for the review and update of the knowledge graph has not exceeded 5 hours"" (cota informada, sin método de medición; la comparación con otros métodos es una afirmación)"
+R0228,M11,D,1,"""hold invaluable know-how that can significantly contribute to support other"" (objetivo de diseño; no se mide la transferencia a otras personas)"
+R0228,M12,D,8,"Límite: ""The system has been evaluated in two real-world industrial settings"" (afirmación); la evaluación se describe como tarea de experimentación con usuarios a los que se pidió participar, sin indicar que sea su lugar de trabajo"
+R0228,Q01,1,8,"Paráfrasis: la Tabla 3 presenta resultados de extracción de elementos clave por enfoque (98.14 % frente a 64.61 % totalmente detectados)"
+R0228,Q02,1,1,"""This work focuses on enhancing the operator assistance tasks in the manufacturing industry by leveraging spoken natural language interaction."" La justificación (sistemas estáticos que no capturan el conocimiento experto) está en la Introducción"
+R0228,Q03,0,"buscado en pp. 1-11","Ausencia: se identifican el sector (programación CNC, bin-picking) y el escenario, pero no quiénes son los 15 y los 12 usuarios"
+R0228,Q04,1,6,"""is able to maintain or improve the accuracy of the rule-based approach."" Se justifica además el segundo escenario por la poca variabilidad de las interacciones del primero"
+R0228,Q05,0,"buscado en pp. 1-11",Ausencia: no se explica cómo ni por qué se seleccionaron los usuarios ni se describen
+R0228,Q06,1,7,"Comparador: modelo o sistema base (enfoque basado en reglas de KIDE4I frente a GPT-3.5 Turbo); ""have been established with the same start of dialogue and the same end goal."""
+R0228,Q07,1,7,"""A total of 74 dialogues were established with a total of 12 different users."" Las medidas (totalmente, parcialmente y no detectado) se definen"
+R0228,Q08,0,"buscado en pp. 6-9","Ausencia: no se describe quién ni cómo se etiquetó cada turno; solo porcentajes descriptivos, sin análisis de la variación"
+R0228,Q09,0,"buscado en pp. 1-11",Ausencia: los autores no examinan su papel ni su posible sesgo al evaluar su propio sistema
+R0228,Q10,1,8,"""For the second scenario, the addition of feedback interfaces has allowed to improve the existing knowledge graph."""
+R0228,Q11,1,8,"""which will be evaluated in a new experimentation task as part of future work"""

@@ -1,0 +1,23 @@
+id,campo,valor,paginas,evidencia
+R0457,M02,D,9,"""By integrating voice capture, GenAI-enhanced retrieval, and embedded training, the artifact aligns with practitioner needs"" (artefacto conceptual; no hay evaluación con habla)"
+R0457,M03,D,8,"""including recording voice/video, GenAI-supported dialog systems, and automated transcription tools"" (propuesto por participantes; no se capturan imágenes ni video)"
+R0457,M04,D,9,"""The subsequent steps of demonstration and evaluation have not yet been conducted."""
+R0457,M05,D,9,"Límite: ""a LLM-supported KM requires clear roles (ownership for content quality and model curation)"" (solo se menciona; ninguna revisión de salida)"
+R0457,M06,N,buscado en pp. 1-10,Ausencia: no se trata el ruido acústico del entorno
+R0457,M07,N,buscado en pp. 1-10,Ausencia: no se declara el idioma del conocimiento ni se evalúa conocimiento capturado
+R0457,M08,D,3-4,"Límite: Paráfrasis: Tablas 1 y 2 dan solo número de empleados por empresa (F8: 25–100; F14: 50–250; F10: 100–250); el estudio no las declara micro ni pequeñas"
+R0457,M09,N,buscado en pp. 1-10,Ausencia: no se trata el funcionamiento sin conexión ni la conectividad
+R0457,M10,D,8,"Paráfrasis: Tabla 7, DO2 «Enable low-effort, voice-driven tacit capture» como objetivo de diseño; no se mide el costo ni el esfuerzo de documentar"
+R0457,M11,D,9,"""The proposed artifact addresses the top-ranked use cases: training and onboarding (C1)"" (diseño; la transferencia no se mide)"
+R0457,M12,D,10,"""future work will pilot the artifact, evaluate the designed artifact in real-world settings and refine governance mechanisms"""
+R0457,Q01,1,4,"""First, all free-text responses were transcribed and anonymized."""
+R0457,Q02,1,1,"""This study aims to address this gap by identifying core barriers, current practices, and high-potential use cases for LLM-supported KM in manufacturing."""
+R0457,Q03,1,3,"""Workshop 1 had 13 senior managers from nine German manufacturers and technology providers (Table 1)."""
+R0457,Q04,1,3,"""Workshops were chosen because they allow for interactive joint development of results"""
+R0457,Q05,1,3,"""The companies were recruited via research partnerships to ensure sectoral diversity."" (empresas descritas en las Tablas 1 y 2)"
+R0457,Q06,0,buscado en pp. 1-10,Ausencia: no hay condición de comparación; el artefacto no se evalúa
+R0457,Q07,1,4,"Paráfrasis: Tabla 3 describe las fases W1–W5 y las preguntas Q1–Q5 del cuestionario, con Q4 en escala de 1 a 10"
+R0457,Q08,1,4,"""Due to the diverse and context-specific answers, an inductive coding approach was applied."" (recuentos por categoría en las Tablas 4–6)"
+R0457,Q09,0,buscado en pp. 1-10,Ausencia: los autores no examinan su propio papel ni su posible sesgo; solo separan niveles jerárquicos entre participantes
+R0457,Q10,1,9,"""This study set out to answer three RQs on barriers (RQ1), use cases (RQ2), and design implications (RQ3)"""
+R0457,Q11,1,9,"""We extend the state of the art by addressing the active extraction and preservation of tacit knowledge by designing a dedicated artifact."""

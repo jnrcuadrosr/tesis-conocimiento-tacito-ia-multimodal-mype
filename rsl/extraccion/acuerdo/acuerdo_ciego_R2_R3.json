@@ -1,0 +1,1295 @@
+{
+  "version_entradas": "HEAD",
+  "solo_una_salida": [],
+  "con_PROBLEMA": [],
+  "entradas": {
+    "R0009": {
+      "R2": {
+        "sha256_lf": "0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "325c115a164c8594d1b9bbcbd177a9a07bcd489e004a3281b25dc36005efc613",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0027": {
+      "R2": {
+        "sha256_lf": "40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "4a837e06e91bf71a94ad0c1dc2d095196b90d3cd621b95d182b6333fa0b9bd62",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0034": {
+      "R2": {
+        "sha256_lf": "95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "eb573942d5af5379776ba1331c8ff1b3f7647e4196e22d5e9f2239061540f9dd",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0052": {
+      "R2": {
+        "sha256_lf": "71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0063": {
+      "R2": {
+        "sha256_lf": "51d5a52f072b17e546599af0badb43b7d1ce1debadd2768d1e3aeb5268008fec",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "fd401279bfde63b4b437d6b4f1e56bf3e96e1ccfaa26c865c5716dfe132de7e9",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0105": {
+      "R2": {
+        "sha256_lf": "1dd4c6211fbb1498964f9f44a29d16ea071880c8ed0b10d18f67294438a0ba19",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "8cf520759ba5246f4946d3ee1e4fc11501aea0a732dccf4c3703bed9541e2d63",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0132": {
+      "R2": {
+        "sha256_lf": "434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0134": {
+      "R2": {
+        "sha256_lf": "1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0152": {
+      "R2": {
+        "sha256_lf": "0ef94ee80a4559026ca78645bebf5057877cf3ec0f7ba52d2eb19522d884fd45",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "286c6bdf22489a7e0009fd7078a0d88c8de5af3fb6e320df293adb4f312b2289",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0180": {
+      "R2": {
+        "sha256_lf": "f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0183": {
+      "R2": {
+        "sha256_lf": "104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0192": {
+      "R2": {
+        "sha256_lf": "c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0214": {
+      "R2": {
+        "sha256_lf": "b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "036f0fcaf03ebaf5519720ccac614b3ee15a53befbb6bf65d58fa4455cf08a64",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0217": {
+      "R2": {
+        "sha256_lf": "16572cd3e49f0c3ebad084df5663895dba4a7e3704210e9cdba3c69c19924ec3",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "d075601b700713aca09f75e5dbd99aa313e749574121e3b60380cbfbcef22a5a",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0220": {
+      "R2": {
+        "sha256_lf": "09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0228": {
+      "R2": {
+        "sha256_lf": "498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0231": {
+      "R2": {
+        "sha256_lf": "f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0358": {
+      "R2": {
+        "sha256_lf": "482cc22066cc12033dbb00268ee196b0b6d6e05bf5b40423a9687e1c3b986158",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "51471a4dc5a24a8d6cebc6374f41b5283d54cc23b08b3bbbe0c3bc9cae08c1f4",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0457": {
+      "R2": {
+        "sha256_lf": "bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    },
+    "R0458": {
+      "R2": {
+        "sha256_lf": "29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      },
+      "R3_ciego": {
+        "sha256_lf": "fc01bd35115d29dbe87d553d060ab2011d09eb2516294b2ff38b95fb88fb3f8c",
+        "commit": "f26d2468d54539ad8657b0a71a92f46f8f15682c"
+      }
+    }
+  },
+  "principal": {
+    "ids": [
+      "R0009",
+      "R0027",
+      "R0034",
+      "R0052",
+      "R0063",
+      "R0105",
+      "R0132",
+      "R0134",
+      "R0152",
+      "R0180",
+      "R0183",
+      "R0192",
+      "R0214",
+      "R0217",
+      "R0220",
+      "R0228",
+      "R0231",
+      "R0358",
+      "R0457",
+      "R0458"
+    ],
+    "M_3_categorias": {
+      "categorias": [
+        "E",
+        "D",
+        "N"
+      ],
+      "n_estudios": 20,
+      "n_pares": 220,
+      "acuerdos": 211,
+      "tabla_filas_R2_columnas_R3": [
+        [
+          41,
+          1,
+          0
+        ],
+        [
+          2,
+          78,
+          2
+        ],
+        [
+          0,
+          4,
+          92
+        ]
+      ],
+      "marginales": {
+        "R2": {
+          "E": 42,
+          "D": 82,
+          "N": 96
+        },
+        "R3": {
+          "E": 43,
+          "D": 83,
+          "N": 94
+        }
+      },
+      "solo_recuento": false,
+      "p0": 0.9590909090909091,
+      "p0_IC95": [
+        0.9318181818181818,
+        0.9818181818181818
+      ],
+      "pe": 0.3643801652892562,
+      "kappa": 0.9356390586399688,
+      "kappa_IC95": [
+        0.8937050859854333,
+        0.9713793900103759
+      ],
+      "replicas_indefinidas": 0,
+      "B": 2000,
+      "semilla": 20261204,
+      "PABAK": 0.9386363636363637,
+      "PABAK_IC95": [
+        0.8977272727272727,
+        0.9727272727272727
+      ]
+    },
+    "M_binaria": {
+      "categorias": [
+        "E",
+        "D+N"
+      ],
+      "n_estudios": 20,
+      "n_pares": 220,
+      "acuerdos": 217,
+      "tabla_filas_R2_columnas_R3": [
+        [
+          41,
+          1
+        ],
+        [
+          2,
+          176
+        ]
+      ],
+      "marginales": {
+        "R2": {
+          "E": 42,
+          "D+N": 178
+        },
+        "R3": {
+          "E": 43,
+          "D+N": 177
+        }
+      },
+      "solo_recuento": false,
+      "p0": 0.9863636363636363,
+      "p0_IC95": [
+        0.9727272727272728,
+        1.0
+      ],
+      "pe": 0.6882644628099174,
+      "kappa": 0.956256627783669,
+      "kappa_IC95": [
+        0.9060958419902724,
+        1.0
+      ],
+      "replicas_indefinidas": 0,
+      "B": 2000,
+      "semilla": 20261204,
+      "PABAK": 0.9727272727272727,
+      "PABAK_IC95": [
+        0.9454545454545455,
+        1.0
+      ],
+      "PI_Byrt": -0.6136363636363636,
+      "BI_Byrt": -0.004545454545454545
+    },
+    "Q": {
+      "categorias": [
+        "1",
+        "0"
+      ],
+      "n_estudios": 20,
+      "n_pares": 220,
+      "acuerdos": 213,
+      "tabla_filas_R2_columnas_R3": [
+        [
+          155,
+          3
+        ],
+        [
+          4,
+          58
+        ]
+      ],
+      "marginales": {
+        "R2": {
+          "1": 158,
+          "0": 62
+        },
+        "R3": {
+          "1": 159,
+          "0": 61
+        }
+      },
+      "solo_recuento": false,
+      "p0": 0.9681818181818181,
+      "p0_IC95": [
+        0.9454545454545454,
+        0.990909090909091
+      ],
+      "pe": 0.5971900826446281,
+      "kappa": 0.9210094378334016,
+      "kappa_IC95": [
+        0.844690383696886,
+        0.9748357419366618
+      ],
+      "replicas_indefinidas": 0,
+      "B": 2000,
+      "semilla": 20261204,
+      "PABAK": 0.9363636363636363,
+      "PABAK_IC95": [
+        0.8909090909090909,
+        0.9818181818181819
+      ],
+      "PI_Byrt": 0.4409090909090909,
+      "BI_Byrt": -0.004545454545454545
+    },
+    "por_columna_M": [
+      {
+        "campo": "M02",
+        "n_estudios": 20,
+        "acuerdos": 19,
+        "marginales": {
+          "R2": {
+            "E": 3,
+            "D": 8,
+            "N": 9
+          },
+          "R3": {
+            "E": 3,
+            "D": 7,
+            "N": 10
+          }
+        }
+      },
+      {
+        "campo": "M03",
+        "n_estudios": 20,
+        "acuerdos": 19,
+        "marginales": {
+          "R2": {
+            "E": 4,
+            "D": 5,
+            "N": 11
+          },
+          "R3": {
+            "E": 5,
+            "D": 4,
+            "N": 11
+          }
+        }
+      },
+      {
+        "campo": "M04",
+        "n_estudios": 20,
+        "acuerdos": 20,
+        "marginales": {
+          "R2": {
+            "E": 14,
+            "D": 6,
+            "N": 0
+          },
+          "R3": {
+            "E": 14,
+            "D": 6,
+            "N": 0
+          }
+        }
+      },
+      {
+        "campo": "M05",
+        "n_estudios": 20,
+        "acuerdos": 19,
+        "marginales": {
+          "R2": {
+            "E": 12,
+            "D": 6,
+            "N": 2
+          },
+          "R3": {
+            "E": 11,
+            "D": 7,
+            "N": 2
+          }
+        }
+      },
+      {
+        "campo": "M06",
+        "n_estudios": 20,
+        "acuerdos": 20,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 0,
+            "N": 20
+          },
+          "R3": {
+            "E": 0,
+            "D": 0,
+            "N": 20
+          }
+        }
+      },
+      {
+        "campo": "M07",
+        "n_estudios": 20,
+        "acuerdos": 19,
+        "marginales": {
+          "R2": {
+            "E": 3,
+            "D": 8,
+            "N": 9
+          },
+          "R3": {
+            "E": 4,
+            "D": 7,
+            "N": 9
+          }
+        }
+      },
+      {
+        "campo": "M08",
+        "n_estudios": 20,
+        "acuerdos": 20,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 4,
+            "N": 16
+          },
+          "R3": {
+            "E": 0,
+            "D": 4,
+            "N": 16
+          }
+        }
+      },
+      {
+        "campo": "M09",
+        "n_estudios": 20,
+        "acuerdos": 19,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 9,
+            "N": 11
+          },
+          "R3": {
+            "E": 0,
+            "D": 8,
+            "N": 12
+          }
+        }
+      },
+      {
+        "campo": "M10",
+        "n_estudios": 20,
+        "acuerdos": 18,
+        "marginales": {
+          "R2": {
+            "E": 1,
+            "D": 11,
+            "N": 8
+          },
+          "R3": {
+            "E": 1,
+            "D": 13,
+            "N": 6
+          }
+        }
+      },
+      {
+        "campo": "M11",
+        "n_estudios": 20,
+        "acuerdos": 18,
+        "marginales": {
+          "R2": {
+            "E": 3,
+            "D": 10,
+            "N": 7
+          },
+          "R3": {
+            "E": 3,
+            "D": 12,
+            "N": 5
+          }
+        }
+      },
+      {
+        "campo": "M12",
+        "n_estudios": 20,
+        "acuerdos": 20,
+        "marginales": {
+          "R2": {
+            "E": 2,
+            "D": 15,
+            "N": 3
+          },
+          "R3": {
+            "E": 2,
+            "D": 15,
+            "N": 3
+          }
+        }
+      }
+    ],
+    "por_criterio_Q": [
+      {
+        "campo": "Q01",
+        "n_estudios": 20,
+        "acuerdos": 20,
+        "marginales": {
+          "R2": {
+            "1": 18,
+            "0": 2
+          },
+          "R3": {
+            "1": 18,
+            "0": 2
+          }
+        }
+      },
+      {
+        "campo": "Q02",
+        "n_estudios": 20,
+        "acuerdos": 20,
+        "marginales": {
+          "R2": {
+            "1": 20,
+            "0": 0
+          },
+          "R3": {
+            "1": 20,
+            "0": 0
+          }
+        }
+      },
+      {
+        "campo": "Q03",
+        "n_estudios": 20,
+        "acuerdos": 19,
+        "marginales": {
+          "R2": {
+            "1": 17,
+            "0": 3
+          },
+          "R3": {
+            "1": 18,
+            "0": 2
+          }
+        }
+      },
+      {
+        "campo": "Q04",
+        "n_estudios": 20,
+        "acuerdos": 20,
+        "marginales": {
+          "R2": {
+            "1": 17,
+            "0": 3
+          },
+          "R3": {
+            "1": 17,
+            "0": 3
+          }
+        }
+      },
+      {
+        "campo": "Q05",
+        "n_estudios": 20,
+        "acuerdos": 18,
+        "marginales": {
+          "R2": {
+            "1": 8,
+            "0": 12
+          },
+          "R3": {
+            "1": 8,
+            "0": 12
+          }
+        }
+      },
+      {
+        "campo": "Q06",
+        "n_estudios": 20,
+        "acuerdos": 19,
+        "marginales": {
+          "R2": {
+            "1": 12,
+            "0": 8
+          },
+          "R3": {
+            "1": 11,
+            "0": 9
+          }
+        }
+      },
+      {
+        "campo": "Q07",
+        "n_estudios": 20,
+        "acuerdos": 19,
+        "marginales": {
+          "R2": {
+            "1": 15,
+            "0": 5
+          },
+          "R3": {
+            "1": 16,
+            "0": 4
+          }
+        }
+      },
+      {
+        "campo": "Q08",
+        "n_estudios": 20,
+        "acuerdos": 19,
+        "marginales": {
+          "R2": {
+            "1": 10,
+            "0": 10
+          },
+          "R3": {
+            "1": 9,
+            "0": 11
+          }
+        }
+      },
+      {
+        "campo": "Q09",
+        "n_estudios": 20,
+        "acuerdos": 20,
+        "marginales": {
+          "R2": {
+            "1": 5,
+            "0": 15
+          },
+          "R3": {
+            "1": 5,
+            "0": 15
+          }
+        }
+      },
+      {
+        "campo": "Q10",
+        "n_estudios": 20,
+        "acuerdos": 19,
+        "marginales": {
+          "R2": {
+            "1": 16,
+            "0": 4
+          },
+          "R3": {
+            "1": 17,
+            "0": 3
+          }
+        }
+      },
+      {
+        "campo": "Q11",
+        "n_estudios": 20,
+        "acuerdos": 20,
+        "marginales": {
+          "R2": {
+            "1": 20,
+            "0": 0
+          },
+          "R3": {
+            "1": 20,
+            "0": 0
+          }
+        }
+      }
+    ]
+  },
+  "sin_piloto": {
+    "ids": [
+      "R0009",
+      "R0034",
+      "R0052",
+      "R0132",
+      "R0134",
+      "R0152",
+      "R0180",
+      "R0183",
+      "R0192",
+      "R0214",
+      "R0217",
+      "R0220",
+      "R0228",
+      "R0231",
+      "R0358",
+      "R0457",
+      "R0458"
+    ],
+    "M_3_categorias": {
+      "categorias": [
+        "E",
+        "D",
+        "N"
+      ],
+      "n_estudios": 17,
+      "n_pares": 187,
+      "acuerdos": 180,
+      "tabla_filas_R2_columnas_R3": [
+        [
+          35,
+          0,
+          0
+        ],
+        [
+          2,
+          71,
+          2
+        ],
+        [
+          0,
+          3,
+          74
+        ]
+      ],
+      "marginales": {
+        "R2": {
+          "E": 35,
+          "D": 75,
+          "N": 77
+        },
+        "R3": {
+          "E": 37,
+          "D": 74,
+          "N": 76
+        }
+      },
+      "solo_recuento": false,
+      "p0": 0.9625668449197861,
+      "p0_IC95": [
+        0.9358288770053476,
+        0.983957219251337
+      ],
+      "pe": 0.36309302525093656,
+      "kappa": 0.9412266522988505,
+      "kappa_IC95": [
+        0.8974548719118273,
+        0.9755139719839663
+      ],
+      "replicas_indefinidas": 0,
+      "B": 2000,
+      "semilla": 20261204,
+      "PABAK": 0.9438502673796791,
+      "PABAK_IC95": [
+        0.9037433155080214,
+        0.9759358288770055
+      ]
+    },
+    "M_binaria": {
+      "categorias": [
+        "E",
+        "D+N"
+      ],
+      "n_estudios": 17,
+      "n_pares": 187,
+      "acuerdos": 185,
+      "tabla_filas_R2_columnas_R3": [
+        [
+          35,
+          0
+        ],
+        [
+          2,
+          150
+        ]
+      ],
+      "marginales": {
+        "R2": {
+          "E": 35,
+          "D+N": 152
+        },
+        "R3": {
+          "E": 37,
+          "D+N": 150
+        }
+      },
+      "solo_recuento": false,
+      "p0": 0.9893048128342246,
+      "p0_IC95": [
+        0.9732620320855615,
+        1.0
+      ],
+      "pe": 0.6890388629929366,
+      "kappa": 0.9656060327386425,
+      "kappa_IC95": [
+        0.9131767109295199,
+        1.0
+      ],
+      "replicas_indefinidas": 0,
+      "B": 2000,
+      "semilla": 20261204,
+      "PABAK": 0.9786096256684491,
+      "PABAK_IC95": [
+        0.946524064171123,
+        1.0
+      ],
+      "PI_Byrt": -0.6149732620320856,
+      "BI_Byrt": -0.0106951871657754
+    },
+    "Q": {
+      "categorias": [
+        "1",
+        "0"
+      ],
+      "n_estudios": 17,
+      "n_pares": 187,
+      "acuerdos": 180,
+      "tabla_filas_R2_columnas_R3": [
+        [
+          130,
+          3
+        ],
+        [
+          4,
+          50
+        ]
+      ],
+      "marginales": {
+        "R2": {
+          "1": 133,
+          "0": 54
+        },
+        "R3": {
+          "1": 134,
+          "0": 53
+        }
+      },
+      "solo_recuento": false,
+      "p0": 0.9625668449197861,
+      "p0_IC95": [
+        0.9358288770053476,
+        0.9893048128342246
+      ],
+      "pe": 0.5914953244302096,
+      "kappa": 0.9083654182709134,
+      "kappa_IC95": [
+        0.8188942373210495,
+        0.9723543416731971
+      ],
+      "replicas_indefinidas": 0,
+      "B": 2000,
+      "semilla": 20261204,
+      "PABAK": 0.9251336898395721,
+      "PABAK_IC95": [
+        0.8716577540106951,
+        0.9786096256684491
+      ],
+      "PI_Byrt": 0.42780748663101603,
+      "BI_Byrt": -0.0053475935828877
+    },
+    "por_columna_M": [
+      {
+        "campo": "M02",
+        "n_estudios": 17,
+        "acuerdos": 16,
+        "marginales": {
+          "R2": {
+            "E": 3,
+            "D": 7,
+            "N": 7
+          },
+          "R3": {
+            "E": 3,
+            "D": 6,
+            "N": 8
+          }
+        }
+      },
+      {
+        "campo": "M03",
+        "n_estudios": 17,
+        "acuerdos": 16,
+        "marginales": {
+          "R2": {
+            "E": 3,
+            "D": 5,
+            "N": 9
+          },
+          "R3": {
+            "E": 4,
+            "D": 4,
+            "N": 9
+          }
+        }
+      },
+      {
+        "campo": "M04",
+        "n_estudios": 17,
+        "acuerdos": 17,
+        "marginales": {
+          "R2": {
+            "E": 11,
+            "D": 6,
+            "N": 0
+          },
+          "R3": {
+            "E": 11,
+            "D": 6,
+            "N": 0
+          }
+        }
+      },
+      {
+        "campo": "M05",
+        "n_estudios": 17,
+        "acuerdos": 17,
+        "marginales": {
+          "R2": {
+            "E": 9,
+            "D": 6,
+            "N": 2
+          },
+          "R3": {
+            "E": 9,
+            "D": 6,
+            "N": 2
+          }
+        }
+      },
+      {
+        "campo": "M06",
+        "n_estudios": 17,
+        "acuerdos": 17,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 0,
+            "N": 17
+          },
+          "R3": {
+            "E": 0,
+            "D": 0,
+            "N": 17
+          }
+        }
+      },
+      {
+        "campo": "M07",
+        "n_estudios": 17,
+        "acuerdos": 16,
+        "marginales": {
+          "R2": {
+            "E": 3,
+            "D": 7,
+            "N": 7
+          },
+          "R3": {
+            "E": 4,
+            "D": 6,
+            "N": 7
+          }
+        }
+      },
+      {
+        "campo": "M08",
+        "n_estudios": 17,
+        "acuerdos": 17,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 4,
+            "N": 13
+          },
+          "R3": {
+            "E": 0,
+            "D": 4,
+            "N": 13
+          }
+        }
+      },
+      {
+        "campo": "M09",
+        "n_estudios": 17,
+        "acuerdos": 16,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 8,
+            "N": 9
+          },
+          "R3": {
+            "E": 0,
+            "D": 7,
+            "N": 10
+          }
+        }
+      },
+      {
+        "campo": "M10",
+        "n_estudios": 17,
+        "acuerdos": 16,
+        "marginales": {
+          "R2": {
+            "E": 1,
+            "D": 10,
+            "N": 6
+          },
+          "R3": {
+            "E": 1,
+            "D": 11,
+            "N": 5
+          }
+        }
+      },
+      {
+        "campo": "M11",
+        "n_estudios": 17,
+        "acuerdos": 15,
+        "marginales": {
+          "R2": {
+            "E": 3,
+            "D": 9,
+            "N": 5
+          },
+          "R3": {
+            "E": 3,
+            "D": 11,
+            "N": 3
+          }
+        }
+      },
+      {
+        "campo": "M12",
+        "n_estudios": 17,
+        "acuerdos": 17,
+        "marginales": {
+          "R2": {
+            "E": 2,
+            "D": 13,
+            "N": 2
+          },
+          "R3": {
+            "E": 2,
+            "D": 13,
+            "N": 2
+          }
+        }
+      }
+    ],
+    "por_criterio_Q": [
+      {
+        "campo": "Q01",
+        "n_estudios": 17,
+        "acuerdos": 17,
+        "marginales": {
+          "R2": {
+            "1": 15,
+            "0": 2
+          },
+          "R3": {
+            "1": 15,
+            "0": 2
+          }
+        }
+      },
+      {
+        "campo": "Q02",
+        "n_estudios": 17,
+        "acuerdos": 17,
+        "marginales": {
+          "R2": {
+            "1": 17,
+            "0": 0
+          },
+          "R3": {
+            "1": 17,
+            "0": 0
+          }
+        }
+      },
+      {
+        "campo": "Q03",
+        "n_estudios": 17,
+        "acuerdos": 16,
+        "marginales": {
+          "R2": {
+            "1": 14,
+            "0": 3
+          },
+          "R3": {
+            "1": 15,
+            "0": 2
+          }
+        }
+      },
+      {
+        "campo": "Q04",
+        "n_estudios": 17,
+        "acuerdos": 17,
+        "marginales": {
+          "R2": {
+            "1": 14,
+            "0": 3
+          },
+          "R3": {
+            "1": 14,
+            "0": 3
+          }
+        }
+      },
+      {
+        "campo": "Q05",
+        "n_estudios": 17,
+        "acuerdos": 15,
+        "marginales": {
+          "R2": {
+            "1": 7,
+            "0": 10
+          },
+          "R3": {
+            "1": 7,
+            "0": 10
+          }
+        }
+      },
+      {
+        "campo": "Q06",
+        "n_estudios": 17,
+        "acuerdos": 16,
+        "marginales": {
+          "R2": {
+            "1": 10,
+            "0": 7
+          },
+          "R3": {
+            "1": 9,
+            "0": 8
+          }
+        }
+      },
+      {
+        "campo": "Q07",
+        "n_estudios": 17,
+        "acuerdos": 16,
+        "marginales": {
+          "R2": {
+            "1": 13,
+            "0": 4
+          },
+          "R3": {
+            "1": 14,
+            "0": 3
+          }
+        }
+      },
+      {
+        "campo": "Q08",
+        "n_estudios": 17,
+        "acuerdos": 16,
+        "marginales": {
+          "R2": {
+            "1": 9,
+            "0": 8
+          },
+          "R3": {
+            "1": 8,
+            "0": 9
+          }
+        }
+      },
+      {
+        "campo": "Q09",
+        "n_estudios": 17,
+        "acuerdos": 17,
+        "marginales": {
+          "R2": {
+            "1": 4,
+            "0": 13
+          },
+          "R3": {
+            "1": 4,
+            "0": 13
+          }
+        }
+      },
+      {
+        "campo": "Q10",
+        "n_estudios": 17,
+        "acuerdos": 16,
+        "marginales": {
+          "R2": {
+            "1": 13,
+            "0": 4
+          },
+          "R3": {
+            "1": 14,
+            "0": 3
+          }
+        }
+      },
+      {
+        "campo": "Q11",
+        "n_estudios": 17,
+        "acuerdos": 17,
+        "marginales": {
+          "R2": {
+            "1": 17,
+            "0": 0
+          },
+          "R3": {
+            "1": 17,
+            "0": 0
+          }
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "fecha": "2026-12-04T06:46:41-05:00",
+    "script_commit": "d83a30923d22df4508b82ddd9cf67a99ada8ef6f",
+    "script_con_cambios_sin_commit": false,
+    "python": "3.13.9",
+    "numpy": "2.5.4",
+    "semilla": 20261204,
+    "B": 2000
+  }
+}

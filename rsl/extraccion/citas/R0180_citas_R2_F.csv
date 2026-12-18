@@ -1,0 +1,22 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0180,F01,0,,p. 1,no aplica,,evidencia «Paráfrasis:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F02,1,Chaudhury. 2025. Knowledge-Based Metaverse for Crafts.,línea del registro,hallada,1,sin página en paginas,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F03,1,"Indian Institute of Technology Jodhpur Jodhpur, India",p. 1,hallada,1,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F04,1,"In Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP 2025)",línea del registro,no hallada,,sin página en paginas,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F05,1,This paper presents an interactive and knowledge-driven metaverse designed to promote and preserve heritage crafts.,"p. 1, Abstract",hallada,1,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F06,1,"In this work, we have used bone and horn craft data.","p. 5, sec. 4.1",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F07,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F08,1,representing a fusion of declarative and procedural knowledge,"p. 1, Abstract; p. 4, sec. 3.2",hallada,1,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F09,1,We have curated 73 question-answer pairs in a JSON file as our sample data.,"p. 5, sec. 4.1",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F10,1,"Chat-GPT 4.0 model is used for chat completion, and the text-embedding-3-small model is used to generate vector representations of text.","p. 4, sec. 3.2-3.3; p. 3, sec. 3.2",hallada,4,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F11,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F12,1,Local server,buscado en pp. 1-8; Fig. 3 en p. 5,no hallada,,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F13,0,,buscado en pp. 1-8; Fig. 6 en p. 7,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F14,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F15,1,We have calculated F1 score and LLM accuracy on 20% of our data.,"p. 5, sec. 4.3",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F16,1,We are using F1 score and LLM accuracy as an evaluation metric,"p. 5, sec. 4.3-4.4",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F17,0,,"p. 5, sec. 4.3-4.4",no aplica,,evidencia «Paráfrasis:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F18,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F19,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F20,1,"It is generating all the steps in sequence, but lacking in explaining the details.","p. 5, sec. 4.2; p. 6, sec. 5",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F20,2,we have explored bone and craft as a prototype,"p. 5, sec. 4.2; p. 6, sec. 5",hallada,6,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5

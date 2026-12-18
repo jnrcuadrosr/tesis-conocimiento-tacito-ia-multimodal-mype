@@ -1,0 +1,86 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0134,F01,0,,p. 1,no aplica,,evidencia «Paráfrasis:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F03,1,"TNO, Anna van Buerenplein 1, 2595 DA The Hague, The Netherlands",p. 1,hallada,1,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F05,1,we propose a pipeline that uses structured data (i.e. an ontology) as external knowledge,"p. 3, sec. 3.1; p. 5, sec. 4",hallada,3,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F05,2,Experiment,"p. 3, sec. 3.1; p. 5, sec. 4",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F06,1,using the TurtleBot Burger Robot [26] assembly instructions as our dataset,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F07,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F08,1,we apply an LLM to generate step-by-step instructions from unstructured instruction text,"p. 2, sec. 1",hallada,2,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F09,1,The input data was created by writing an unstructured text that contains assembly instructions,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F10,1,"model based on Llama2 [27], called Xwin-LM [28]. To minimize memory consumption and inference time, a quantized [29] version of this model was used","p. 3, sec. 3.1; p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F11,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F12,1,because it would allow the model to be run locally and it would not put any private company data at risk,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F13,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F14,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F15,1,we have created an example implementation using the TurtleBot Burger Robot [26] assembly instructions as our dataset,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F16,1,"After the experiments, it was observed that:","p. 6, sec. 4.2",hallada,6,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F17,1,Inverting the traditional RAG structure proved to work well.,"pp. 6-7, sec. 4.2",hallada,6,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F18,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F19,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,F20,1,"Our current, limited setup is therefor a first step towards a more elaborate investigation of our approach","pp. 6-8, sec. 4.2 y 5",hallada,8,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M02,1,snippets of unstructured (spoken) instruction text,"p. 3, sec. 3.1",hallada,3,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M03,1,simulating instructions that could be extracted from an instruction video,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M04,1,"the model outputs concise instructions, that follow a stepwise format","p. 6, sec. 4.2",hallada,6,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M05,1,we propose to obtain evaluations by utilizing both human evaluators and existing LLM based validators as a future direction,"p. 8, sec. 5",hallada,8,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M06,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M07,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M08,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M09,1,it would allow the model to be run locally,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M10,1,The pipeline only requires some (spoken) text from a person that explains how to do the assembly and the one-off cost of creating the ontology.,"p. 7, sec. 5",hallada,7,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M11,1,To help new employees work independently quicker,"p. 1, sec. 1",hallada,1,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,M12,1,"our approach in a more dynamic, real-world manufacturing environment","p. 8, sec. 5",hallada,8,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q01,1,An example of the experiments described above can be seen in Fig. 4.,"pp. 6-7, sec. 4.2",hallada,6,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q02,1,"In this paper, we perform instruction generation from text input and improve correctness of the output of LLMs","p. 2, sec. 1",hallada,2,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q03,1,The input data was created by writing an unstructured text that contains assembly instructions,"p. 5, sec. 4.1",hallada,5,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q04,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q05,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q06,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q07,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q08,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q09,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q10,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R2,R0134,Q11,1,The work presented in this paper can also be a solid foundation for other types of applications,"p. 8, sec. 5",hallada,8,,1c40a24c4669f8bdc9246f2080a731af05cf211a28eea6eabcfe00341371ea67
+R3_ciego,R0134,M02,1,The input data was created by writing an unstructured text that contains assembly instructions (simulating instructions that could be extracted from an instruction video).,5,hallada,5,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,M03,1,"Information for instructions may be visual (images, videos), or text-based",2,hallada,2,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,M04,1,"Given the input text (Fig. 4), the model outputs concise instructions, that follow a stepwise format, therefore succeeding in reducing unnecessary text.",6,hallada,6,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,M05,1,we propose to obtain evaluations by utilizing both human evaluators and existing LLM based validators as a future direction,8,hallada,8,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,M06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,M07,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,M08,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,M09,1,because it would allow the model to be run locally and it would not put any private company data at risk,5,hallada,5,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,M10,1,The pipeline only requires some (spoken) text from a person that explains how to do the assembly and the one-off cost of creating the ontology.,7,hallada,7,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,M11,1,To help new employees work independently quicker,1,hallada,1,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,M12,1,"a first step towards a more elaborate investigation of our approach in a more dynamic, real-world manufacturing environment",8,hallada,8,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q01,1,"To test our pipeline, we have created an example implementation using the TurtleBot Burger Robot [26] assembly instructions as our dataset.",5,hallada,5,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q02,1,Our contribution is threefold: (1) we apply an LLM to generate step-by-step instructions from unstructured instruction text,2,hallada,2,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q03,1,The input data was created by writing an unstructured text that contains assembly instructions (simulating instructions that could be extracted from an instruction video).,5,hallada,5,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q04,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q05,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q07,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q08,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q09,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q10,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_ciego,R0134,Q11,1,"The work presented in this paper can also be a solid foundation for other types of applications, such as a Q&A system",8,hallada,8,sin página en paginas,92a331b6b8434713ef106df2e322295e5e6c860b108df2795fa2da17e5964c67
+R3_verificacion,R0134,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c
+R3_verificacion,R0134,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d1cc0bb5d43f5d652edb1f6ddfeb638ad8e27e3602313d0a04465b5f06d06a7c

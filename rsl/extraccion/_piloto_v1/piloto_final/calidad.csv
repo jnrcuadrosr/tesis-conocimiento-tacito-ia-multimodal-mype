@@ -1,0 +1,4 @@
+id,Q01,Q02,Q03,Q04,Q05,Q06,Q07,Q08,Q09,Q10,Q11,total,filtro_Q01_Q03,rigor_Q04_Q08,credibilidad_Q09_Q10,relevancia_Q11,tercio_inferior,tercio_inferior_sin_empates
+R0027,1,1,1,1,0,1,1,0,0,1,1,8,3,3,1,1,no,
+R0063,1,1,1,1,1,0,1,1,1,1,1,10,3,4,2,1,no,
+R0105,1,1,1,1,0,1,0,0,0,1,1,7,3,2,1,1,sí,

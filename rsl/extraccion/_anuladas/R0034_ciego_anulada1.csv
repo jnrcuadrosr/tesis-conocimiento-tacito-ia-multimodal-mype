@@ -1,0 +1,22 @@
+id,campo,valor,paginas,evidencia
+R0034,M02,N,buscado en pp. 1-8,Ausencia: no se captura ni procesa habla; el conocimiento se obtiene por cuestionarios Delphi y la evaluación usa texto
+R0034,M03,N,buscado en pp. 1-8,"Ausencia: no se capturan ni procesan imágenes o video en la evaluación (las fotos de la Fig. 4 solo ilustran los escenarios; la entrada es telemetría convertida en texto)"
+R0034,M05,E,6,"Límite: los expertos califican las respuestas diagnósticas, no el conocimiento capturado. ""computed as the average of two human expert ratings"""
+R0034,M06,N,buscado en pp. 1-8,Ausencia: no se trata el ruido acústico del entorno
+R0034,M07,E,5,"Límite: hay archivos de conocimiento experto en alemán, pero no se precisa su uso en las preguntas evaluadas. ""after removing the English and German expert knowledge files"""
+R0034,M08,N,buscado en pp. 1-8,Ausencia: no hay empresa; el caso es una plataforma de robots móviles de un equipo universitario
+R0034,M09,D,4,"""All inference runs are executed on a standard PC with an NVIDIA RTX4000 GPU (8GB), and the LLMs are deployed through Ollama."""
+R0034,M10,D,1,"Límite: solo menciona el esfuerzo de construir conocimiento, sin medirlo. ""Knowledge-based PdM methods can encode causal rules, but they are labor-intensive to build and maintain."""
+R0034,M11,N,buscado en pp. 1-8,Ausencia: no se mide ni se trata la transferencia del conocimiento a otras personas
+R0034,M12,D,7,"Límite: solo declara que la evaluación no es en campo. ""This study is a proof-of-concept evaluation rather than comprehensive industrial validation."""
+R0034,Q01,1,6,"""Table 3 shows that retrieved expert knowledge improves all metrics for the basic task set."""
+R0034,Q02,1,4,"""The evaluation tests whether retrieved expert knowledge improves LLM-based failure prediction and diagnosis in a controlled proof-of-concept setting"""
+R0034,Q03,1,3,"""Five domain experts with experience in mobile robotic systems contributed to identifying critical failure modes in a networked multi-robot platform"""
+R0034,Q04,1,5,"""To isolate the role of expert knowledge, we also construct a public-document"""
+R0034,Q05,0,"3, 5; buscado en pp. 1-8","Remite a: Ren et al. (2024), Networked systems diagnostics, IEEE SMC [22]; este PDF no explica cómo ni por qué se seleccionaron los expertos ni las tareas"
+R0034,Q06,1,4,"Comparador: modelo o sistema base (mismos modelos sin conocimiento recuperado y la línea base KG-R, en las mismas tareas). ""The main ablation compares prompts with and without retrieved expert knowledge."""
+R0034,Q07,1,6,"""The evaluator scores Correctness, Completeness, and Conciseness, and their average forms the LLMScore."""
+R0034,Q08,1,6,"Límite: análisis descriptivo sin pruebas estadísticas ni acuerdo entre evaluadores. Paráfrasis: las Tablas 3 a 6 presentan precisión, recall, LLMScore, HumanEval y velocidad por modelo y tarea"
+R0034,Q09,1,7,"Límite: examina el posible sesgo de la evaluación de su propio artefacto. ""HumanEval should be treated as a preliminary diagnostic acceptability check because the current study does not yet include blinded assessment or inter-rater agreement statistics."""
+R0034,Q10,1,7,"""The results show that retrieved expert knowledge improves LLM-based answers, while the knowledge-graph baseline remains strong for explicit rule-based and threshold-driven questions."""
+R0034,Q11,1,7,"""The main implication is that LLM-based and rule-based reasoning are complementary rather than interchangeable."""

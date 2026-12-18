@@ -1,0 +1,22 @@
+id,campo,valor,paginas,evidencia
+R0134,M02,D,5,"""simulating instructions that could be extracted from an instruction video"" (la entrada es texto escrito que simula habla; no se procesa habla real)"
+R0134,M03,D,2,"""Information for instructions may be visual (images, videos), or text-based"" (solo se menciona; la evaluación usa texto)"
+R0134,M05,D,8,"""we propose to obtain evaluations by utilizing both human evaluators and existing LLM based validators as a future direction"""
+R0134,M06,N,buscado en pp. 1-10,Ausencia: no trata el ruido acústico del entorno
+R0134,M07,N,buscado en pp. 1-10,Ausencia: no declara un idioma distinto del inglés para el conocimiento evaluado
+R0134,M08,N,buscado en pp. 1-10,Ausencia: no trata el tamaño de empresa ni micro o pequeñas empresas
+R0134,M09,D,5,"""An important requirement for this pipeline was the use of an open source LLM, because it would allow the model to be run locally"""
+R0134,M10,D,7,"""The pipeline only requires some (spoken) text from a person that explains how to do the assembly and the one-off cost of creating the ontology."" (afirmación sin medición)"
+R0134,M11,D,1,"Límite: ""To help new employees work independently quicker"" (solo como motivación; no se mide transferencia)"
+R0134,M12,D,8,"""Our current, limited setup is therefor a first step towards a more elaborate investigation of our approach in a more dynamic, real-world manufacturing environment"""
+R0134,Q01,1,6,"Límite: ""The pipeline was tested using the Turtle Bot dataset."" (datos de una demostración con observaciones cualitativas; Fig. 4)"
+R0134,Q02,1,2,"""Our contribution is threefold: (1) we apply an LLM to generate step-by-step instructions from unstructured instruction text"""
+R0134,Q03,1,5,"""To test our pipeline, we have created an example implementation using the TurtleBot Burger Robot"""
+R0134,Q04,0,buscado en pp. 1-8,Ausencia: un diseño de evaluación justificado que permita comprobar la mejora de la corrección; solo un ejemplo demostrativo
+R0134,Q05,0,buscado en pp. 1-8,Ausencia: explicación de cómo y por qué se seleccionó el conjunto de datos
+R0134,Q06,0,buscado en pp. 1-8,Ausencia: comparación con una condición definida y con datos en la misma tarea
+R0134,Q07,0,buscado en pp. 1-8,Ausencia: medidas definidas para la evaluación
+R0134,Q08,0,buscado en pp. 1-8,Ausencia: proceso de análisis descrito y datos suficientes para sostener los hallazgos
+R0134,Q09,0,buscado en pp. 1-8,Ausencia: examen crítico del papel o del posible sesgo de los autores
+R0134,Q10,0,buscado en pp. 1-8,Ausencia: resultados medidos que apoyen la conclusión de mayor corrección de la salida
+R0134,Q11,1,8,"""The work presented in this paper can also be a solid foundation for other types of applications, such as a Q&A system"""

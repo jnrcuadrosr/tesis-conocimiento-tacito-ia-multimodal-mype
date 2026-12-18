@@ -1,0 +1,21 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0034,F01,0,,p. 1,no aplica,,evidencia «Paráfrasis:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F02,1,Published online: 23 July 2026,línea del registro,no hallada,,sin página en paginas,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F03,1,"Erlangen, Germany","p. 1, afiliaciones",hallada,1,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F05,1,We evaluate the pipeline as a proof-of-concept case study on a networked mobile robot platform,"p. 2, sec. 1",hallada,2,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F06,1,The experiment uses three mobile robots in a networked environment.,"p. 4, sec. 4",hallada,4,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F07,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F08,1,The expert knowledge extraction module converts informal human expertise into structured maintenance knowledge.,"p. 3, sec. 3.2",hallada,3,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F09,1,two researchers manually summarized and standardized the questionnaire responses into consistent diagnostic terminology,"p. 4, sec. 3.2",hallada,4,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F10,1,the reference answer and the generated answer are decomposed into diagnostic items,"p. 5, sec. 4.2-4.3",hallada,5,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F11,1,computed as the average of two human expert ratings,"p. 6, sec. 4.3",hallada,6,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F12,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F13,1,after removing the English and German expert knowledge files,"p. 5, sec. 4.3",hallada,5,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F14,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F15,1,a controlled proof-of-concept setting,"p. 4, sec. 4",hallada,4,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F16,0,,"pp. 5-6, sec. 4.3, Tablas 3-6",no aplica,,evidencia «Paráfrasis:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F17,0,,"p. 6, sec. 4.3, Tablas 3-5",no aplica,,evidencia «Paráfrasis:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F18,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F19,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031
+R2,R0034,F20,1,This study is a proof-of-concept evaluation rather than comprehensive industrial validation.,"p. 7, sec. 5.2",hallada,7,,95a4bd55d0683b7130b8a1fa771b7f5632a9b3f727038f5df9a7c7fb375e6031

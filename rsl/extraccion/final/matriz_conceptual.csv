@@ -1,0 +1,21 @@
+id,grupo_sintesis,M01,M02,M03,M04,M05,M06,M07,M08,M09,M10,M11,M12
+R0009,2022–2026,Experto o de dominio,N,N,E,D,N,D,N,D,N,D,D
+R0027,2022–2026,Tácito ; Experto o de dominio,N,N,E,E,N,N,N,N,D,N,N
+R0034,2022–2026,Experto o de dominio,N,N,E,E,N,E,N,D,D,N,D
+R0052,2022–2026,Tácito ; Experto o de dominio,N,N,E,E,N,E,D,D,D,N,D
+R0063,2022–2026,Tácito ; Procedimental,D,E,E,D,N,N,N,N,N,D,D
+R0105,2022–2026,Experto o de dominio,N,N,E,E,N,D,N,D,D,N,D
+R0132,2022–2026,Tácito ; Experto o de dominio,N,N,E,E,N,N,N,D,D,D,E
+R0134,2022–2026,Procedimental,D,D,E,D,N,N,N,D,D,D,D
+R0152,2022–2026,Tácito ; Procedimental,E,D,E,N,N,D,N,N,N,D,D
+R0180,2022–2026,Procedimental ; Otro: declarativo (factual y estilístico),D,D,E,N,N,D,N,D,N,D,N
+R0183,2022–2026,Procedimental,D,E,E,D,N,D,D,N,D,D,D
+R0192,2022–2026,Procedimental,N,N,D,D,N,N,N,N,N,D,D
+R0214,2022–2026,Experto o de dominio,N,N,E,E,N,E,N,N,D,N,N
+R0217,2022–2026,Tácito ; Experto o de dominio,D,N,D,E,N,D,N,D,N,D,D
+R0220,2022–2026,Tácito ; Procedimental ; Experto o de dominio,D,N,D,E,N,N,N,N,D,E,D
+R0228,2022–2026,Procedimental ; Experto o de dominio,E,N,D,E,N,E,N,N,E,D,D
+R0231,2022–2026,Procedimental ; Experto o de dominio,E,E,E,E,N,N,N,D,D,D,D
+R0358,2022–2026,Tácito ; Procedimental ; Experto o de dominio,N,E,E,E,N,N,N,N,D,E,D
+R0457,2022–2026,Tácito,D,D,D,D,N,N,D,N,D,D,D
+R0458,2022–2026,Tácito ; Procedimental,D,D,D,D,N,D,D,N,D,E,E

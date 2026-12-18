@@ -1,0 +1,81 @@
+{
+ "R0114": {
+  "autores": [
+   "Finkel, Pius",
+   "Wurster, Peter"
+  ],
+  "fuente_dato": "Crossref, https://api.crossref.org/works/10.3390/computers15050305 (consultado el 01/11/2026); coincide con OpenAlex",
+  "motivo": "Scopus trae solo el primer autor abreviado («Finkel, P.»). Se completan los autores. Ningún revisor ve los autores en el cribado, así que no cambia ningún campo visible."
+ },
+ "R0458": {
+  "fuente": "International Journal of Intelligent Systems and Applications in Engineering (IJISAE), 14(1), 1198-1207",
+  "version": "Depósito en Zenodo de un artículo de revista: tipo JournalArticle (DataCite); revista IJISAE (ISSN 2147-6799), vol. 14, núm. 1, pp. 1198-1207, publicado el 14/02/2026 (Zenodo). DOI del concepto: 10.5281/zenodo.20583600. No se halló un DOI de la editorial (OpenAlex, 01/11/2026). El tipo de documento sigue siendo «Artículo».",
+  "fuente_dato": "Zenodo, https://zenodo.org/api/records/20583601; DataCite, https://api.datacite.org/dois/10.5281/zenodo.20583601; OpenAlex W7163828468 (consultados el 01/11/2026)",
+  "motivo": "La fuente decía solo la sigla del editor («IJISAE»). Se muestra el nombre completo de la revista, con volumen, número y páginas, igual para R1 y R2."
+ },
+ "R0456": {
+  "duplicado_de": "R0455",
+  "fuente_dato": "Comparación de los dos registros de LA Referencia (01/11/2026): mismo autor (Correa Mañas, Nuria), mismo año (2023), mismo tipo (Tesis doctoral) y resumen idéntico (3700 caracteres). R0455 viene de TDX (http://hdl.handle.net/10803/690909); R0456, de UAB DDD (https://ddd.uab.cat/record/292475). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Duplicado confirmado por R1 (01/11/2026, decisión sobre datos, no de elegibilidad). Se conserva R0455, que tiene el título completo; R0456 («AI with care», título truncado) no se criba y queda fuera de los conteos y del kappa. Los ID no se renumeran."
+ },
+ "R0413": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0414": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0415": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0416": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0417": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0418": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0419": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0420": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0421": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0425": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0426": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ },
+ "R0427": {
+  "nota_resumen": "el campo de resumen describe la serie editorial, no la obra.",
+  "fuente_dato": "Revisión del campo de resumen de LA Referencia (01/11/2026): los 12 registros (R0413–R0421, R0425–R0427) traen el mismo texto, que describe la serie «El rol de la inteligencia artificial y la computación distribuida en las aplicaciones IoT» (en español o en inglés). Detectado por verificador-evidencia en el L5 del lote 2 de M1.",
+  "motivo": "Decisión del tesista (01/11/2026): marcarlos con una nota que ven por igual R1 y R2; no cuentan como registros con resumen propio."
+ }
+}

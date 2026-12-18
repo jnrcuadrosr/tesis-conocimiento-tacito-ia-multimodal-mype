@@ -1,0 +1,23 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0027,F01,1,Automated Text-to-SWRL Rule Generation for Tolerance Specification Knowledge Graphs with LLM and RAG,p. 1,hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F02,1,Procedia CIRP 145 (2026) 67–72,línea del registro,hallada,"1, 2, 3, 4, 5, 6",sin página en paginas,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F03,1,"School of Mechanical Engineering, Zhejiang University, Hangzhou, 310058, China","p. 1, afiliaciones",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F04,1,19th CIRP Conference on Computer-Aided Tolerancing (CAT 2026),línea del registro,hallada,1,sin página en paginas,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F05,1,"To address this challenge, this paper proposes a novel framework that integrates Large Language Models (LLMs) with Retrieval-Augmented Generation (RAG)","p. 1, Abstract",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F06,1,Tolerance specification is a critical and knowledge-intensive task in product design and manufacturing,"p. 1, sec. 1",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F07,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F08,1,low-barrier paradigm for transforming the tacit knowledge of,"p. 6, Conclusion",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F08,2,tácito,"p. 6, Conclusion",no hallada,,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F08,3,domain experts knowledge,"p. 6, Conclusion",hallada en otra página (1),1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F09,1,to automate the generation of executable SWRL from natural language descriptions,"p. 1, Abstract",hallada,1,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F10,1,The generator core utilizes the DeepSeek-R1-Distill-Qwen-32B model.,"p. 4, sec. 4.3 y 4.2",hallada,4,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F11,1,Allowing human selection from the candidate pool. Workflow 3 attained the highest accuracy of 88.57%.,"p. 6, sec. 6; p. 5, sec. 5",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F12,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F13,0,,"p. 5, Tabla 1",no aplica,,evidencia «Paráfrasis:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F14,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F15,1,results on a dataset of 105 representative tolerance rules showed that the framework achieves a final execution accuracy of 88.57%,"p. 6, Conclusion",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F16,1,"Accuracy (EX), which verifies the functional correctness of generated SWRL rules by executing them within the Protégé reasoner","p. 6, sec. 6",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F17,0,,"p. 6, Fig. 5 y sec. 6",no aplica,,evidencia «Paráfrasis:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F18,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F19,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1
+R2,R0027,F20,1,"However, residual hallucinations such as confused or missing classes still occur.","p. 6, Conclusion; p. 5, sec. 5",hallada,6,,c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1

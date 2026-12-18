@@ -1,0 +1,23 @@
+id,campo,valor,paginas,evidencia
+R0027,M02,N,buscado en pp. 1-6,Ausencia: no se captura ni procesa habla
+R0027,M03,N,buscado en pp. 1-6,Ausencia: no se capturan ni procesan imágenes o video
+R0027,M04,E,6,"""The primary evaluation metric is Execution Accuracy (EX), which verifies the functional correctness of generated SWRL rules"""
+R0027,M05,E,6,"Límite: el humano que selecciona no se identifica como experto. ""Allowing human selection from the candidate pool. Workflow 3 attained the highest accuracy of 88.57%."""
+R0027,M06,N,buscado en pp. 1-6,Ausencia: no se trata el ruido acústico
+R0027,M07,N,buscado en pp. 1-6,Ausencia: no se trata un idioma distinto del inglés
+R0027,M08,N,buscado en pp. 1-6,Ausencia: no se trata el tamaño de empresa ni micro o pequeña empresa
+R0027,M09,N,buscado en pp. 1-6,Ausencia: no se trata la conectividad ni el funcionamiento sin conexión
+R0027,M10,D,6,"Límite: afirmación sin medición. ""drastically reducing the labor-intensive process of manual authoring from scratch"""
+R0027,M11,N,buscado en pp. 1-6,Ausencia: no se trata la transferencia del conocimiento a otras personas
+R0027,M12,N,buscado en pp. 1-6,Ausencia: no se evalúa ni se diseña para una evaluación en el lugar de trabajo
+R0027,Q01,1,6,"""Workflow 3 attained the highest accuracy of 88.57%."""
+R0027,Q02,1,2,"""The framework aims to automate the conversion of natural language tolerance descriptions into executable SWRL rules."""
+R0027,Q03,1,5,"""We evaluated the framework using a dataset of 105 tolerance specification rules collected from ISO/ASME standards"""
+R0027,Q04,1,2,"""Unlike model fine-tuning, which incurs high retraining costs, RAG offers an adaptable approach by dynamically retrieving from an external, easily updatable knowledge base."""
+R0027,Q05,0,buscado en pp. 1-6,Ausencia: no se explica cómo ni por qué se seleccionaron las 105 reglas ni los tres casos
+R0027,Q06,1,6,"Comparador: modelo o sistema base. ""A direct single-pass generation which chieved 39.05% accuracy, establishing a baseline for automated generation."""
+R0027,Q07,1,6,"""The primary evaluation metric is Execution Accuracy (EX), which verifies the functional correctness of generated SWRL rules"""
+R0027,Q08,0,buscado en pp. 1-6,"Ausencia: el proceso de análisis no se describe; solo porcentajes de exactitud, sin conteos de errores por tipo ni análisis estadístico"
+R0027,Q09,0,buscado en pp. 1-6,Ausencia: los autores no examinan su papel ni su posible sesgo al evaluar su propio artefacto ni el de quien selecciona en el flujo 3
+R0027,Q10,1,6,"""Experimental results on a dataset of 105 representative tolerance rules showed that the framework achieves a final execution accuracy of 88.57%."""
+R0027,Q11,1,6,"""future work will focus on optimizing the current framework by utilizing expert corrections via Reinforcement Learning from Human Feedback"""

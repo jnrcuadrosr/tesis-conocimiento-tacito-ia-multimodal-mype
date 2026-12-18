@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0020,Excluir,EC4,"Límite: la captura del saber artesanal (etapa 1) es manual; la IA generativa solo produce variantes de diseño, no captura conocimiento experto.","p. 3, sec. 3.2 (Stage 1 y 2); p. 6, Tabla 1","1-8"
+R0027,Incluir,,"Límite: LLM con RAG convierte reglas de tolerancia en lenguaje natural de expertos y normas en reglas SWRL de un grafo de conocimiento; manufactura; evaluado.","p. 1, resumen; p. 3, sec. 4.1, Fig. 1; p. 6, sec. 6 y conclusión","1-6"
+R0028,Excluir,EC1,"Límite: plataforma que compara servicios ASR con audios LibriSpeech; no convierte saber de expertos u operarios en una representación reutilizable.","p. 7, sec. 4.1; p. 12, sec. 5.5","1-14"
+R0034,Incluir,,"Límite: asistente LLM con RAG basado en conocimiento experto de mantenimiento (Delphi/FMEA) para diagnóstico de fallas en robots; amplía un estudio previo de los autores.","p. 3, sec. 3.2; p. 4, sec. 3.3-3.4; p. 6, Tablas 3-5","1-8"
+R0040,Excluir,EC1,"Límite: trabajo en curso sin resultados; estudia persona y voz de un asistente LLM con instrucciones SOP predefinidas, sin capturar saber experto.","p. 4, sec. 4.1-4.2; p. 5, sec. 5","1-6"

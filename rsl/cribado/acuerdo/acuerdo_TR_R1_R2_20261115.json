@@ -1,0 +1,417 @@
+{
+  "modo": "R1 frente a R2",
+  "n_cribados": 457,
+  "excluidos_por_duplicado": [
+    "R0456"
+  ],
+  "filas_no_usadas": {
+    "R1": [
+      "R0456"
+    ],
+    "R2": [
+      "R0456"
+    ]
+  },
+  "principal": {
+    "binario_primario": {
+      "n": 457,
+      "categorias": [
+        "Pasa",
+        "Excluir"
+      ],
+      "filas": "R1",
+      "columnas": "R2",
+      "p0": 0.7724288840262582,
+      "pe": 0.6367423353714885,
+      "kappa": 0.3735270081459415,
+      "nivel_McHugh": "mínimo",
+      "IC95_bootstrap_percentil": [
+        0.2740934438451357,
+        0.4694520741907071
+      ],
+      "B": 2000,
+      "semilla": 20261101,
+      "remuestras_indefinidas": 0,
+      "tabla": [
+        [
+          57,
+          51
+        ],
+        [
+          53,
+          296
+        ]
+      ],
+      "prevalencia": {
+        "R1": {
+          "Pasa": 0.2363,
+          "Excluir": 0.7637
+        },
+        "R2": {
+          "Pasa": 0.2407,
+          "Excluir": 0.7593
+        }
+      },
+      "PABAK": 0.5448577680525164,
+      "Byrt_indice_prevalencia": -0.5229759299781181,
+      "Byrt_indice_sesgo": -0.00437636761487965
+    },
+    "tres_categorias_secundario": {
+      "n": 457,
+      "categorias": [
+        "Incluir",
+        "Dudoso",
+        "Excluir"
+      ],
+      "filas": "R1",
+      "columnas": "R2",
+      "p0": 0.7199124726477024,
+      "pe": 0.6058587783518236,
+      "kappa": 0.2893726614509938,
+      "nivel_McHugh": "mínimo",
+      "IC95_bootstrap_percentil": [
+        0.2036463574153451,
+        0.3728503277543798
+      ],
+      "B": 2000,
+      "semilla": 20261101,
+      "remuestras_indefinidas": 0,
+      "tabla": [
+        [
+          25,
+          21,
+          23
+        ],
+        [
+          3,
+          8,
+          28
+        ],
+        [
+          10,
+          43,
+          296
+        ]
+      ],
+      "prevalencia": {
+        "R1": {
+          "Incluir": 0.151,
+          "Dudoso": 0.0853,
+          "Excluir": 0.7637
+        },
+        "R2": {
+          "Incluir": 0.0832,
+          "Dudoso": 0.1575,
+          "Excluir": 0.7593
+        }
+      },
+      "PABAK": 0.5798687089715537
+    }
+  },
+  "sensibilidad_sin": [
+    "R0393",
+    "R0394",
+    "R0414"
+  ],
+  "sensibilidad": {
+    "binario_primario": {
+      "n": 454,
+      "categorias": [
+        "Pasa",
+        "Excluir"
+      ],
+      "filas": "R1",
+      "columnas": "R2",
+      "p0": 0.7709251101321586,
+      "pe": 0.6350986822954064,
+      "kappa": 0.37222783598361964,
+      "nivel_McHugh": "mínimo",
+      "IC95_bootstrap_percentil": [
+        0.2781386208490055,
+        0.4701142399427026
+      ],
+      "B": 2000,
+      "semilla": 20261101,
+      "remuestras_indefinidas": 0,
+      "tabla": [
+        [
+          57,
+          51
+        ],
+        [
+          53,
+          293
+        ]
+      ],
+      "prevalencia": {
+        "R1": {
+          "Pasa": 0.2379,
+          "Excluir": 0.7621
+        },
+        "R2": {
+          "Pasa": 0.2423,
+          "Excluir": 0.7577
+        }
+      },
+      "PABAK": 0.5418502202643172,
+      "Byrt_indice_prevalencia": -0.5198237885462555,
+      "Byrt_indice_sesgo": -0.004405286343612335
+    },
+    "tres_categorias_secundario": {
+      "n": 454,
+      "categorias": [
+        "Incluir",
+        "Dudoso",
+        "Excluir"
+      ],
+      "filas": "R1",
+      "columnas": "R2",
+      "p0": 0.7180616740088106,
+      "pe": 0.6038056240175436,
+      "kappa": 0.28838382601454776,
+      "nivel_McHugh": "mínimo",
+      "IC95_bootstrap_percentil": [
+        0.21223716904452797,
+        0.372208751961995
+      ],
+      "B": 2000,
+      "semilla": 20261101,
+      "remuestras_indefinidas": 0,
+      "tabla": [
+        [
+          25,
+          21,
+          23
+        ],
+        [
+          3,
+          8,
+          28
+        ],
+        [
+          10,
+          43,
+          293
+        ]
+      ],
+      "prevalencia": {
+        "R1": {
+          "Incluir": 0.152,
+          "Dudoso": 0.0859,
+          "Excluir": 0.7621
+        },
+        "R2": {
+          "Incluir": 0.0837,
+          "Dudoso": 0.1586,
+          "Excluir": 0.7577
+        }
+      },
+      "PABAK": 0.5770925110132159
+    }
+  },
+  "acuerdo_por_codigo_descriptivo": {
+    "n_ambos_excluyen": 296,
+    "mismo_codigo": 186,
+    "proporcion": 0.6283783783783784,
+    "pares_R1|R2": {
+      "EC1|EC1": 158,
+      "EC1|EC2": 21,
+      "EC1|EC3": 2,
+      "EC1|EC4": 2,
+      "EC1|IC1/IC2": 3,
+      "EC1|IC4/IC3": 4,
+      "EC2|EC1": 22,
+      "EC2|EC2": 22,
+      "EC2|EC3": 1,
+      "EC2|IC1/IC2": 2,
+      "EC2|IC4/IC3": 1,
+      "EC3|EC1": 2,
+      "EC3|EC2": 4,
+      "EC3|EC3": 2,
+      "EC3|IC4/IC3": 3,
+      "EC4|EC4": 2,
+      "IC1/IC2|EC1": 25,
+      "IC1/IC2|EC2": 9,
+      "IC1/IC2|IC1/IC2": 1,
+      "IC1/IC2|IC4/IC3": 8,
+      "IC4/IC3|EC2": 1,
+      "IC4/IC3|IC4/IC3": 1
+    }
+  },
+  "pasan_a_texto_completo_regla_liberal": 161,
+  "ids_pasan_a_texto_completo": [
+    "R0005",
+    "R0006",
+    "R0007",
+    "R0008",
+    "R0009",
+    "R0010",
+    "R0011",
+    "R0013",
+    "R0016",
+    "R0017",
+    "R0020",
+    "R0021",
+    "R0023",
+    "R0026",
+    "R0027",
+    "R0028",
+    "R0031",
+    "R0032",
+    "R0034",
+    "R0036",
+    "R0038",
+    "R0039",
+    "R0040",
+    "R0041",
+    "R0042",
+    "R0043",
+    "R0044",
+    "R0045",
+    "R0046",
+    "R0047",
+    "R0048",
+    "R0050",
+    "R0051",
+    "R0052",
+    "R0053",
+    "R0055",
+    "R0063",
+    "R0064",
+    "R0068",
+    "R0069",
+    "R0070",
+    "R0077",
+    "R0078",
+    "R0081",
+    "R0085",
+    "R0086",
+    "R0089",
+    "R0092",
+    "R0099",
+    "R0100",
+    "R0101",
+    "R0102",
+    "R0105",
+    "R0108",
+    "R0110",
+    "R0111",
+    "R0112",
+    "R0113",
+    "R0114",
+    "R0115",
+    "R0116",
+    "R0123",
+    "R0126",
+    "R0127",
+    "R0129",
+    "R0132",
+    "R0133",
+    "R0134",
+    "R0135",
+    "R0146",
+    "R0148",
+    "R0152",
+    "R0156",
+    "R0157",
+    "R0159",
+    "R0166",
+    "R0167",
+    "R0168",
+    "R0173",
+    "R0175",
+    "R0177",
+    "R0179",
+    "R0180",
+    "R0182",
+    "R0183",
+    "R0188",
+    "R0189",
+    "R0192",
+    "R0193",
+    "R0194",
+    "R0196",
+    "R0199",
+    "R0200",
+    "R0202",
+    "R0204",
+    "R0208",
+    "R0214",
+    "R0217",
+    "R0220",
+    "R0223",
+    "R0228",
+    "R0231",
+    "R0233",
+    "R0237",
+    "R0241",
+    "R0243",
+    "R0246",
+    "R0250",
+    "R0251",
+    "R0253",
+    "R0254",
+    "R0255",
+    "R0267",
+    "R0270",
+    "R0271",
+    "R0272",
+    "R0274",
+    "R0277",
+    "R0286",
+    "R0290",
+    "R0291",
+    "R0299",
+    "R0301",
+    "R0305",
+    "R0318",
+    "R0323",
+    "R0324",
+    "R0325",
+    "R0329",
+    "R0334",
+    "R0335",
+    "R0338",
+    "R0345",
+    "R0350",
+    "R0358",
+    "R0361",
+    "R0362",
+    "R0365",
+    "R0366",
+    "R0367",
+    "R0375",
+    "R0382",
+    "R0383",
+    "R0385",
+    "R0387",
+    "R0388",
+    "R0389",
+    "R0390",
+    "R0391",
+    "R0397",
+    "R0402",
+    "R0406",
+    "R0407",
+    "R0409",
+    "R0412",
+    "R0422",
+    "R0424",
+    "R0440",
+    "R0455",
+    "R0457",
+    "R0458"
+  ],
+  "procedencia": {
+    "fecha": "2026-11-15T13:22:25-05:00",
+    "script_commit": "b5251a143597ad707a315f276b8b050efdde6901",
+    "script_con_cambios_sin_commit": false,
+    "python": "3.13.9",
+    "numpy": "2.5.4",
+    "entradas_sha256": {
+      "CUADROS_JHUNIOR_Cribado_TR_R1.xlsx": "a465b51207dac9470f4cc1f327f4868401dd0d13ed31a55fc418344358a90096",
+      "R2_cribado_TR_20261101_v3.csv": "3ac41aa6ddf74779d14db2002aed61c08849641cf12b44d0c24c967684f334d6",
+      "RSL_unicos_20261101_revisado.csv": "0f738da8c1e57e29a014e7f65e6a77d71bc892fcdd3706e119af828e2eaf4f5a"
+    }
+  }
+}

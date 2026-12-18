@@ -1,0 +1,21 @@
+id,campo,valor,paginas,evidencia
+R0192,F01,"Toma, I.; Serles, U. PERKS: Eliciting and Exploiting Procedural Knowledge in Industry 5.0. RuleML+RR'24: Companion Proceedings of the 8th International Joint Conference on Rules and Reasoning (CEUR Workshop Proceedings)",p. 1,"""PERKS: Eliciting and Exploiting Procedural Knowledge in Industry 5.0"""
+R0192,F02,2024,línea del registro,"""© 2024 Copyright for this paper by its authors."" (p. 1)"
+R0192,F03,Austria,"p. 1, afiliaciones","""Onlim GmbH, Weintraubengasse 22, A-1020 Wien, Austria"""
+R0192,F04,Ponencia,línea del registro,"""RuleML+RR'24: Companion Proceedings of the 8th International Joint Conference on Rules and Reasoning"" (p. 1)"
+R0192,F05,Otro: descripción de un proyecto de investigación con un prototipo indicativo,"p. 1, sec. 1; p. 3, sec. 4.2","""This paper presents the PERKS research project"""
+R0192,F06,fabricación de electrodomésticos (manufactura industrial),"p. 3, sec. 4.2","""Beko Europe manufactures home appliances in large factories."""
+R0192,F07,NI,buscado en pp. 1-5,"Ausencia: no clasifica el tamaño de la empresa. Límite: dice que Beko Europe fabrica «in large factories» (p. 3), sin clasificar la empresa"
+R0192,F08,Procedimental,"p. 1, sec. 1","""The PERKS project supports the holistic governance of industrial Procedural Knowledge (PK)"""
+R0192,F09,Texto,"p. 2, sec. 4.1","Límite: módulo descrito, no evaluado. ""automated extraction of procedural knowledge from unstructured text"""
+R0192,F10,"Modelo de lenguaje (modelo no nombrado, generativo) ; Otro: IA simbólica con grafo de conocimiento consultado por SPARQL","p. 3, sec. 4.2; p. 4","""We prototyped an LLM-based conversational agent that can make use of the procedural knowledge stored in a knowledge graph"""
+R0192,F11,No,buscado en pp. 1-5,Ausencia: no informa que un experto revisara o aprobara conocimiento capturado; el módulo de validación HITL solo se describe (p. 3) y el prototipo no lo implementa
+R0192,F12,NI,buscado en pp. 1-5,Ausencia: no dice si el sistema funciona sin conexión ni si depende de la nube o de una API
+R0192,F13,NI,buscado en pp. 1-5,"Ausencia: no declara el idioma del conocimiento. Límite: ejemplos en inglés (Listing 2, p. 4)"
+R0192,F14,No,buscado en pp. 1-5,Ausencia: no trata el ruido acústico
+R0192,F15,Sin evaluación,"p. 4, sec. 4.2","Límite: solo muestra una ejecución ilustrativa del prototipo, sin evaluación. ""Listing 2 shows an excerpt from a run of the agent"""
+R0192,F16,No aplica,buscado en pp. 1-5,Ausencia: no hay evaluación ni métricas
+R0192,F17,No aplica,buscado en pp. 1-5,Ausencia: no hay evaluación ni resultados
+R0192,F18,No,buscado en pp. 1-5,Ausencia: no mide el costo ni el esfuerzo de documentar o capturar el conocimiento
+R0192,F19,No,buscado en pp. 1-5,Ausencia: no mide la transferencia del conocimiento a otras personas
+R0192,F20,"Límite: no hay sección de limitaciones; los autores indican que el prototipo solo implementa el módulo de IA conversacional, con una representación primitiva del procedimiento","p. 3, sec. 4.2","""This prototype only implements the conversational AI module supported by a primitive representation of a procedure"""

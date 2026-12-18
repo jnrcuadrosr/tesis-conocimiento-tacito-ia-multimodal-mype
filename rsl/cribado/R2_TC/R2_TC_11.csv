@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0133,Excluir,EC1,"Límite: LLM (Gemma 3) entrenado con folletos técnicos CIGRE publicados; no captura ni elicita saber de linieros expertos, aunque motiva por conocimiento tácito.","p. 6, sec. 3.2; p. 7, sec. 3.3; pp. 8-10, sec. 3.4","1-11"
+R0135,Excluir,EC1,"LLM traduce instrucciones en lenguaje natural a código de robot para ensamblaje; no captura conocimiento de expertos u operarios.","p. 1, resumen; pp. 6-7, sec. 3; pp. 27-29, sec. 12","1-32"
+R0148,Excluir,EC1,"Límite: notas de técnicos embebidas con LLM como pesos para estimar degradación de hidrogeneradores; objetivo diagnóstico, no hacer reutilizable la pericia.","p. 5, contribuciones; pp. 8-12, sec. 3; pp. 27-29, sec. 6","1-35"
+R0152,Incluir,,"Captura saber tácito de sopladores de vidrio mediante video egocéntrico, elicitación verbal y voz a texto; RAG con LLM lo transfiere a aprendices.","p. 1, resumen; p. 2, sec. 3.1; pp. 3-4, sec. 3.2-3.4","1-5"
+R0157,Excluir,EC4,"Narrativas de expertos en construcción aditiva se documentan y formalizan manualmente en ontologías; el LLM/KGQA queda como trabajo futuro.","p. 5, sec. 3; pp. 20-24, sec. 5.7 y 6; pp. 25-26, sec. 7-8","1-32"

@@ -1,0 +1,21 @@
+id,campo,valor,paginas,evidencia
+R0180,F01,"Kaur, S.; Parakh, A.; Pareek, V.; Nagar, R.; Chaudhury, S. Knowledge-Based Metaverse for Crafts. ICVGIP 2025, Mandi, India",p. 1,"Paráfrasis: encabezado y ""ACM Reference Format"" de la p. 1: autores Supreet Kaur, Ajay Parakh, Vishakha Pareek, Rajendra Nagar y Santanu Chaudhury; Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP 2025)."
+R0180,F02,2026,línea del registro,"Línea del registro: 2026. El PDF (p. 1) indica ""Chaudhury. 2025. Knowledge-Based Metaverse for Crafts."""
+R0180,F03,India,p. 1,"""Indian Institute of Technology Jodhpur Jodhpur, India"""
+R0180,F04,Ponencia,línea del registro,"Línea del registro: Ponencia. El PDF (p. 1) indica ""In Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP 2025)"""
+R0180,F05,Ciencia del diseño,"p. 1, Abstract","""This paper presents an interactive and knowledge-driven metaverse designed to promote and preserve heritage crafts."""
+R0180,F06,artesanía de hueso y cuerno (patrimonio artesanal),"p. 5, sec. 4.1","""In this work, we have used bone and horn craft data."""
+R0180,F07,NI,buscado en pp. 1-8,Ausencia: no se indica el tamaño ni la clasificación de las empresas o talleres de los artesanos.
+R0180,F08,Procedimental ; Otro: declarativo (factual y estilístico),"p. 1, Abstract; p. 4, sec. 3.2","""representing a fusion of declarative and procedural knowledge"" (p. 1); la p. 4 enumera Procedural Knowledge y Stylistic Knowledge."
+R0180,F09,Texto,"p. 5, sec. 4.1","Límite: los datos se recogieron por entrevistas sin indicar su modalidad; la voz solo se usa en las consultas del usuario. ""We have curated 73 question-answer pairs in a JSON file as our sample data."""
+R0180,F10,"Reconocimiento de voz (Whisper) ; Modelo de lenguaje (Chat-GPT 4.0, generativo) ; Otro: Knowledge Augmented Generation (KAG) con grafo de conocimiento, embeddings (text-embedding-3-small) y síntesis de voz (VITS)","p. 4, sec. 3.2-3.3; p. 3, sec. 3.2","""Chat-GPT 4.0 model is used for chat completion, and the text-embedding-3-small model is used to generate vector representations of text."" (p. 4); Whisper y VITS en sec. 3.3."
+R0180,F11,No,buscado en pp. 1-8,"Ausencia: no se informa que un experto o artesano revise, corrija o apruebe el conocimiento capturado o las respuestas generadas."
+R0180,F12,NI,buscado en pp. 1-8; Fig. 3 en p. 5,"Límite: la Fig. 3 rotula ""Local server"", pero el sistema usa Chat-GPT 4.0 y text-embedding-3-small; el estudio no dice si funciona sin conexión."
+R0180,F13,NI,buscado en pp. 1-8; Fig. 6 en p. 7,"Límite: ejemplos en inglés (Fig. 6, p. 7). Ausencia: no se declara el idioma de las entrevistas ni del conocimiento capturado."
+R0180,F14,No,buscado en pp. 1-8,Ausencia: no se trata el ruido acústico del entorno.
+R0180,F15,Artificial,"p. 5, sec. 4.3","Límite: datos reales de artesanos evaluados por los investigadores fuera de su lugar de trabajo. ""We have calculated F1 score and LLM accuracy on 20% of our data."""
+R0180,F16,F1 Score ; LLM Accuracy ; tiempo de comunicación extremo a extremo,"p. 5, sec. 4.3-4.4","""We are using F1 score and LLM accuracy as an evaluation metric"" (sec. 4.3); tiempo extremo a extremo en sec. 4.4."
+R0180,F17,"Sobre el 20 % de los datos (73 pares pregunta-respuesta), F1 Score: 0.6135 y LLM Accuracy:1.0, sin comparador. La comunicación extremo a extremo de la consulta a la respuesta tarda 66.47 segundos en promedio.","p. 5, sec. 4.3-4.4","Paráfrasis: lista de resultados de la sec. 4.3 (F1 Score: 0.6135; LLM Accuracy:1.0). ""The end-to-end communication from user query to model response takes 66.47 seconds on average."""
+R0180,F18,No,buscado en pp. 1-8,Ausencia: no se mide el costo ni el esfuerzo de documentar o capturar el conocimiento.
+R0180,F19,No,buscado en pp. 1-8,Ausencia: no se mide la transferencia del conocimiento a otras personas.
+R0180,F20,"Los autores señalan que KAG genera todos los pasos del proceso en secuencia, pero sin explicar los detalles, y que el trabajo es un prototipo con una sola artesanía (hueso y cuerno).","p. 5, sec. 4.2; p. 6, sec. 5","""It is generating all the steps in sequence, but lacking in explaining the details."" (p. 5); ""we have explored bone and craft as a prototype"" (p. 6)."

@@ -1,0 +1,22 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0458,F01,1,Arvind Badrinarayanan,p. 1,hallada,1,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F03,1,"Spire Integrated Solutions, USA",p. 1,hallada,1,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F05,1,This article has proposed and evaluated a generative AI-powered knowledge management framework (GKMS) for manufacturing small and medium enterprises,"p. 9, sec. 8",hallada,9,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F06,1,a manufacturing SME specializing in precision equipment for the healthcare and life sciences sector,"p. 7, sec. 6",hallada,7,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F07,1,a manufacturing SME specializing in precision equipment for the healthcare and life sciences sector,"p. 7, sec. 6",hallada,7,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F08,1,largely undocumented—residing in the cognitive and procedural memory of individual workers rather than in systematized organizational records,"p. 3, sec. 2",hallada,3,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F09,1,"Raw inputs are preprocessed through optical character recognition (OCR) for scanned documents and drawings, natural language normalization for operator interview transcripts","p. 5, sec. 4; p. 4, sec. 4",hallada,5,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F10,0,,"p. 6, Tabla 2",no aplica,,evidencia «Paráfrasis:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F11,1,"all ingested content passes through a human validation step performed by a designated subject matter expert (SME) owner within the organization, who verifies factual accuracy","p. 5, sec. 4",hallada,5,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F12,1,a fine-tuned open-source model,"p. 7, sec. 5",hallada en otra página (5),5,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F12,2,"vector database configuration, LLM API integration, confidence scoring calibration","p. 7, sec. 5",hallada,7,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F13,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F14,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F15,1,User adoption reached 87% of active field technicians within eight weeks,"p. 8, sec. 6",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F16,1,the system achieved measurable performance improvements across all three primary key performance indicators (KPIs),"p. 8, sec. 6",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F17,1,The FTF rate recovered from 61% to 79%,"p. 8, sec. 6; p. 4, sec. 3",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F18,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F19,1,"Technician onboarding time for new service staff, previously requiring twelve weeks of supervised field training, was reduced to seven weeks","p. 8, sec. 6",hallada,8,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc
+R2,R0458,F20,1,longitudinal evaluation of GKMS performance across multi-year deployment cycles—beyond the short-term KPI improvements documented in early deployments—would establish the framework's durability,"p. 9, sec. 8; pp. 8-9, sec. 7",hallada,9,,29e9a5118528211cfb7453fd7f1817e200d42646779e4807c567db9246c51ccc

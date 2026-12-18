@@ -1,0 +1,573 @@
+{
+  "version_entradas": "commit d7156fe",
+  "solo_una_salida": [],
+  "con_PROBLEMA": [],
+  "entradas": {
+    "R0027": {
+      "R2": {
+        "sha256_lf": "c868c71af605c74db0a91e3bb2fe27933e8da74572a076a2cd3e6e332b1bc0b1",
+        "commit": "d7156fe88eee9fbe6bdad31063ec90fe488ab31a"
+      },
+      "R3_ciego": {
+        "sha256_lf": "9a39c66ead5ada2e837400022d2834f1db0a2acdbfbcb00f633fa0182701c6ec",
+        "commit": "d7156fe88eee9fbe6bdad31063ec90fe488ab31a"
+      }
+    },
+    "R0063": {
+      "R2": {
+        "sha256_lf": "aee5c188f72ce0475f7943eb4e52703195efb264089e7169d64a5b930ebb7c0e",
+        "commit": "d7156fe88eee9fbe6bdad31063ec90fe488ab31a"
+      },
+      "R3_ciego": {
+        "sha256_lf": "1d7f89d4225f5d519eadda7dc69fe00d96f5bb2a73393e183cca44cf33773d9d",
+        "commit": "d7156fe88eee9fbe6bdad31063ec90fe488ab31a"
+      }
+    },
+    "R0105": {
+      "R2": {
+        "sha256_lf": "151c4b19f5785464908b3e4bdf282717d079a882c807b70bc9c6bc8fce5be883",
+        "commit": "d7156fe88eee9fbe6bdad31063ec90fe488ab31a"
+      },
+      "R3_ciego": {
+        "sha256_lf": "8ec5421dcb7425e9d4bcc89504992a20e319e717d8a8b3aff504f1c993df11c9",
+        "commit": "d7156fe88eee9fbe6bdad31063ec90fe488ab31a"
+      }
+    }
+  },
+  "principal": {
+    "ids": [
+      "R0027",
+      "R0063",
+      "R0105"
+    ],
+    "M_3_categorias": {
+      "categorias": [
+        "E",
+        "D",
+        "N"
+      ],
+      "n_estudios": 3,
+      "n_pares": 33,
+      "acuerdos": 33,
+      "tabla_filas_R2_columnas_R3": [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ],
+      "marginales": {
+        "R2": {
+          "E": 7,
+          "D": 8,
+          "N": 18
+        },
+        "R3": {
+          "E": 7,
+          "D": 8,
+          "N": 18
+        }
+      },
+      "solo_recuento": true,
+      "nota": "con n < 5 estudios el IC por bootstrap que remuestrea estudios es degenerado y no se calcula; el acuerdo se informa solo como recuento (RS-PI-07)",
+      "p0": 1.0,
+      "p0_IC95": [
+        null,
+        null
+      ],
+      "pe": 0.40128558310376494,
+      "kappa": 1.0,
+      "kappa_IC95": [
+        null,
+        null
+      ],
+      "replicas_indefinidas": null,
+      "B": 0,
+      "semilla": null,
+      "PABAK": 1.0,
+      "PABAK_IC95": [
+        null,
+        null
+      ]
+    },
+    "M_binaria": {
+      "categorias": [
+        "E",
+        "D+N"
+      ],
+      "n_estudios": 3,
+      "n_pares": 33,
+      "acuerdos": 33,
+      "tabla_filas_R2_columnas_R3": [
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          26
+        ]
+      ],
+      "marginales": {
+        "R2": {
+          "E": 7,
+          "D+N": 26
+        },
+        "R3": {
+          "E": 7,
+          "D+N": 26
+        }
+      },
+      "solo_recuento": true,
+      "nota": "con n < 5 estudios el IC por bootstrap que remuestrea estudios es degenerado y no se calcula; el acuerdo se informa solo como recuento (RS-PI-07)",
+      "p0": 1.0,
+      "p0_IC95": [
+        null,
+        null
+      ],
+      "pe": 0.6657483930211203,
+      "kappa": 1.0,
+      "kappa_IC95": [
+        null,
+        null
+      ],
+      "replicas_indefinidas": null,
+      "B": 0,
+      "semilla": null,
+      "PABAK": 1.0,
+      "PABAK_IC95": [
+        null,
+        null
+      ],
+      "PI_Byrt": -0.5757575757575758,
+      "BI_Byrt": 0.0
+    },
+    "Q": {
+      "categorias": [
+        "1",
+        "0"
+      ],
+      "n_estudios": 3,
+      "n_pares": 33,
+      "acuerdos": 31,
+      "tabla_filas_R2_columnas_R3": [
+        [
+          23,
+          1
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "marginales": {
+        "R2": {
+          "1": 24,
+          "0": 9
+        },
+        "R3": {
+          "1": 24,
+          "0": 9
+        }
+      },
+      "solo_recuento": true,
+      "nota": "con n < 5 estudios el IC por bootstrap que remuestrea estudios es degenerado y no se calcula; el acuerdo se informa solo como recuento (RS-PI-07)",
+      "p0": 0.9393939393939394,
+      "p0_IC95": [
+        null,
+        null
+      ],
+      "pe": 0.6033057851239669,
+      "kappa": 0.8472222222222223,
+      "kappa_IC95": [
+        null,
+        null
+      ],
+      "replicas_indefinidas": null,
+      "B": 0,
+      "semilla": null,
+      "PABAK": 0.8787878787878789,
+      "PABAK_IC95": [
+        null,
+        null
+      ],
+      "PI_Byrt": 0.45454545454545453,
+      "BI_Byrt": 0.0
+    },
+    "por_columna_M": [
+      {
+        "campo": "M02",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 1,
+            "N": 2
+          },
+          "R3": {
+            "E": 0,
+            "D": 1,
+            "N": 2
+          }
+        }
+      },
+      {
+        "campo": "M03",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 1,
+            "D": 0,
+            "N": 2
+          },
+          "R3": {
+            "E": 1,
+            "D": 0,
+            "N": 2
+          }
+        }
+      },
+      {
+        "campo": "M04",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 3,
+            "D": 0,
+            "N": 0
+          },
+          "R3": {
+            "E": 3,
+            "D": 0,
+            "N": 0
+          }
+        }
+      },
+      {
+        "campo": "M05",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 3,
+            "D": 0,
+            "N": 0
+          },
+          "R3": {
+            "E": 3,
+            "D": 0,
+            "N": 0
+          }
+        }
+      },
+      {
+        "campo": "M06",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 0,
+            "N": 3
+          },
+          "R3": {
+            "E": 0,
+            "D": 0,
+            "N": 3
+          }
+        }
+      },
+      {
+        "campo": "M07",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 1,
+            "N": 2
+          },
+          "R3": {
+            "E": 0,
+            "D": 1,
+            "N": 2
+          }
+        }
+      },
+      {
+        "campo": "M08",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 0,
+            "N": 3
+          },
+          "R3": {
+            "E": 0,
+            "D": 0,
+            "N": 3
+          }
+        }
+      },
+      {
+        "campo": "M09",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 1,
+            "N": 2
+          },
+          "R3": {
+            "E": 0,
+            "D": 1,
+            "N": 2
+          }
+        }
+      },
+      {
+        "campo": "M10",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 2,
+            "N": 1
+          },
+          "R3": {
+            "E": 0,
+            "D": 2,
+            "N": 1
+          }
+        }
+      },
+      {
+        "campo": "M11",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 1,
+            "N": 2
+          },
+          "R3": {
+            "E": 0,
+            "D": 1,
+            "N": 2
+          }
+        }
+      },
+      {
+        "campo": "M12",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "E": 0,
+            "D": 2,
+            "N": 1
+          },
+          "R3": {
+            "E": 0,
+            "D": 2,
+            "N": 1
+          }
+        }
+      }
+    ],
+    "por_criterio_Q": [
+      {
+        "campo": "Q01",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "1": 3,
+            "0": 0
+          },
+          "R3": {
+            "1": 3,
+            "0": 0
+          }
+        }
+      },
+      {
+        "campo": "Q02",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "1": 3,
+            "0": 0
+          },
+          "R3": {
+            "1": 3,
+            "0": 0
+          }
+        }
+      },
+      {
+        "campo": "Q03",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "1": 3,
+            "0": 0
+          },
+          "R3": {
+            "1": 3,
+            "0": 0
+          }
+        }
+      },
+      {
+        "campo": "Q04",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "1": 3,
+            "0": 0
+          },
+          "R3": {
+            "1": 3,
+            "0": 0
+          }
+        }
+      },
+      {
+        "campo": "Q05",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "1": 1,
+            "0": 2
+          },
+          "R3": {
+            "1": 1,
+            "0": 2
+          }
+        }
+      },
+      {
+        "campo": "Q06",
+        "n_estudios": 3,
+        "acuerdos": 2,
+        "marginales": {
+          "R2": {
+            "1": 1,
+            "0": 2
+          },
+          "R3": {
+            "1": 2,
+            "0": 1
+          }
+        }
+      },
+      {
+        "campo": "Q07",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "1": 2,
+            "0": 1
+          },
+          "R3": {
+            "1": 2,
+            "0": 1
+          }
+        }
+      },
+      {
+        "campo": "Q08",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "1": 1,
+            "0": 2
+          },
+          "R3": {
+            "1": 1,
+            "0": 2
+          }
+        }
+      },
+      {
+        "campo": "Q09",
+        "n_estudios": 3,
+        "acuerdos": 2,
+        "marginales": {
+          "R2": {
+            "1": 1,
+            "0": 2
+          },
+          "R3": {
+            "1": 0,
+            "0": 3
+          }
+        }
+      },
+      {
+        "campo": "Q10",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "1": 3,
+            "0": 0
+          },
+          "R3": {
+            "1": 3,
+            "0": 0
+          }
+        }
+      },
+      {
+        "campo": "Q11",
+        "n_estudios": 3,
+        "acuerdos": 3,
+        "marginales": {
+          "R2": {
+            "1": 3,
+            "0": 0
+          },
+          "R3": {
+            "1": 3,
+            "0": 0
+          }
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "fecha": "2026-12-04T06:47:06-05:00",
+    "script_commit": "d83a30923d22df4508b82ddd9cf67a99ada8ef6f",
+    "script_con_cambios_sin_commit": false,
+    "python": "3.13.9",
+    "numpy": "2.5.4",
+    "semilla": 20261204,
+    "B": 2000
+  }
+}

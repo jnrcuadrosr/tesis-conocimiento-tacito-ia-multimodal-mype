@@ -1,0 +1,44 @@
+[
+ {
+  "doi": "10.24251/hicss.2026.567",
+  "titulo": "Unlocking Tacit Knowledge in Industrial Production: Exploring Barriers, Practices, and LLM-Driven Potentials for Knowledge Management",
+  "terminos": {
+   "B1": [
+    "\"tacit knowledge\""
+   ],
+   "B2": [
+    "manufactur*",
+    "\"shop floor\"",
+    "industrial"
+   ],
+   "B3": [
+    "\"large language model*\"",
+    "LLM*",
+    "\"generative artificial intelligence\""
+   ]
+  },
+  "cumple_B1_B2_B3": true
+ },
+ {
+  "doi": "10.5281/zenodo.20583601",
+  "titulo": "Leveraging Generative AI for Knowledge Capture and Management in Manufacturing Small and Medium Enterprises: A Framework for Training, Troubleshooting, and Operational Resilience",
+  "terminos": {
+   "B1": [
+    "\"knowledge capture\""
+   ],
+   "B2": [
+    "manufactur*",
+    "industrial",
+    "SME*",
+    "technician*"
+   ],
+   "B3": [
+    "\"large language model*\"",
+    "LLM*",
+    "\"generative AI\"",
+    "\"generative artificial intelligence\""
+   ]
+  },
+  "cumple_B1_B2_B3": true
+ }
+]

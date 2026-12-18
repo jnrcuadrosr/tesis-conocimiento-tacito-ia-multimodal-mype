@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0006,Excluir,EC1,"Límite: el LLM extrae información de sistema (funciones, componentes) desde documentos técnicos hacia modelos IMF; no captura know-how tácito de expertos.","p. 1, Abstract; p. 2, sec. III.A; p. 3, sec. IV","1-4"
+R0009,Incluir,,"Sistema RAG con LLM en producción que adquiere y retiene conocimiento específico de máquina y experiencia de operarios desde conversaciones validadas; evaluado en caso CNC.","p. 1, Abstract; p. 168-169, sec. 3.2-3.3; p. 170, sec. 5","1-6"
+R0010,Excluir,IC2,"Límite: captura experiencia de ingenieros (TSG, SOP) con LLM, pero el contexto es diagnóstico de fallos de sistemas operativos en la nube, no manufactura.","p. 46, Abstract; p. 50, sec. 4.2.1; p. 52, sec. 5.1.1","1-12"
+R0013,Excluir,EC1,"Límite: asistente LLM/RAG para máquinas herramienta basado en manuales oficiales y listas de alarmas del fabricante; no captura know-how de expertos u operarios.","p. 4, sec. 3; p. 5-7, sec. 4.1; p. 15, sec. 6.3","1-20"
+R0016,Excluir,EC1,"Genera imágenes con DALL-E 3 a partir de instrucciones de montaje dadas y propone métrica de calidad; no captura conocimiento experto.","p. 140, sec. 2; p. 141, sec. 4.1; p. 143, sec. 7","1-6"

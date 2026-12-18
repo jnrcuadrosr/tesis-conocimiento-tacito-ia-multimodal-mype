@@ -1,0 +1,21 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0214,F01,1,"Tomoaki Morioka*, Toshiaki Kono, Takehisa Nishida",p. 1,hallada,1,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F03,1,"Hitachi Ltd., 7-1-1 Omika-cho, Hitachi, 319-1292, Japan",p. 1,hallada,1,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F05,1,we propose a method to automate this process by generating a digital asset knowledge graph,"p. 1, sec. 1",hallada,1,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F06,1,Effective and reliable maintenance necessitates expert knowledge of the equipment.,"p. 1, resumen; p. 4, sec. 4.1",hallada,1,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F07,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F08,1,This study proposes a method for the automated construction of expert knowledge related to maintenance,"p. 1, resumen",hallada,1,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F09,1,"the FMEA sheet developed up to the previous phase, along with additional information, such as component descriptions or relevant documents, is provided as input","p. 3, sec. 3.2",hallada,3,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F10,1,we utilized the Azure OpenAI GPT-4 model as the large language model (LLM),"p. 4, sec. 4.1",hallada,4,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F11,1,Experts manually assessed the outputs using a three-point scale,"p. 4, sec. 4.1; p. 3, sec. 3.2",hallada,4,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F12,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F13,1,Note that the outputs were originally in Japanese and have been translated into English.,"p. 5, sec. 4.2",hallada,5,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F14,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F15,1,The evaluation is therefore limited to analyzing the AI's output generated from existing knowledge and instruction prompts.,"p. 4, sec. 4.1",hallada,4,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F16,1,"In this study, precision and recall were used as evaluation metrics for the generative AI's output.","p. 4, sec. 4.1; p. 5, tabla 3",hallada,4,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F17,0,,"p. 5, tabla 3, sec. 4.2",no aplica,,evidencia «Paráfrasis:…» (no se busca),b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F18,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F19,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd
+R2,R0214,F20,1,"As noted in Section 4.1, evaluator of each equipment assessed equipment correctness based on differing focal points.","p. 4, sec. 4.1; pp. 5-6, sec. 4.3",hallada,6,,b4bc0e064681eeb3d02aac13ebabde897909594c9a08fb0255d6a03c056af7bd

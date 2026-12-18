@@ -1,0 +1,22 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0027,F01,1,Automated Text-to-SWRL Rule Generation for Tolerance Specification Knowledge Graphs with LLM and RAG,"p. 1, encabezado",hallada,1,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F02,1,Procedia CIRP 145 (2026) 67–72,línea del registro,hallada,"1, 2, 3, 4, 5, 6",sin página en paginas,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F03,1,"School of Mechanical Engineering, Zhejiang University, Hangzhou, 310058, China","p. 1, afiliaciones",hallada,1,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F04,1,19th CIRP Conference on Computer-Aided Tolerancing (CAT 2026),línea del registro,hallada,1,sin página en paginas,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F05,1,this paper proposes a novel framework that integrates Large Language Models (LLMs) with Retrieval-Augmented Generation (RAG) to automate the generation of executable SWRL,"p. 1, resumen",hallada,1,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F06,1,Tolerance specification is a critical and knowledge-intensive task in product design and manufacturing,"p. 1, sec. 1",hallada,1,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F07,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F08,1,tacit,"p. 6, Conclusion; p. 1, resumen",hallada,6,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F08,2,transforming the tacit knowledge of,"p. 6, Conclusion; p. 1, resumen",hallada,6,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F09,1,to automate the generation of executable SWRL from natural language descriptions,"p. 1, resumen",hallada,1,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F10,1,The generator core utilizes the DeepSeek-R1-Distill-Qwen32B model.,"p. 4, sec. 4.2 y 4.3",hallada,4,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F11,1,requiring only minimal human oversight to finalize,"p. 6, sec. 6",hallada,6,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F12,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F13,0,,"buscado en pp. 1-6; ejemplos en pp. 3, 5",no aplica,,evidencia «Ausencia:…» (no se busca),40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F14,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F15,1,We evaluated the framework using a dataset of 105 tolerance specification rules collected from ISO/ASME standards,"p. 5, sec. 6",hallada,5,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F16,1,"Accuracy (EX), which verifies the functional correctness of generated SWRL rules by executing them","p. 6, sec. 6",hallada,6,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F17,0,,"p. 6, sec. 6 y Fig. 5; p. 5, sec. 5",no aplica,,evidencia «Paráfrasis:…» (no se busca),40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F18,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F19,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186
+R2,R0027,F20,1,"However, residual hallucinations such as confused or missing classes still occur.","p. 6, sec. 6 y Conclusion",hallada,6,,40ca5f88058e1a9639fd89a63466550cc01982d524d36ce8a6fbc7ee35751186

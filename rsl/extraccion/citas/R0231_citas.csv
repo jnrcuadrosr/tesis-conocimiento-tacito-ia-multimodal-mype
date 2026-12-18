@@ -1,0 +1,95 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0231,F01,1,AI-based worker guidance in assembly and disassembly operations using multimodal ego/exo-centric data capture and structured task knowledge,p. 1,hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F03,1,"Automation Technology Division, Fraunhofer IPK, Berlin, Germany",p. 1,hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F05,1,This paper presents a data-centric approach for extracting structured task knowledge from expert demonstrations using egocentric and exocentric recordings.,"p. 1, resumen",hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F06,1,"For this case study, we focus on the disassembly of a workstation computer as a representative WEEE processing task.","p. 3, sec. 3.1",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F08,1,The proposed approach automatically extracts procedural knowledge from expert demonstrations,"p. 4, sec. 5; p. 1, resumen",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F08,2,"Assembly and disassembly processes rely on expert knowledge that is difficult to document, reuse, and transfer.","p. 4, sec. 5; p. 1, resumen",hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F09,1,"capturing first-person video, eye gaze, and audio narration, as well as head and hand motion signals","p. 2, sec. 2.1",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F10,1,expert narration from raw egocentric recordings is transcribed using WhisperX [18],"p. 2, secs. 2.2-2.3; p. 3, sec. 3.1",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F10,2,"The transcript is processed by LLaMA 3.1 (8B) [19], which leverages in-context learning and zero-shot reasoning to extract tasks and task structure.","p. 2, secs. 2.2-2.3; p. 3, sec. 3.1",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F10,3,We employ the VJEPA-2 model [6],"p. 2, secs. 2.2-2.3; p. 3, sec. 3.1",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F10,4,the AI-generated outputs are compared against manually annotated ground-truth sequences,"p. 2, secs. 2.2-2.3; p. 3, sec. 3.1",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F11,1,"The graph is reviewed and, if required, corrected by the expert to ensure procedural validity.","p. 2, sec. 2.2; p. 3, sec. 3.2",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F12,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F13,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F14,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F15,1,egocentric and exocentric recordings of industrial assembly and disassembly tasks performed by expert users in laboratory environments,"p. 3, sec. 3.1; p. 4, sec. 4",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F16,0,,"p. 4, Tabla 1",no aplica,,evidencia «Paráfrasis:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F17,0,,"p. 4, Tabla 1; p. 3, sec. 3.1",no aplica,,evidencia «Paráfrasis:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F18,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F19,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,F20,1,"During deployment, real-time performance depends on system latency and the user interface, which are outside the scope of this work.","p. 4, secs. 4 y 5",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M02,1,"Each recording includes synchronized first-person video, third-person video, and spoken expert narration describing executed actions and procedural reasoning.","p. 3, sec. 3.1; p. 4, sec. 4",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M02,2,"In both settings, recordings are processed to generate structured transcripts","p. 3, sec. 3.1; p. 4, sec. 4",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M03,1,Worker guidance is evaluated on a separate execution recording by sequentially mapping observed actions to the PG,"p. 4, sec. 4",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M04,1,"PG generation achieves high step coverage and edge-level F1 scores, demonstrating reliable extraction of procedural steps and dependencies.","p. 4, sec. 4",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M05,1,where an expert reviews and corrects the generated graph to ensure procedural accuracy,"p. 3, sec. 3.2; p. 4, fig. 5",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M06,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M08,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M09,1,All processing is performed offline on a dedicated workstation equipped with an NVIDIA A6000 GPU.,"p. 4, sec. 4",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M10,1,the effort required to create a procedural guidance model is comparable to performing a single example procedure,"p. 4, sec. 5",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M11,1,"Assembly and disassembly processes rely on expert knowledge that is difficult to document, reuse, and transfer.","p. 1, resumen",hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,M12,1,"During deployment, real-time performance depends on system latency and the user interface, which are outside the scope of this work.","p. 4, sec. 4",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q01,1,The proposed pipeline is evaluated on a real-world workstation disassembly task using egocentric recordings from the IndEgo dataset.,"p. 4, sec. 4, Tabla 1",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q02,1,"Existing systems lack effective mechanisms for capturing expert knowledge, extracting procedural structure, and reusing this knowledge for scalable worker support","p. 1, resumen y sec. 1",hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q02,2,This paper presents a data-centric approach for extracting structured task knowledge from expert demonstrations,"p. 1, resumen y sec. 1",hallada,1,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q03,1,"For this case study, we focus on the disassembly of a workstation computer as a representative WEEE processing task.","p. 3, sec. 3.1",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q03,2,performed by expert users in laboratory environments,"p. 3, sec. 3.1",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q04,1,"making it suitable for evaluating structured task representation, video understanding, and worker guidance","p. 3, sec. 3.1; p. 2, sec. 2.3",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q04,2,which is designed for video representation learning and demonstrates strong generalization across egocentric and exocentric data,"p. 3, sec. 3.1; p. 2, sec. 2.3",hallada,2,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q05,1,"For this case study, we focus on the disassembly of a workstation computer as a representative WEEE processing task.","p. 3, sec. 3.1; p. 4, sec. 4",hallada,3,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q05,2,four expert recordings captured under slightly varying conditions are used to fine-tune the video model,"p. 3, sec. 3.1; p. 4, sec. 4",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q06,1,"In the first, a single expert demonstration is available, and video embeddings are extracted without fine-tuning.","p. 4, sec. 4, Tabla 1",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q08,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q09,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q10,1,"Validation on a real-world workstation disassembly case study shows that the system can reliably recognize actions, construct PGs, and recommend valid next steps.","p. 4, sec. 5",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R2,R0231,Q11,1,"The approach is particularly valuable for disassembly and reassembly scenarios, where explicit procedural knowledge such as PG is typically unavailable.","p. 4, sec. 5",hallada,4,,f0a19c0dbdc025fe3e33cb7e401fa7b9915ea35d98d51b3a6a326237ae126f36
+R3_ciego,R0231,M02,1,expert narration from raw egocentric recordings is transcribed using WhisperX [18],2; 4,hallada,2,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,M03,1,The proposed pipeline is evaluated on a real-world workstation disassembly task using egocentric recordings from the IndEgo dataset.,4,hallada,4,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,M04,1,"For verification and validation, the AI-generated outputs are compared against manually annotated ground-truth sequences to ensure procedural accuracy.",3; 4,hallada,3,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,M05,1,where an expert reviews and corrects the generated graph to ensure procedural accuracy,3; 4,hallada,3,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,M06,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,M07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,M08,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,M09,1,All processing is performed offline on a dedicated workstation equipped with an NVIDIA A6000 GPU.,4,hallada,4,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,M10,1,the effort required to create a procedural guidance model is comparable to performing a single example procedure,4,hallada,4,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,M11,1,Worker guidance is evaluated on a separate execution recording by sequentially mapping observed actions to the PG,4,hallada,4,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,M12,1,"During deployment, real-time performance depends on system latency and the user interface, which are outside the scope of this work.",3; 4,hallada,4,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q01,0,,4,no aplica,,evidencia «Paráfrasis:…» (no se busca),b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q02,1,"Existing systems lack effective mechanisms for capturing expert knowledge, extracting procedural structure, and reusing this knowledge for scalable worker support",1,hallada,1,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q03,1,which comprises multimodal egocentric and exocentric recordings of industrial assembly and disassembly tasks performed by expert users in laboratory environments,3,hallada,3,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q04,1,"making it suitable for evaluating structured task representation, video understanding, and worker guidance",3,hallada,3,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q05,1,we focus on the disassembly of a workstation computer as a representative WEEE processing task,3,hallada,3,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q06,1,"In the first, a single expert demonstration is available, and video embeddings are extracted without fine-tuning.",4,hallada,4,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q07,1,"For verification and validation, the AI-generated outputs are compared against manually annotated ground-truth sequences",3; 4,hallada,3,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q08,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q09,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q10,1,"Validation on a real-world workstation disassembly case study shows that the system can reliably recognize actions, construct PGs, and recommend valid next steps.",4,hallada,4,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_ciego,R0231,Q11,1,"Future work will explore extensions towards real-time mistake detection, generalized procedural understanding across classes of similar but non-identical products",4,hallada,4,sin página en paginas,b33e2a984a08fd457d94e234e6234deb3431d31251fc2539982f7e1e2af64aaa
+R3_verificacion,R0231,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+R3_verificacion,R0231,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,2ccde49b3174ea4248c9d0a83141703563a996f31fe4fbc4b0d6fcbb45c1fdb9
+adjudicacion,R0231,Q07,1,"For verification and validation, the AI-generated outputs are compared against manually annotated ground-truth sequences",2; 3; 4,hallada,3,sin página en paginas,703edc2e7e84938a43ed57c5da7aff33ed510477480f8f40df0eb8de3b7d472f

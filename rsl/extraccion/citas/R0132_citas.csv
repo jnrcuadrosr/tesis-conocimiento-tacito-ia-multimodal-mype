@@ -1,0 +1,87 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0132,F01,1,Tacit Domain Knowledge Extraction and AI-Driven Learning Framework for Optimization of Factory Operations,p. 1,hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F03,1,"Cincinnati, Cincinnati, OH 45221, USA",p. 1,hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F04,1,SME North American Manufacturing Research Conference (NAMRC 54 2026),línea del registro,hallada,1,sin página en paginas,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F05,1,"To validate the proposed AI framework, we demonstrated a finetuning process for a press-brake operation at Cincinnati Incorporated","p. 1, resumen",hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F06,1,"a press-brake operation at Cincinnati Incorporated, a manufacturer of metal fabrication equipment","p. 1, resumen; p. 8, sec. 4",hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F07,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F08,1,"This paper presents an AI-driven, integrated framework that captures, stores, and leverages tacit domain knowledge to enable adaptive process optimization.","p. 1, resumen",hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F09,1,"The agentic LLM extracts information from unstructured sources (operator notes, machine configuration logs, manuals)","p. 1, resumen; p. 3, sec. 3.1; p. 5, sec. 3.2.3.2",hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F10,1,"For the agentic model, we employ the open-source LLaMA 3.1 (8B) as the foundational LLM backbone","p. 4, sec. 3.2.2; p. 5, sec. 3.2.3.3 y 3.3; pp. 6-7, sec. 3.4; p. 12, sec. 4.3",hallada,4,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F11,1,The qualitative and quantitative parameters were validated with structured review sessions across domain experts from CI.,"p. 4, sec. 3.2.1; p. 10, sec. 4.2.2; p. 12, sec. 4.3",hallada,12,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F12,1,cloud repository,"p. 4, sec. 3.2.2; p. 10, sec. 4.2.2",no hallada,,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F12,2,each LLM agent is instantiated locally via OLLAMA,"p. 4, sec. 3.2.2; p. 10, sec. 4.2.2",hallada,4,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F13,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F14,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F15,1,is deployed as an application package within CI,"p. 10, sec. 4.2.2; p. 11, sec. 4.2 Phase II",hallada,10,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F16,1,"The performance of the GNN was evaluated using precision, recall, and F1-score.","p. 4, sec. 3.2.3.1; p. 5, sec. 3.2.3.2-3.2.3.3; pp. 10-11, sec. 4.2.2-4.2; p. 12, sec. 4.3",hallada,11,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F17,1,"The model achieves node-level precision, recall, and mean F1 scores of 0.711, 0.763, and 0.736, respectively.","p. 1, resumen; p. 10, sec. 4.2.2; p. 11, sec. 4.2.3 y 4.2; p. 12, sec. 4.3",hallada,11,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F18,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F19,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F20,1,"graph-grounded alignment mechanisms constrain free-form reasoning; the system remains subject to potential limitations, and cosine-based alignment yields high","p. 3, sec. 3.1; p. 5, sec. 3.2.3.3; p. 8, sec. 3.5; p. 10, sec. 4.2.1-4.2.2; p. 11, sec. 4.2",hallada,8,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M02,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M03,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M04,1,the agentic LLM generates a rationale for each possible change and coordinates with the GNN regarding changes to possible tuning parameters,"p. 12, sec. 4.3; pp. 9-11, sec. 4.2",hallada,12,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M05,1,"The alignment shows consistent agreement across expert interpretation, qualitative performance, and qualitative reasoning in small-scale evaluation.","p. 12, sec. 4.3",hallada,12,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M06,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M07,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M08,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M09,1,each LLM agent is instantiated locally via OLLAMA,"p. 4, sec. 3.2.2",hallada,4,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M10,1,an empirical range chosen to optimize the gathering of tacit knowledge while minimizing operator fatigue and interaction time,"p. 5, sec. 3.2.3.2",hallada,5,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M11,1,most modern factory operations remain limited in their ability to capture and store operator intelligence and face challenges with tacit knowledge-based skill transfer,"p. 2, sec. 1",hallada,2,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,M12,1,"In total, over a period of 2 months, 30 press-brake machines interacted with the Q&A agent and generated 138 targeted questions across all machine types.","p. 10, sec. 4.2.2",hallada,10,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q01,1,The AI-driven learning framework is validated through a case study on a press-brake machine at Cincinnati Incorporated (CI).,"p. 8, sec. 4",hallada,8,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q02,1,"As these skilled operators retire, the loss of tacit expertise in factory operation widens the gap in process optimization and leads to inefficiencies.","p. 1, resumen",hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q03,1,"Cincinnati Inc., located in Harrison, OH, specializes in the manufacture of press brakes, lasers, and plasma cutting machines.","p. 8, sec. 4; p. 10, sec. 4.2.2",hallada,8,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q04,1,The AI framework was evaluated in the CI case to demonstrate the feasibility and applicability of an AI system in a real factory setting.,"p. 8, sec. 4",hallada,8,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q05,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q06,1,"It is found that with the addition of graph-based bounded realism, the confidence score","p. 12, sec. 4.3; p. 11, sec. 4.2.3",hallada,12,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q07,1,"The Q&A agent uses three primary inputs: the before-state configuration, the after-state configuration, and the operational log file.","p. 4, sec. 3.2.3.1; p. 5, sec. 3.2.3.2",hallada,5,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q08,1,The datasets for the graphs are split into 80% training and 20% validation.,"p. 7, sec. 3.4.4; p. 11, sec. 4.2; p. 12, sec. 4.3",hallada,11,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q09,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q10,0,,"buscado en pp. 1, 10-13",no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,Q11,1,We will validate the PGM-based subgraph explanations against expert expectations across a more comprehensive set of targets.,"pp. 12-13, sec. 5",hallada,13,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R3_ciego,R0132,M02,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,M03,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,M04,1,"In the meantime, the agentic LLM generates a rationale for each possible change and coordinates with the GNN",12,hallada,12,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,M05,1,The qualitative and quantitative parameters were validated with structured review sessions across domain experts from CI.,12,hallada,12,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,M06,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,M07,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,M08,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,M09,1,each LLM agent is instantiated locally via OLLAMA,4,hallada,4,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,M10,1,to optimize the gathering of tacit knowledge while minimizing operator fatigue and interaction time,5,hallada,5,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,M11,1,face challenges with tacit knowledge-based skill transfer,2,hallada,2,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,M12,1,The AI framework was evaluated in the CI case to demonstrate the feasibility and applicability of an AI system in a real factory setting.,8,hallada,8,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q01,1,"The model achieves node-level precision, recall, and mean F1 scores of 0.711, 0.763, and 0.736, respectively.",11,hallada,11,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q02,1,"This paper presents an AI-driven, integrated framework that captures, stores, and leverages tacit domain knowledge to enable adaptive process optimization.",1,hallada,1,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q03,1,"Cincinnati Inc., located in Harrison, OH, specializes in the manufacture of press brakes, lasers, and plasma cutting machines.",8,hallada,8,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q04,1,A fully connected graph is adopted as an unbiased initialization to avoid any form of premature constraint on the learning process of the GNN.,6,hallada,6,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q05,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q06,1,"It is found that with the addition of graph-based bounded realism, the confidence score",12,hallada,12,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q07,1,"In total, over a period of 2 months, 30 press-brake machines interacted with the Q&A agent and generated 138 targeted questions across all machine types.",10,hallada,10,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q08,1,The datasets for the graphs are split into 80% training and 20% validation.,11,hallada,11,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q09,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q10,1,"The framework is validated using the Cincinnati Inc. press brake case study, in which 526 machine configurations have been evaluated.",12,hallada,12,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_ciego,R0132,Q11,1,"In future work, we plan to extend this methodology to a closed-loop actor-critic architecture",12,hallada,12,sin página en paginas,bdc87fa654609ea91d501ac51abc372d424d65e61f8fdabae02872089b97a3d0
+R3_verificacion,R0132,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+R3_verificacion,R0132,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,08d097e5b870380c2956981d0556c9a9560d6c5578e68afdbffe867ed6882877
+adjudicacion,R0132,Q10,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),c206a10e8e53ea572f3e661e5a9673e01346b940ad53a7e0eed85cda65c8018a

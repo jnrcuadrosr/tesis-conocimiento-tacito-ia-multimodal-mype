@@ -1,0 +1,87 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0052,F01,0,,p. 1,no aplica,,evidencia «Paráfrasis:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F02,1,Published: 16 February 2026,línea del registro,hallada,1,sin página en paginas,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F03,1,"Cheonan-si 31056, Republic of Korea","p. 1, afiliación",hallada,1,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F04,1,Article,línea del registro,hallada,"1, 7",sin página en paginas,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F05,1,the objective of this study is to develop a structured information extraction framework that automatically converts unstructured equipment maintenance texts,"p. 3, sec. 1.1",hallada,3,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F06,1,"This study targets equipment management text data within the MES operated by Company A, which produces automotive parts.","p. 3, sec. 1.2",hallada,3,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F07,1,a major automotive parts manufacturer,"p. 1, Abstract",hallada,1,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F08,1,The proposed system converts tacit knowledge,"p. 1, Abstract; p. 2, sec. 1.1",hallada,1,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F08,2,contextual information and expert knowledge about manufacturing processes,"p. 1, Abstract; p. 2, sec. 1.1",hallada,2,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F09,1,to structure unstructured text data in the equipment management field,"p. 12, sec. 4.1",hallada,12,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F10,0,,"p. 12, sec. 4.1; p. 13, Tabla 2",no aplica,,evidencia «Paráfrasis:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F11,1,"In cases where the two experts disagreed, consensus was reached through discussion","pp. 12-13, sec. 4.1",hallada,13,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F12,1,GPT-4 was accessed via the OpenAI API to generate,"p. 1, Abstract; p. 27, Apéndice B.1; p. 22, sec. 6.2",hallada,27,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F13,1,Qwen is suitable for processing Korean manufacturing maintenance texts,"p. 11, sec. 3.2",hallada,11,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F14,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F15,1,Model performance evaluation was conducted on a total of 800 test data records,"p. 16, sec. 5.1",hallada,16,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F16,1,"extraction-aligned metrics including Exact Match (EM) and token-level Precision, Recall, and F1-score","p. 17, sec. 5",hallada,17,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F17,0,,"p. 18, Tabla 6",no aplica,,evidencia «Paráfrasis:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F18,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F19,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,F20,1,"this study evaluates generalization only within a single company and a specific industrial domain; therefore, external validity is inherently limited","pp. 24-25, sec. 7.2",hallada,25,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M02,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M03,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M04,1,Each model was trained to generate structured extraction outputs (slot filling),"p. 17, sec. 5.1",hallada,17,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M05,1,corrections were applied in cases involving ambiguous expressions,"pp. 12-13, sec. 4.1",hallada,13,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M06,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M07,0,,"p. 26, Tabla A1",no aplica,,evidencia «Paráfrasis:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M08,1,the BART model was selected for deployment considering the constraints of small and medium-sized manufacturing enterprises,"p. 22, sec. 6.2",hallada,22,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M09,1,The implemented system was confirmed to operate smoothly under CPU-based deployment conditions,"p. 22, sec. 6.2",hallada,22,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M10,1,"require token-level annotations, which are costly and","p. 10, sec. 3.2",hallada,10,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M11,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,M12,1,This serves as a practical deliverable for verifying applicability in actual work,"p. 12, sec. 3.2.6",hallada,12,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q01,1,Model performance evaluation was conducted on a total of 800 test data records,"p. 16, sec. 5.1",hallada,16,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q02,1,empirical studies that operationalize LLMs to transform,"p. 3, sec. 1.1",hallada,3,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q02,2,the objective of this study is to develop a structured information extraction framework,"p. 3, sec. 1.1",hallada,3,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q03,1,"This study targets equipment management text data within the MES operated by Company A, which produces automotive parts.","p. 3, sec. 1.2; p. 12, sec. 4.1",hallada,3,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q04,1,this study formulates maintenance text processing as a slot filling problem,"p. 3, sec. 1.1; pp. 11 y 16",hallada,3,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q05,1,which 3801 records were selected for model training and testing based on data quality and,"p. 9, sec. 3.1; p. 14, sec. 4.2",hallada,9,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q06,1,Inference was performed using the three generative models trained in this study,"p. 16, sec. 5.1; pp. 15-16, Tablas 3-5",hallada,16,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q07,1,ROUGE-1 measures word-level similarity based on unigrams,"p. 16, sec. 5; p. 9, sec. 3.1",hallada,16,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q08,1,we conducted a brief qualitative error,"p. 18, Tablas 6-7; p. 20, sec. 5.4",hallada,20,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q09,0,,buscado en pp. 1-30,no aplica,,evidencia «Ausencia:…» (no se busca),71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q10,1,the Qwen model demonstrated the best overall performance across all extraction categories,"p. 24, sec. 7.1",hallada,24,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R2,R0052,Q11,1,Future work will test cross-company and cross-domain,"p. 25, sec. 7.2-7.3",hallada,25,,71832936a00dcafb8a204f68b640d74705eedf2539f3761727b20c48503b1014
+R3_ciego,R0052,M02,0,,1-30,no aplica,,evidencia «Ausencia:…» (no se busca),7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,M03,0,,1-30,no aplica,,evidencia «Ausencia:…» (no se busca),7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,M04,1,"Each model was trained to generate structured extraction outputs (slot filling) for three items: failed components, failure types, and corrective actions",17,hallada,17,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,M05,1,"corrections were applied in cases involving ambiguous expressions, domain-specific terminology, or complex multi-component failures",13,hallada,13,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,M06,0,,1-30,no aplica,,evidencia «Ausencia:…» (no se busca),7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,M07,1,"Qwen is suitable for processing Korean manufacturing maintenance texts, supporting its applicability to Korean-language industrial data",11,hallada,11,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,M08,1,the BART model was selected for deployment considering the constraints of small and medium-sized manufacturing enterprises,22,hallada,22,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,M09,1,the proposed system is designed to be integrated with existing MES and ERP systems and operated continuously in on-premise manufacturing settings,22,hallada,22,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,M10,1,we presented an alternative solution that can support digital transformation of manufacturing companies with lower initial investment costs,24,hallada,24,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,M11,0,,1-30,no aplica,,evidencia «Ausencia:…» (no se busca),7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,M12,1,The implemented system was confirmed to operate smoothly under CPU-based deployment conditions,22,hallada,22,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q01,1,Model performance evaluation was conducted on a total of 800 test data records,16,hallada,16,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q02,1,the objective of this study is to develop a structured information extraction framework that automatically converts unstructured equipment maintenance texts,3,hallada,3,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q03,1,"equipment management text data stored in the Manufacturing Execution System (MES) operated by Company A, which produces core automotive",9,hallada,9,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q04,1,the three models were trained and evaluated to compare extraction performance and assess practical suitability,13,hallada,13,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q05,1,which 3801 records were selected for model training and testing based on data quality and completeness considerations,9,hallada,9,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q06,1,"Inference was performed using the three generative models trained in this study: BART (KoBART), T5 (pko-t5-base), and Qwen",16,hallada,16,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q07,1,EM and token-level metrics served as primary measures for structured extraction accuracy,17,hallada,17,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q08,0,,18,no aplica,,evidencia «Paráfrasis:…» (no se busca),7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q09,0,,1-30,no aplica,,evidencia «Ausencia:…» (no se busca),7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q10,1,the Qwen model demonstrated the best overall performance across all extraction categories,24,hallada,24,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_ciego,R0052,Q11,1,Future work will test cross-company and cross-domain transfer by incorporating more diverse datasets,25,hallada,25,sin página en paginas,7e77c2709d4923eee04a0e4d2fc8cf773e40bed57cfa49a2431d1bcb81ec8dfa
+R3_verificacion,R0052,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3
+R3_verificacion,R0052,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,98bd078ced32efbb6bc109e1107c6f82e64332a525e38e145bec5641b71ad3c3

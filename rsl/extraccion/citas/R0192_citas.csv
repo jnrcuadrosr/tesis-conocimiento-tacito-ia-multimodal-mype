@@ -1,0 +1,89 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0192,F01,1,PERKS: Eliciting and Exploiting Procedural Knowledge in Industry 5.0,p. 1,hallada,1,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F02,1,© 2024 Copyright for this paper by its authors.,línea del registro,hallada,1,sin página en paginas,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F03,1,"Onlim GmbH, Weintraubengasse 22, A-1020 Wien, Austria","p. 1, afiliaciones",hallada,1,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F04,1,RuleML+RR'24: Companion Proceedings of the 8th International Joint Conference on Rules and Reasoning,línea del registro,hallada,1,sin página en paginas,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F05,1,This paper presents the PERKS research project,"p. 1, sec. 1; p. 3, sec. 4.2",hallada,1,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F06,1,Beko Europe manufactures home appliances in large factories.,"p. 3, sec. 4.2",hallada,3,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F08,1,The PERKS project supports the holistic governance of industrial Procedural Knowledge (PK),"p. 1, sec. 1",hallada,1,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F09,1,automated extraction of procedural knowledge from unstructured text,"p. 2, sec. 4.1",hallada,2,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F10,1,We prototyped an LLM-based conversational agent that can make use of the procedural knowledge stored in a knowledge graph,"p. 3, sec. 4.2; p. 4",hallada,3,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F11,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F12,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F13,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F14,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F15,1,Listing 2 shows an excerpt from a run of the agent,"p. 4, sec. 4.2",hallada en otra página (5),5,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F16,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F17,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F18,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F19,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,F20,1,This prototype only implements the conversational AI module supported by a primitive representation of a procedure,"p. 3, sec. 4.2",hallada,3,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M02,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M03,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M04,1,We prototyped an LLM-based conversational agent that can make use of the procedural knowledge stored in a knowledge graph,"p. 3, sec. 4.2",hallada,3,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M05,1,This module enables domain experts to validate and approve generated knowledge.,"p. 3, sec. 4.1",hallada,3,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M06,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M08,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M09,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M10,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M11,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,M12,1,"will implement a first version of the digital solution to be deployed and tested in BEKO Europe, Fagor Automation and Siemens","p. 2, sec. 3",hallada,2,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q01,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q02,1,Procedural Knowledge (PK) is essential for industrial operations but often challenging to manage.,"p. 1, resumen y sec. 2",hallada,1,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q02,2,PERKS objectives are standardizing the digital representation of procedures,"p. 1, resumen y sec. 2",hallada,1,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q03,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q04,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q05,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q06,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q08,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q09,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q10,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R2,R0192,Q11,1,"The advantage of this approach is that logic of the agent is mostly in the prompt, which gives the developers flexibility.","p. 4, sec. 4.2; p. 2, sec. 3",hallada en otra página (5),5,,c20771b6234b121cb361d2ce0f34d2ab4d581a1bf873605f4326c160606d0e3b
+R3_ciego,R0192,M02,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,M03,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,M04,1,This module is particularly important to ensure the correctness of (semi-)automatically generated knowledge.,3,hallada,3,sin página en paginas,f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,M05,1,This module enables domain experts to validate and approve generated knowledge [4].,3,hallada,3,sin página en paginas,f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,M06,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,M07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,M08,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,M09,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,M10,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,M11,1,PERKS aims to improve operational efficiency and worker performance while enabling knowledge transfer across industries.,1,hallada,1,sin página en paginas,f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,M12,1,"will implement a first version of the digital solution to be deployed and tested in BEKO Europe, Fagor Automation and Siemens",2,hallada,2,sin página en paginas,f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q01,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q02,1,"PERKS objectives are standardizing the digital representation of procedures, investigating the best methods and technologies to elicit procedures from documents and people experience",1,hallada,1,sin página en paginas,f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q03,1,Beko Europe manufactures home appliances in large factories.,3,hallada,3,sin página en paginas,f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q04,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q05,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q06,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q07,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q08,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q09,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q10,0,,buscado en pp. 1-5,no aplica,,evidencia «Ausencia:…» (no se busca),f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_ciego,R0192,Q11,1,represent a blueprint for a large set of corporate scenarios beyond the boundaries of the project scope,2,hallada,2,sin página en paginas,f87cab6e8d3a2cd3d0fbd5c27459b36c157614042f03ad62e00d8237bc0b1be0
+R3_verificacion,R0192,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F15,1,Listing 2 shows an excerpt from a run of the agent,"p. 5, sec. 4.2 (Listing 2 en p. 4)",hallada,5,,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+R3_verificacion,R0192,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,6e335afce92cadf273a9d8f53d34b0be6026bd3609c36df1ed6a10cda35b41be
+adjudicacion,R0192,M11,1,"This module provides the main interaction mechanism with the procedural knowledge for the end-users (e.g., operators in a factory).",1; 3,hallada,3,sin página en paginas,ae15037aa1117b1ceb89a1f757c196e885f3fb3100830fb9867f07cacf04fa99
+adjudicacion,R0192,Q03,1,Beko Europe manufactures home appliances in large factories.,3,hallada,3,sin página en paginas,ae15037aa1117b1ceb89a1f757c196e885f3fb3100830fb9867f07cacf04fa99
+adjudicacion,R0192,Q03,2,LOTO procedures … needs to be carried by authorized personnel,3,hallada,3,sin página en paginas,ae15037aa1117b1ceb89a1f757c196e885f3fb3100830fb9867f07cacf04fa99

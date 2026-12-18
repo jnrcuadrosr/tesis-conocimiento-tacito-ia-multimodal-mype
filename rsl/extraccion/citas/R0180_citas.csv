@@ -1,0 +1,86 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0180,F01,0,,p. 1,no aplica,,evidencia «Paráfrasis:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F02,1,Chaudhury. 2025. Knowledge-Based Metaverse for Crafts.,línea del registro,hallada,1,sin página en paginas,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F03,1,"Indian Institute of Technology Jodhpur Jodhpur, India",p. 1,hallada,1,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F04,1,"In Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP 2025)",línea del registro,no hallada,,sin página en paginas,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F05,1,This paper presents an interactive and knowledge-driven metaverse designed to promote and preserve heritage crafts.,"p. 1, Abstract",hallada,1,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F06,1,"In this work, we have used bone and horn craft data.","p. 5, sec. 4.1",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F07,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F08,1,representing a fusion of declarative and procedural knowledge,"p. 1, Abstract; p. 4, sec. 3.2",hallada,1,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F09,1,We have curated 73 question-answer pairs in a JSON file as our sample data.,"p. 5, sec. 4.1",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F10,1,"Chat-GPT 4.0 model is used for chat completion, and the text-embedding-3-small model is used to generate vector representations of text.","p. 4, sec. 3.2-3.3; p. 3, sec. 3.2",hallada,4,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F11,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F12,1,Local server,buscado en pp. 1-8; Fig. 3 en p. 5,no hallada,,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F13,0,,buscado en pp. 1-8; Fig. 6 en p. 7,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F14,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F15,1,We have calculated F1 score and LLM accuracy on 20% of our data.,"p. 5, sec. 4.3",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F16,1,We are using F1 score and LLM accuracy as an evaluation metric,"p. 5, sec. 4.3-4.4",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F17,0,,"p. 5, sec. 4.3-4.4",no aplica,,evidencia «Paráfrasis:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F18,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F19,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F20,1,"It is generating all the steps in sequence, but lacking in explaining the details.","p. 5, sec. 4.2; p. 6, sec. 5",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,F20,2,we have explored bone and craft as a prototype,"p. 5, sec. 4.2; p. 6, sec. 5",hallada,6,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M02,1,The end-to-end communication from user query to model response takes 66.47 seconds on average.,"p. 4, sec. 3.3; p. 5, sec. 4.4",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M03,1,It will include images and 3D scans of artefacts.,"p. 4, sec. 3.2",hallada,4,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M04,1,We have calculated F1 score and LLM accuracy on 20% of our data.,"p. 5, sec. 4.2-4.3; p. 7, Fig. 6",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M05,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M06,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M07,1,a multilingual 3D guide where user can ask their queries in both Hindi and English.,"p. 6, sec. 5",hallada,6,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M08,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M09,0,,"p. 5, Fig. 3",no aplica,,evidencia «Paráfrasis:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M10,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M11,1,We have implemented a KAG-driven 3D virtual guide to enhance learning and user engagement.,"p. 1, Abstract",hallada,1,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,M12,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q01,1,"We have collected this data from the artisans of Jodhpur, Rajasthan, through interviews.","p. 5, sec. 4.1",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q02,1,"To address these limitations, this work presents an AI-driven knowledge-based metaverse for heritage crafts using Knowledge Augmented Generation (KAG).","p. 3, sec. 3.1",hallada,3,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q03,1,In the sample data we are using data of four bone craft artisans.,"p. 5, sec. 4.1",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q04,1,"In comparison to other retrieval techniques, such as RAG or Knowledge Graph-based RAG, KAG can model both factual and procedural knowledge efficiently.",p. 4,hallada,4,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q05,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q06,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q07,1,An answer is marked accurate when it conveys the same factual concept or entity as the ground-truth answer,"p. 5, sec. 4.1 y 4.3",hallada,5,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q08,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q09,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q10,0,,buscado en pp. 1-8,no aplica,,evidencia «Ausencia:…» (no se busca),f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R2,R0180,Q11,1,making it applicable to broader cultural preservation efforts.,"p. 6-7, sec. 5",hallada,7,,f07872de73498880a2651b830f28ddd987ecee7ecd18539bd504f10b7ed17ae5
+R3_ciego,R0180,M02,1,"Users can communicate with the 3D guide by speaking, and at the backend, Whisper, an AI model, will convert the speech to text",4,hallada,4,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,M03,1,Visual Heritage Data: It will include images and 3D scans of artefacts.,4,hallada,4,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,M04,1,We have calculated F1 score and LLM accuracy on 20% of our data.,5,hallada,5,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,M05,0,,1-8,no aplica,,evidencia «Ausencia:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,M06,0,,1-8,no aplica,,evidencia «Ausencia:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,M07,1,a multilingual 3D guide where user can ask their queries in both Hindi and English,6,hallada,6,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,M08,0,,1-8,no aplica,,evidencia «Ausencia:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,M09,0,,5,no aplica,,evidencia «Paráfrasis:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,M10,0,,1-8,no aplica,,evidencia «Ausencia:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,M11,1,We have implemented a KAG-driven 3D virtual guide to enhance learning and user engagement.,1,hallada,1,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,M12,0,,1-8,no aplica,,evidencia «Ausencia:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q01,1,"We have collected this data from the artisans of Jodhpur, Rajasthan, through interviews.",5,hallada,5,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q02,1,"To address these limitations, this work presents an AI-driven knowledge-based metaverse for heritage crafts using Knowledge Augmented Generation (KAG).",3,hallada,3,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q03,1,In the sample data we are using data of four bone craft artisans.,5,hallada,5,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q04,1,"In comparison to other retrieval techniques, such as RAG or Knowledge Graph-based RAG, KAG can model both factual and procedural knowledge efficiently.",4,hallada,4,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q05,0,,1-8,no aplica,,evidencia «Ausencia:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q06,0,,1-8,no aplica,,evidencia «Ausencia:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q07,1,LLM accuracy evaluates semantic correctness at the question level.,5,hallada,5,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q08,0,,1-8,no aplica,,evidencia «Ausencia:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q09,0,,1-8,no aplica,,evidencia «Ausencia:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q10,0,,1-8,no aplica,,evidencia «Ausencia:…» (no se busca),ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_ciego,R0180,Q11,1,"The future study will explore scalability, a multi-user environment and a multilingual 3D guide",6,hallada,6,sin página en paginas,ae2c24bf505ee4159212aa432d30d2dbb0b7f5a3228f9a8dbcc9466b1cb440f1
+R3_verificacion,R0180,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca
+R3_verificacion,R0180,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,5759936f3ef998587f45dd474a20c4b480da2dc7019829268f1da388b9a450ca

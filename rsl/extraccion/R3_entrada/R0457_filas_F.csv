@@ -1,0 +1,21 @@
+id,campo,valor,paginas,evidencia
+R0457,F01,"Finkel, P. ; Wurster, P. Unlocking Tacit Knowledge in Industrial Production: Exploring Barriers, Practices, and LLM-Driven Potentials for Knowledge Management. Proceedings of the 59th Hawaii International Conference on System Sciences",p. 1,"""Unlocking Tacit Knowledge in Industrial Production: Exploring Barriers, Practices, and LLM-Driven Potentials for Knowledge Management"""
+R0457,F02,2026,línea del registro,"El PDF muestra el mismo año (p. 1): ""Proceedings of the 59th Hawaii International Conference on System Sciences | 2026"""
+R0457,F03,Alemania,"p. 1; pp. 3-4, sec. 3.3","Límite: la afiliación no nombra el país; el primer taller se hizo en esa universidad, en Alemania (pp. 3-4). ""Kempten University of Applied Sciences"""
+R0457,F04,Ponencia,línea del registro,"El PDF coincide (p. 1): ""Proceedings of the 59th Hawaii International Conference on System Sciences | 2026"""
+R0457,F05,"Otro: talleres con profesionales (cuestionarios y discusión grupal) en las primeras etapas de un proyecto de ciencia del diseño, sin evaluación del artefacto","p. 3, sec. 3; p. 9, sec. 6","Límite: los autores lo llaman DSR, pero solo diseñan un modelo conceptual y no lo evalúan (p. 9). ""this study adopts a DSR approach (Hevner et al., 2004; Peffers et al., 2007)"""
+R0457,F06,Manufactura industrial (fabricantes alemanes y proveedores de tecnología),"p. 3, sec. 3.2","""Workshop 1 had 13 senior managers from nine German manufacturers and technology providers"""
+R0457,F07,"Número: de 25 – 100 a 250,000 – 350,000 trabajadores (14 empresas)","p. 3, tabla 1; p. 4, tabla 2","Límite: el estudio solo da rangos de empleados por empresa, sin clasificarlas. Paráfrasis: tablas 1 y 2, tamaños de 25 – 100 (F8), 50 – 250 (F14), 100 – 250 (F10) hasta 250,000 – 350,000 (F5)"
+R0457,F08,Tácito,"p. 1, resumen","""much of the knowledge is tacitly gained through years of hands-on experience rather than formal documentation"""
+R0457,F09,Voz ; Texto,"p. 9, sec. 5","Límite: modalidades del diseño conceptual propuesto, no implementado; los datos del estudio son respuestas escritas a cuestionarios. ""a capture Layer (speech-to-text, dialog-based input, manual ingestion)"""
+R0457,F10,"Reconocimiento de voz (no nombrado) ; Modelo de lenguaje (no nombrado, generativo)","p. 9, sec. 5","Límite: técnicas del artefacto propuesto, no implementado ni con modelo nombrado. ""By integrating voice capture, GenAI-enhanced retrieval, and embedded training, the artifact aligns with practitioner needs"""
+R0457,F11,No,buscado en pp. 1-10,"Ausencia: no hay revisión, corrección ni aprobación por expertos del conocimiento capturado"
+R0457,F12,NI,buscado en pp. 1-10,Ausencia: no se dice si el sistema propuesto funciona sin conexión o depende de la nube
+R0457,F13,NI,buscado en pp. 1-10,Ausencia: no se declara el idioma del conocimiento capturado; las citas de los participantes (de empresas alemanas) aparecen en inglés
+R0457,F14,No,buscado en pp. 1-10,Ausencia: no se trata el ruido acústico del entorno
+R0457,F15,Sin evaluación,"p. 9, sec. 6","""The subsequent steps of demonstration and evaluation have not yet been conducted."""
+R0457,F16,No aplica,buscado en pp. 1-10,"Ausencia: el artefacto no se evalúa, no hay métricas de evaluación"
+R0457,F17,No aplica,buscado en pp. 1-10,"Ausencia: el artefacto no se evalúa, no hay resultados de evaluación"
+R0457,F18,No,buscado en pp. 1-10,Ausencia: no se mide el costo ni el esfuerzo de documentar o capturar el conocimiento
+R0457,F19,No,buscado en pp. 1-10,Ausencia: no se mide la transferencia del conocimiento a otras personas
+R0457,F20,"Muestra limitada a empresas alemanas y a niveles de mando medio y superior; no incluye trabajadores de planta; el estudio cubre la identificación del problema, los objetivos y parte del diseño; la demostración y la evaluación no se han realizado.","p. 9, sec. 6","""The sample size, while diverse, was limited to German companies and mid-to-senior management levels."""

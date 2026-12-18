@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Salidas de pruebas y temporales
+.tmp/
+tmp/
+*.tmp
+~$*
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Notas locales del autor (no se publican)
+PENDIENTES_TESISTA.md
+
+# Nunca: datos del caso ni datos personales (por si se copian por error)
+privado/
+datos_caso/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov

@@ -1,0 +1,88 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0220,F01,1,How to Build AI Agents by Augmenting LLMs with Codified Human Expert Domain Knowledge?,p. 1,hallada,"1, 3, 5, 7, 9, 11",,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F03,1,"Munich, Germany","p. 1, afiliaciones",hallada,1,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F05,1,Case study methodology was employed to investigate knowledge codification through a systematic four-step research process.,"p. 2, sec. 3.1",hallada,2,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F06,1,"We illustrate this through Simulation Analysis software, a design space exploration platform that optimizes parameters","p. 1, sec. 1",hallada,1,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F07,1,The single-company case study within a large technology organization limits generalizability,"p. 10, sec. 8.0.2",hallada,10,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F08,1,capturing human domain knowledge and codifying tacit expert knowledge into AI agents,"p. 1, Abstract; p. 4, sec. 4.4.1",hallada,1,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F09,1,The interviews were screen-recorded with participant consent and subsequently transcribed for analysis.,"p. 2-3, sec. 3.1.1; p. 5, sec. 5.1",hallada,3,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F10,0,,"p. 5, Fig. 2, sec. 5.1",no aplica,,evidencia «Paráfrasis:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F11,1,The expert evaluated both analytical insight and visual effectiveness based on their professional expertise.,"p. 3, sec. 3.1.4; p. 5, sec. 6.1; pp. 7-8, sec. 6.2.3",hallada,3,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F12,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F13,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F14,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F15,1,We present scenarios where non-expert users generate insightful plots from their Simulation Analysis software simulation data.,"p. 5, sec. 6.1; p. 7, sec. 6.2.1-6.2.3",hallada,5,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F16,0,,"p. 7, sec. 6.2; p. 8, sec. 6.2.4, Tablas 1-2",no aplica,,evidencia «Paráfrasis:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F17,1,"achieved 206% higher Output Quality (mean: 2.60 vs. 0.85), with Mode = 3 across all scenarios","p. 1, Abstract; p. 8, Tablas 1-2; p. 9, sec. 6.3",hallada,9,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F18,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F19,1,This evaluation component assessed whether our system could enable non-experts to generate expert-level visualizations.,"p. 3, sec. 3.1.4; p. 5, sec. 6.1",hallada,3,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,F20,1,Our framework development relied on knowledge from two experts within a single organization,"p. 10, sec. 8",hallada,10,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M02,1,The interviews were screen-recorded with participant consent and subsequently transcribed for analysis.,"p. 3, sec. 3.1.1",hallada,3,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M03,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M04,1,"Rather than requiring interpretive analysis, the experts articulated clear, actionable rules that could be directly implemented.","p. 3, sec. 3.1.1; p. 5, sec. 5.1",hallada,3,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M05,1,Expert assessments confirmed framework-codified principles translate into observable characteristics.,"p. 9, sec. 6.3; p. 8, Tablas 1-2",hallada,9,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M07,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M08,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M09,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M10,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M11,1,This evaluation component assessed whether our system could enable non-experts to generate expert-level visualizations.,"p. 3, sec. 3.1.4; p. 5, sec. 6.1",hallada,3,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,M12,1,We recruited a non-expert user from within the case company,"p. 3, sec. 3.1.4",hallada,3,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q01,1,12 evaluators with diverse technical backgrounds,"p. 7, sec. 6.2.3; p. 8, Tablas 1-2",hallada,7,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q02,1,This paper addresses the research question (RQ),"pp. 1-2, sec. 1",hallada,1,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q03,1,"This research was conducted at Siemens, focusing on their Simulation Analysis software.","p. 2, sec. 3; p. 3, sec. 3.1.4",hallada,2,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q04,1,Using two experts is methodologically appropriate for this study,"p. 3, sec. 3.1.1",hallada,3,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q05,0,,"buscado en pp. 2-3, 7-8",no aplica,,evidencia «Ausencia:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q06,1,we evaluated our agent approach against LLM+RAG (augmented with code examples).,"p. 5, sec. 6; p. 7, sec. 6.2.2",no hallada,,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q07,1,"Generated scripts were evaluated for syntactic correctness using binary scoring (0 = invalid, 1 = valid).","p. 8, sec. 6.2.4",hallada,8,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q08,0,,"p. 8, sec. 6.2.5, Tablas 1-2; p. 9",no aplica,,evidencia «Paráfrasis:…» (no se busca),09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q09,1,supplemented by an AI assessor (Claude 4.5 Sonnet) to enhance evaluation robustness and reduce potential bias.,"p. 3, sec. 3.1.4; p. 8, sec. 6.2.3",hallada,3,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q10,1,Our agent achieved 206% improvement in output quality (mean: 2.60 versus 0.85) across five scenarios,"p. 10, sec. 7",hallada,10,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R2,R0220,Q11,1,Future research should address these limitations through,"p. 10, sec. 7 y 8.1",hallada,10,,09234d17d5b3f24fa69a1be449fc47241db9ef857df77e20b4b9154264c97458
+R3_ciego,R0220,M02,1,The interviews were screen-recorded with participant consent and subsequently transcribed for analysis.,3,hallada,3,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,M03,0,,1-11,no aplica,,evidencia «Ausencia:…» (no se busca),fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,M04,1,the LLM generates optimized scripts that produce high-quality,5,hallada,5,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,M05,1,The expert evaluated both analytical insight and visual effectiveness based on their professional expertise.,3,hallada,3,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,M06,0,,1-11,no aplica,,evidencia «Ausencia:…» (no se busca),fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,M07,0,,1-11,no aplica,,evidencia «Ausencia:…» (no se busca),fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,M08,0,,1-11,no aplica,,evidencia «Ausencia:…» (no se busca),fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,M09,0,,1-11,no aplica,,evidencia «Ausencia:…» (no se busca),fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,M10,1,(1) Expert bottleneck: Significant expert time is required to guide users through effective visualization creation,3,hallada,3,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,M11,1,This evaluation component assessed whether our system could enable non-experts to generate expert-level visualizations.,3,hallada,3,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,M12,1,large-scale evaluation through comprehensive user studies and standardized benchmarks.,3; 5; 10,hallada,10,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q01,1,Tables 1 and 2 summarize the evaluation scores for both approaches.,8,hallada,8,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q02,1,This paper addresses the research question (RQ): How can,1,hallada,1,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q03,1,"This research was conducted at Siemens, focusing on their Simulation Analysis software.",2,hallada,2,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q04,1,Using two experts is methodologically appropriate for this study because:,2; 3,hallada,3,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q05,1,we require comprehensive coverage of two distinct,3; 7-8,hallada,3,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q06,1,we evaluated our agent approach against LLM+RAG (augmented with code examples).,7,no hallada,,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q07,1,"Generated scripts were evaluated for syntactic correctness using binary scoring (0 = invalid, 1 = valid).",8,hallada,8,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q08,0,,7-9,no aplica,,evidencia «Ausencia:…» (no se busca),fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q09,1,"Our framework development relied on knowledge from two experts within a single organization, potentially limiting the diversity of",3; 10,hallada,10,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q10,1,Our agent achieved 206% improvement in output quality (mean: 2.60 versus 0.85) across five scenarios spanning three simulation domains,10,hallada,10,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_ciego,R0220,Q11,1,Future research should address these limitations through: dynamic knowledge integration enabling learning from user feedback,10,hallada,10,sin página en paginas,fddbb203c31013a056f36dc04bac55135171af33c4069041b199b9897f2e2b01
+R3_verificacion,R0220,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+R3_verificacion,R0220,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,28e9629d36e09600076763d69e7b7c1c899b9a853fe86ecb1ef1a37ab54a2bfc
+adjudicacion,R0220,M10,1,Each interview lasted approximately 60-90 minutes and was conducted individually to avoid groupthink effects.,2-3,hallada,2,sin página en paginas,4f4477d4306ea168a4beb1969d3b18f8b34ead05748097cbd2644daeab1b93bd
+adjudicacion,R0220,Q05,1,"we require comprehensive coverage of two distinct, specialized knowledge domains",3; 7-8,hallada,3,sin página en paginas,4f4477d4306ea168a4beb1969d3b18f8b34ead05748097cbd2644daeab1b93bd
+adjudicacion,R0220,Q08,0,,8-9,no aplica,,evidencia «Paráfrasis:…» (no se busca),4f4477d4306ea168a4beb1969d3b18f8b34ead05748097cbd2644daeab1b93bd

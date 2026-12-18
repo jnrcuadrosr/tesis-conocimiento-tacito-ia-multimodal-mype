@@ -1,0 +1,22 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0132,F01,1,Tacit Domain Knowledge Extraction and AI-Driven Learning Framework for Optimization of Factory Operations,p. 1,hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F03,1,"Cincinnati, Cincinnati, OH 45221, USA",p. 1,hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F04,1,SME North American Manufacturing Research Conference (NAMRC 54 2026),línea del registro,hallada,1,sin página en paginas,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F05,1,"To validate the proposed AI framework, we demonstrated a finetuning process for a press-brake operation at Cincinnati Incorporated","p. 1, resumen",hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F06,1,"a press-brake operation at Cincinnati Incorporated, a manufacturer of metal fabrication equipment","p. 1, resumen; p. 8, sec. 4",hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F07,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F08,1,"This paper presents an AI-driven, integrated framework that captures, stores, and leverages tacit domain knowledge to enable adaptive process optimization.","p. 1, resumen",hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F09,1,"The agentic LLM extracts information from unstructured sources (operator notes, machine configuration logs, manuals)","p. 1, resumen; p. 3, sec. 3.1; p. 5, sec. 3.2.3.2",hallada,1,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F10,1,"For the agentic model, we employ the open-source LLaMA 3.1 (8B) as the foundational LLM backbone","p. 4, sec. 3.2.2; p. 5, sec. 3.2.3.3 y 3.3; pp. 6-7, sec. 3.4; p. 12, sec. 4.3",hallada,4,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F11,1,The qualitative and quantitative parameters were validated with structured review sessions across domain experts from CI.,"p. 4, sec. 3.2.1; p. 10, sec. 4.2.2; p. 12, sec. 4.3",hallada,12,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F12,1,cloud repository,"p. 4, sec. 3.2.2; p. 10, sec. 4.2.2",no hallada,,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F12,2,each LLM agent is instantiated locally via OLLAMA,"p. 4, sec. 3.2.2; p. 10, sec. 4.2.2",hallada,4,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F13,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F14,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F15,1,is deployed as an application package within CI,"p. 10, sec. 4.2.2; p. 11, sec. 4.2 Phase II",hallada,10,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F16,1,"The performance of the GNN was evaluated using precision, recall, and F1-score.","p. 4, sec. 3.2.3.1; p. 5, sec. 3.2.3.2-3.2.3.3; pp. 10-11, sec. 4.2.2-4.2; p. 12, sec. 4.3",hallada,11,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F17,1,"The model achieves node-level precision, recall, and mean F1 scores of 0.711, 0.763, and 0.736, respectively.","p. 1, resumen; p. 10, sec. 4.2.2; p. 11, sec. 4.2.3 y 4.2; p. 12, sec. 4.3",hallada,11,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F18,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F19,0,,buscado en pp. 1-13,no aplica,,evidencia «Ausencia:…» (no se busca),434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa
+R2,R0132,F20,1,"graph-grounded alignment mechanisms constrain free-form reasoning; the system remains subject to potential limitations, and cosine-based alignment yields high","p. 3, sec. 3.1; p. 5, sec. 3.2.3.3; p. 8, sec. 3.5; p. 10, sec. 4.2.1-4.2.2; p. 11, sec. 4.2",hallada,8,,434695f7b6da4c4759abca7f61e522784286ff653b4df99e6c194d5cf68f0daa

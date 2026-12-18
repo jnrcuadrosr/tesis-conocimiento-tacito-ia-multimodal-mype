@@ -1,0 +1,89 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0228,F01,1,"Proceedings of the 25th Annual Meeting of the Special Interest Group on Discourse and Dialogue, pages 92–102",p. 1,hallada,1,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F02,1,"September 18–20, 2024",línea del registro,hallada,1,sin página en paginas,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F03,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F04,1,Proceedings of the 25th Annual Meeting of the Special Interest Group on Discourse and Dialogue,línea del registro,hallada,1,sin página en paginas,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F05,1,This work introduces a knowledge graph-based method for managing the knowledge base of a task-oriented dialogue system for industrial,"p. 8, sec. 5",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F06,1,is about CNC programming to manufacture a piece on an IKASMAK 5.1 milling machine,"p. 6, sec. 4.1",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F07,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F08,1,failing to capture the expert human knowledge of the factory that is not documented,"p. 1, sec. 1; p. 4, sec. 3.1",hallada,1,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F08,2,the relevant procedures have been defined by the experts by using an interface designed to simplify,"p. 1, sec. 1; p. 4, sec. 3.1",hallada,4,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F09,1,leveraging spoken natural language interaction,"p. 1, resumen; p. 5, sec. 3.2",hallada,1,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F09,2,a graphical interface has been developed so that it enables the user to indicate their disagreement with the content,"p. 1, resumen; p. 5, sec. 3.2",hallada,5,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F10,1,the GPT-3.5 Turbo model has been adapted through the in-context learning prompting strategy,"p. 6, sec. 3.3; p. 5, fig. 4",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F11,1,"the total of 551 turns were marked as the response from the system was not valid, which triggered an expert review","p. 6, sec. 4.1; p. 5, sec. 3.2",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F12,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F13,1,The language used in this scenario was Spanish.,"p. 6, sec. 4.1; p. 7, sec. 4.2",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F14,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F15,1,The system has been evaluated in two real-world industrial settings,"p. 6, sec. 4; p. 8, sec. 5",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F16,0,,"pp. 6-8, sec. 4, tablas 1-3",no aplica,,evidencia «Paráfrasis:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F17,1,the LLM-based method outperforms the rule-based approach by a 33.5% in terms of fully detected key elements,"pp. 6-8, sec. 4 y 5, tablas 1-3",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F18,1,the time required for the review and update of the knowledge graph has not exceeded 5 hours,"p. 6, sec. 4.1",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F19,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F20,1,"is limited. Due to this, and in order to provide more insights","p. 6, sec. 4; p. 8, sec. 5",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,F20,2,which will be evaluated in a new experimentation task as part of future work.,"p. 6, sec. 4; p. 8, sec. 5",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M02,1,involves not only voice commands but also gestures to indicate the destination,"p. 7, sec. 4.2; p. 5, sec. 3.3",hallada,7,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M03,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M04,1,the GPT-3.5 Turbo model has been adapted through the in-context learning prompting strategy,"p. 6, sec. 3.3",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M05,1,"the total of 551 turns were marked as the response from the system was not valid, which triggered an expert review","pp. 6-7, sec. 4.1, tablas 1-2",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M06,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M07,1,The language used in this scenario was Spanish.,"p. 6, sec. 4.1",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M08,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M09,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M10,1,the time required for the review and update of the knowledge graph has not exceeded 5 hours,"p. 6, sec. 4.1",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M11,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,M12,1,The system has been evaluated in two real-world industrial settings,"p. 8, sec. 5; p. 6, sec. 4.1",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q01,0,,"pp. 6-8, sec. 4, tablas 1-3",no aplica,,evidencia «Paráfrasis:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q02,1,This work focuses on enhancing the operator assistance tasks in the manufacturing industry by leveraging spoken natural language interaction.,"p. 1, resumen y sec. 1; p. 2",hallada,1,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q03,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q04,1,"in order to provide more insights, the LLM-based and rule-based NLU components have been tested in a collaborative bin-picking scenario","p. 6, sec. 4; p. 3, sec. 2",hallada,6,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q05,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q06,1,dialogues have been established with the same start of dialogue and the same end goal,"p. 7, sec. 4.2.1; p. 6, sec. 3.3",hallada,7,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q07,1,"based on these dialogues, the results of the KEE have been analysed for each turn.","pp. 7-8, sec. 4.2.1",hallada,7,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q08,0,,buscado en pp. 6-8,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q09,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q10,1,show that the performance of LLM-based NLU is higher than the rule-based approach by 16%,"p. 8, sec. 5",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R2,R0228,Q11,1,use of LLMs for other modules of the system leads to systems that are easy to maintain over time and to adapt to new scenarios,"p. 8, sec. 5",hallada,8,,498c9a30f0e62fdeb257400eaebbe704d34e258921a7d04f807d3883124d60be
+R3_ciego,R0228,M02,1,involves not only voice commands but also gestures to indicate the destination,7,hallada,7,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,M03,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,M04,1,"More specifically, the GPT-3.5 Turbo model has been adapted through the in-context learning prompting strategy.",6,hallada,6,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,M05,1,"22 of the total of 551 turns were marked as the response from the system was not valid, which triggered an expert review.",6,hallada,6,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,M06,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,M07,1,The language used in this scenario was Spanish.,6,hallada,6,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,M08,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,M09,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,M10,1,the time required for the review and update of the knowledge graph has not exceeded 5 hours,6,hallada,6,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,M11,1,hold invaluable know-how that can significantly contribute to support other,1,hallada,1,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,M12,1,The system has been evaluated in two real-world industrial settings,8,hallada,8,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q01,0,,8,no aplica,,evidencia «Paráfrasis:…» (no se busca),de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q02,1,This work focuses on enhancing the operator assistance tasks in the manufacturing industry by leveraging spoken natural language interaction.,1,hallada,1,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q03,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q04,1,is able to maintain or improve the accuracy of the rule-based approach.,6,hallada,6,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q05,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q06,1,have been established with the same start of dialogue and the same end goal.,7,hallada,7,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q07,1,A total of 74 dialogues were established with a total of 12 different users.,7,hallada,7,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q08,0,,buscado en pp. 6-9,no aplica,,evidencia «Ausencia:…» (no se busca),de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q09,0,,buscado en pp. 1-11,no aplica,,evidencia «Ausencia:…» (no se busca),de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q10,1,"For the second scenario, the addition of feedback interfaces has allowed to improve the existing knowledge graph.",8,hallada,8,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_ciego,R0228,Q11,1,which will be evaluated in a new experimentation task as part of future work,8,hallada,8,sin página en paginas,de6c5278f6a0f219b757ec3edaff807bbc0913c5b553a233fb9b9283b93aa2d1
+R3_verificacion,R0228,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+R3_verificacion,R0228,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,d70378aaac9033ddf0a8e36d310b6e7ba4d514b2d38a3f069954befe74a2bd51
+adjudicacion,R0228,M11,1,experienced operators hold invaluable know-how that can significantly contribute to support other operators,1,hallada,1,sin página en paginas,fab6cb1ec043fe83b653394c041dccc7fd7096077c00ffba4e38b57cd1772839

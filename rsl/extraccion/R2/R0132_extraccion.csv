@@ -1,0 +1,43 @@
+id,campo,valor,paginas,evidencia
+R0132,F01,"Aryal, M. R.; Zeng, Y.; Vadde, K.; Wang, H.; Piatt, E.; Anand, S. Tacit Domain Knowledge Extraction and AI-Driven Learning Framework for Optimization of Factory Operations. Manufacturing Letters, 49 (2026), 1506–1518.",p. 1,"""Tacit Domain Knowledge Extraction and AI-Driven Learning Framework for Optimization of Factory Operations"""
+R0132,F02,2026,línea del registro,"Paráfrasis: el PDF (p. 1) muestra el mismo año, Manufacturing Letters 49 (2026)."
+R0132,F03,Estados Unidos,p. 1,"""Cincinnati, Cincinnati, OH 45221, USA"""
+R0132,F04,Artículo,línea del registro,"El PDF (p. 1) lo presenta como trabajo de congreso publicado en la revista: ""SME North American Manufacturing Research Conference (NAMRC 54 2026)"""
+R0132,F05,Ciencia del diseño,"p. 1, resumen","""To validate the proposed AI framework, we demonstrated a finetuning process for a press-brake operation at Cincinnati Incorporated"""
+R0132,F06,fabricación de maquinaria metalmecánica; operación de prensa plegadora,"p. 1, resumen; p. 8, sec. 4","""a press-brake operation at Cincinnati Incorporated, a manufacturer of metal fabrication equipment"""
+R0132,F07,NI,buscado en pp. 1-13,Ausencia: no informa el tamaño de Cincinnati Incorporated.
+R0132,F08,Tácito ; Experto o de dominio,"p. 1, resumen","""This paper presents an AI-driven, integrated framework that captures, stores, and leverages tacit domain knowledge to enable adaptive process optimization."""
+R0132,F09,Texto ; Otro: datos numéricos de configuración de las máquinas (parámetros antes y después del ajuste),"p. 1, resumen; p. 3, sec. 3.1; p. 5, sec. 3.2.3.2","""The agentic LLM extracts information from unstructured sources (operator notes, machine configuration logs, manuals)"""
+R0132,F10,"Modelo de lenguaje (LLaMA 3.1 (8B), generativo) ; Otro: red neuronal de grafos (GNN) con explicador de subgrafos PGM ; Otro: modelo de embeddings (Qwen3-Embedding-4B) con RAG","p. 4, sec. 3.2.2; p. 5, sec. 3.2.3.3 y 3.3; pp. 6-7, sec. 3.4; p. 12, sec. 4.3","""For the agentic model, we employ the open-source LLaMA 3.1 (8B) as the foundational LLM backbone"""
+R0132,F11,Sí: los expertos de CI responden las preguntas del agente Q&A (humano en el bucle) y validan los parámetros y razonamientos en sesiones de revisión estructurada,"p. 4, sec. 3.2.1; p. 10, sec. 4.2.2; p. 12, sec. 4.3","""The qualitative and quantitative parameters were validated with structured review sessions across domain experts from CI."""
+R0132,F12,Sí,"p. 4, sec. 3.2.2; p. 10, sec. 4.2.2","Límite: modelo local, sin afirmar funcionamiento sin conexión; el servidor está en la universidad y la Fig. 6 (p. 8) muestra un ""cloud repository"". ""each LLM agent is instantiated locally via OLLAMA"""
+R0132,F13,NI,buscado en pp. 1-13,"Ausencia: no declara el idioma del conocimiento capturado. Límite: ejemplos en inglés (Fig. 9, p. 10; Fig. 13, p. 12)."
+R0132,F14,No,buscado en pp. 1-13,Ausencia: no trata el ruido acústico del entorno.
+R0132,F15,Ambos,"p. 10, sec. 4.2.2; p. 11, sec. 4.2 Phase II","El agente Q&A se usó con expertos de CI en su planta; la GNN se evaluó con partición 80/20 de los datos de CI (p. 11). ""is deployed as an application package within CI"""
+R0132,F16,"confidence score (S_c) ; quality metric Q_q: relevance (R), clarity (C), specificity (S) ; cosine similarity ; entailment strength score (E_s) ; precision ; recall ; F1-score ; confusion matrix ; confidence score S'_c","p. 4, sec. 3.2.3.1; p. 5, sec. 3.2.3.2-3.2.3.3; pp. 10-11, sec. 4.2.2-4.2; p. 12, sec. 4.3","""The performance of the GNN was evaluated using precision, recall, and F1-score."""
+R0132,F17,"Agente Q&A: Q_q = 0.84 ± 0.05; R = 0.83 ± 0.06; C = 0.88 ± 0.04; S = 0.79 ± 0.07. Similitud coseno 0.68–0.87; E_s 0.92. GNN: precisión 0.711, recall 0.763, F1 0.736. Con el grafo, S'_c sube a 0.86 ± 0.02 (desde 0.84 ± 0.03). Los autores afirman reducción del tiempo de preparación, sin datos.","p. 1, resumen; p. 10, sec. 4.2.2; p. 11, sec. 4.2.3 y 4.2; p. 12, sec. 4.3","""The model achieves node-level precision, recall, and mean F1 scores of 0.711, 0.763, and 0.736, respectively."""
+R0132,F18,No,buscado en pp. 1-13,Ausencia: no mide el costo ni el esfuerzo de capturar o documentar el conocimiento (la reducción del tiempo de preparación se afirma sin datos).
+R0132,F19,No,buscado en pp. 1-13,Ausencia: no mide la transferencia del conocimiento a otras personas.
+R0132,F20,"La alineación con el grafo restringe el razonamiento libre y la similitud coseno da alta confianza con poca especificidad (riesgo de alucinación); las preguntas carecen de especificidad; pocos datos en los tipos de máquina II, V y VI reducen la precisión; el conocimiento tácito disponible es limitado; los datos propietarios no se publican.","p. 3, sec. 3.1; p. 5, sec. 3.2.3.3; p. 8, sec. 3.5; p. 10, sec. 4.2.1-4.2.2; p. 11, sec. 4.2","""graph-grounded alignment mechanisms constrain free-form reasoning; the system remains subject to potential limitations, and cosine-based alignment yields high"""
+R0132,M02,N,buscado en pp. 1-13,Ausencia: no captura ni procesa habla.
+R0132,M03,N,buscado en pp. 1-13,Ausencia: no captura ni procesa imágenes ni video.
+R0132,M04,E,"p. 12, sec. 4.3; pp. 9-11, sec. 4.2","""the agentic LLM generates a rationale for each possible change and coordinates with the GNN regarding changes to possible tuning parameters"""
+R0132,M05,E,"p. 12, sec. 4.3","Límite: los resultados de la revisión experta son cualitativos (la Fig. 13 compara con el cambio real del experto). ""The alignment shows consistent agreement across expert interpretation, qualitative performance, and qualitative reasoning in small-scale evaluation."""
+R0132,M06,N,buscado en pp. 1-13,Ausencia: no trata el ruido industrial.
+R0132,M07,N,buscado en pp. 1-13,Ausencia: no trata idiomas distintos del inglés.
+R0132,M08,N,buscado en pp. 1-13,Ausencia: no declara el tamaño de la empresa ni trata la micro o pequeña empresa.
+R0132,M09,D,"p. 4, sec. 3.2.2","Modelo local sin afirmar evaluación sin conexión. ""each LLM agent is instantiated locally via OLLAMA"""
+R0132,M10,D,"p. 5, sec. 3.2.3.2","Se diseña para reducir el esfuerzo del experto, sin medirlo. ""an empirical range chosen to optimize the gathering of tacit knowledge while minimizing operator fatigue and interaction time"""
+R0132,M11,D,"p. 2, sec. 1","Límite: solo menciona la transferencia de habilidades como problema; no la mide. ""most modern factory operations remain limited in their ability to capture and store operator intelligence and face challenges with tacit knowledge-based skill transfer"""
+R0132,M12,E,"p. 10, sec. 4.2.2","""In total, over a period of 2 months, 30 press-brake machines interacted with the Q&A agent and generated 138 targeted questions across all machine types."""
+R0132,Q01,1,"p. 8, sec. 4","""The AI-driven learning framework is validated through a case study on a press-brake machine at Cincinnati Incorporated (CI)."""
+R0132,Q02,1,"p. 1, resumen","""As these skilled operators retire, the loss of tacit expertise in factory operation widens the gap in process optimization and leads to inefficiencies."""
+R0132,Q03,1,"p. 8, sec. 4; p. 10, sec. 4.2.2","""Cincinnati Inc., located in Harrison, OH, specializes in the manufacture of press brakes, lasers, and plasma cutting machines."""
+R0132,Q04,1,"p. 8, sec. 4","""The AI framework was evaluated in the CI case to demonstrate the feasibility and applicability of an AI system in a real factory setting."""
+R0132,Q05,0,buscado en pp. 1-13,Ausencia: no explica cómo ni por qué se eligieron los expertos de CI ni las 30 máquinas del agente Q&A.
+R0132,Q06,1,"p. 12, sec. 4.3; p. 11, sec. 4.2.3","Comparador: modelo o sistema base. Límite: compara el LLM agéntico sin y con el grafo GNN sobre los mismos datos, solo con la puntuación de confianza. ""It is found that with the addition of graph-based bounded realism, the confidence score"""
+R0132,Q07,1,"p. 4, sec. 3.2.3.1; p. 5, sec. 3.2.3.2","""The Q&A agent uses three primary inputs: the before-state configuration, the after-state configuration, and the operational log file."""
+R0132,Q08,1,"p. 7, sec. 3.4.4; p. 11, sec. 4.2; p. 12, sec. 4.3","""The datasets for the graphs are split into 80% training and 20% validation."""
+R0132,Q09,0,buscado en pp. 1-13,Ausencia: los autores no examinan su propio papel ni su posible sesgo al evaluar su artefacto.
+R0132,Q10,0,"buscado en pp. 1, 10-13","Límite: Ausencia: la conclusión de reducción del tiempo y del costo de preparación no se apoya en datos presentados."
+R0132,Q11,1,"pp. 12-13, sec. 5","""We will validate the PGM-based subgraph explanations against expert expectations across a more comprehensive set of targets."""

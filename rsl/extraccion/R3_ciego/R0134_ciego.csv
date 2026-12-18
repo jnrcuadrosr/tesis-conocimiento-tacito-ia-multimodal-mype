@@ -1,0 +1,23 @@
+id,campo,valor,paginas,evidencia
+R0134,M02,D,5,"""The input data was created by writing an unstructured text that contains assembly instructions (simulating instructions that could be extracted from an instruction video)."""
+R0134,M03,D,2,"Límite: imagen y video solo mencionados como fuentes posibles; la evaluación usa solo texto. ""Information for instructions may be visual (images, videos), or text-based"""
+R0134,M04,E,6,"Límite: evaluación cualitativa de la salida sobre un único conjunto de ejemplo. ""Given the input text (Fig. 4), the model outputs concise instructions, that follow a stepwise format, therefore succeeding in reducing unnecessary text."""
+R0134,M05,D,8,"Límite: evaluadores humanos propuestos como trabajo futuro, sin decir que sean expertos del dominio. ""we propose to obtain evaluations by utilizing both human evaluators and existing LLM based validators as a future direction"""
+R0134,M06,N,buscado en pp. 1-10,Ausencia: no trata el ruido acústico del entorno
+R0134,M07,N,buscado en pp. 1-10,Ausencia: no declara el idioma del conocimiento capturado ni trata idiomas distintos del inglés
+R0134,M08,N,buscado en pp. 1-10,Ausencia: no trata el tamaño de empresa ni micro o pequeñas empresas
+R0134,M09,D,5,"""because it would allow the model to be run locally and it would not put any private company data at risk"""
+R0134,M10,D,7,"Los autores afirman, sin medirlo: ""The pipeline only requires some (spoken) text from a person that explains how to do the assembly and the one-off cost of creating the ontology."""
+R0134,M11,D,1,"""To help new employees work independently quicker"""
+R0134,M12,D,8,"""a first step towards a more elaborate investigation of our approach in a more dynamic, real-world manufacturing environment"""
+R0134,Q01,1,5,"""To test our pipeline, we have created an example implementation using the TurtleBot Burger Robot [26] assembly instructions as our dataset."""
+R0134,Q02,1,2,"""Our contribution is threefold: (1) we apply an LLM to generate step-by-step instructions from unstructured instruction text"""
+R0134,Q03,1,5,"""The input data was created by writing an unstructured text that contains assembly instructions (simulating instructions that could be extracted from an instruction video)."""
+R0134,Q04,0,buscado en pp. 1-10,Ausencia: el diseño (demostración con un único ejemplo y observaciones) no permite medir la mejora de la corrección que se plantea y no se justifica la elección del diseño de evaluación
+R0134,Q05,0,buscado en pp. 1-10,Ausencia: no se explica por qué se eligió el conjunto de instrucciones TurtleBot ni cómo se seleccionaron los fragmentos de entrada
+R0134,Q06,0,buscado en pp. 1-10,Ausencia: no hay condición de comparación probada en la misma tarea con resultados informados
+R0134,Q07,0,buscado en pp. 1-10,Ausencia: no se definen medidas de la evaluación
+R0134,Q08,0,buscado en pp. 1-10,Ausencia: no se describe un proceso de análisis ni se presentan datos suficientes para sostener los hallazgos
+R0134,Q09,0,buscado en pp. 1-10,Ausencia: los autores no examinan su propio papel ni su posible sesgo (redactan ellos mismos el texto de entrada y evalúan su propio artefacto)
+R0134,Q10,0,buscado en pp. 1-10,Ausencia: conclusiones (aumento de la corrección y mejora sobre la ingeniería manual) sin resultados medidos que las sostengan
+R0134,Q11,1,8,"""The work presented in this paper can also be a solid foundation for other types of applications, such as a Q&A system"""

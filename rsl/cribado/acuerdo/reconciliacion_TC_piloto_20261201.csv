@@ -1,0 +1,3 @@
+id,decision_R1,decision_R2,prevalece,decision_final,codigo_final,motivo_X
+R0129,Incluir,Excluir IC1,R2,Excluir,IC1,"Reconciliado por R1 tras releer el texto (01/12/2026): prevalece R2. Digitaliza diagramas de mantenimiento con YOLOv8 y OCR (visión clásica); los VLM solo son línea base, no el método propuesto."
+R0324,Incluir,Excluir EC1,R2,Excluir,EC1,Reconciliado por R1 tras releer el texto (01/12/2026): prevalece R2. Dataset y benchmark de visión para reconocer pasos de ensamblaje y errores en video; no captura ni transfiere conocimiento experto.

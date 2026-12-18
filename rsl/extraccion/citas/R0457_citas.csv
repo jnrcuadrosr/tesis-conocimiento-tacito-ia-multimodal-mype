@@ -1,0 +1,85 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0457,F01,1,"Unlocking Tacit Knowledge in Industrial Production: Exploring Barriers, Practices, and LLM-Driven Potentials for Knowledge Management",p. 1,hallada,1,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F02,1,Proceedings of the 59th Hawaii International Conference on System Sciences | 2026,línea del registro,hallada,1,sin página en paginas,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F03,1,Kempten University of Applied Sciences,"p. 1; pp. 3-4, sec. 3.3",hallada,"1, 4",,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F04,1,Proceedings of the 59th Hawaii International Conference on System Sciences | 2026,línea del registro,hallada,1,sin página en paginas,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F05,1,"this study adopts a DSR approach (Hevner et al., 2004; Peffers et al., 2007)","p. 3, sec. 3; p. 9, sec. 6",hallada,3,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F06,1,Workshop 1 had 13 senior managers from nine German manufacturers and technology providers,"p. 3, sec. 3.2",hallada,3,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F07,0,,"p. 3, tabla 1; p. 4, tabla 2",no aplica,,evidencia «Paráfrasis:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F08,1,much of the knowledge is tacitly gained through years of hands-on experience rather than formal documentation,"p. 1, resumen",hallada,1,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F09,1,"a capture Layer (speech-to-text, dialog-based input, manual ingestion)","p. 9, sec. 5",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F10,1,"By integrating voice capture, GenAI-enhanced retrieval, and embedded training, the artifact aligns with practitioner needs","p. 9, sec. 5",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F11,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F12,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F13,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F14,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F15,1,The subsequent steps of demonstration and evaluation have not yet been conducted.,"p. 9, sec. 6",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F16,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F17,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F18,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F19,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,F20,1,"The sample size, while diverse, was limited to German companies and mid-to-senior management levels.","p. 9, sec. 6",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M02,1,"By integrating voice capture, GenAI-enhanced retrieval, and embedded training, the artifact aligns with practitioner needs","p. 9, sec. 5",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M03,1,"Participants proposed multiple methods, including recording voice/video, GenAI-supported dialog systems, and automated transcription tools","p. 8, sec. 4.6",hallada,8,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M04,1,this section synthesizes actionable system-level implications for developing LLM-based KM tools tailored to industrial production environments,"p. 8, sec. 5",hallada,8,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M05,1,Implementing such a LLM-supported KM requires clear roles (ownership for content quality and model curation),"p. 9, sec. 6",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M07,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M08,0,,"p. 3, tabla 1; p. 4, tabla 2",no aplica,,evidencia «Paráfrasis:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M09,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M10,1,offer low-friction ways to externalize tacit knowledge,"p. 7, sec. 4.5",hallada,7,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M11,1,"accelerating workforce development and reducing onboarding effort via self-paced, automated support","p. 7, sec. 4.5",hallada,7,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,M12,1,"future work will pilot the artifact, evaluate the designed artifact in real-world settings and refine governance mechanisms","p. 10, sec. 7",hallada,10,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q01,1,we first clustered the total of 71 qualitative responses to Q1 collected across the two workshop sessions,"p. 4, sec. 4.1",hallada,4,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q02,1,"This study aims to address this gap by identifying core barriers, current practices, and high-potential use cases for LLM-supported KM in manufacturing.","p. 1, sec. 1",hallada,1,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q03,1,Workshop 1 had 13 senior managers from nine German manufacturers and technology providers (Table 1).,"p. 3, sec. 3.2",hallada,3,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q04,1,Workshops were chosen because they allow for interactive joint development of results,"p. 3, sec. 3.1",hallada,3,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q05,1,The companies were recruited via research partnerships to ensure sectoral diversity.,"p. 3, sec. 3.2",hallada,3,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q07,1,Participants were asked in Q4 to rate the overall perceived usefulness of LLMs for KM on a ten-point Likert scale.,"p. 4, tabla 3; p. 6, sec. 4.4",hallada,6,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q08,1,"Due to the diverse and context-specific answers, an inductive coding approach was applied.","p. 4, sec. 3.4",hallada,4,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q09,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q10,1,The key barriers to sustainable knowledge retention (RQ1) addressed in Section 4.1 confirm known barriers,"p. 9, sec. 6",hallada,9,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R2,R0457,Q11,1,Future work should also involve frontline workers more directly and consider broader organizational and cultural dynamics.,"p. 10, sec. 7",hallada,10,,bd129b7f3c26597758b91ca62ebcd812461fa81d86fc5b0d5b5abd61154e8582
+R3_ciego,R0457,M02,1,"By integrating voice capture, GenAI-enhanced retrieval, and embedded training, the artifact aligns with practitioner needs",9,hallada,9,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,M03,1,"including recording voice/video, GenAI-supported dialog systems, and automated transcription tools",8,hallada,8,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,M04,1,The subsequent steps of demonstration and evaluation have not yet been conducted.,9,hallada,9,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,M05,1,a LLM-supported KM requires clear roles (ownership for content quality and model curation),9,hallada,9,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,M06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,M07,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,M08,0,,3-4,no aplica,,evidencia «Paráfrasis:…» (no se busca),3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,M09,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,M10,0,,8,no aplica,,evidencia «Paráfrasis:…» (no se busca),3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,M11,1,The proposed artifact addresses the top-ranked use cases: training and onboarding (C1),9,hallada,9,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,M12,1,"future work will pilot the artifact, evaluate the designed artifact in real-world settings and refine governance mechanisms",10,hallada,10,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q01,1,"First, all free-text responses were transcribed and anonymized.",4,hallada,4,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q02,1,"This study aims to address this gap by identifying core barriers, current practices, and high-potential use cases for LLM-supported KM in manufacturing.",1,hallada,1,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q03,1,Workshop 1 had 13 senior managers from nine German manufacturers and technology providers (Table 1).,3,hallada,3,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q04,1,Workshops were chosen because they allow for interactive joint development of results,3,hallada,3,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q05,1,The companies were recruited via research partnerships to ensure sectoral diversity.,3,hallada,3,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q06,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q07,0,,4,no aplica,,evidencia «Paráfrasis:…» (no se busca),3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q08,1,"Due to the diverse and context-specific answers, an inductive coding approach was applied.",4,hallada,4,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q09,0,,buscado en pp. 1-10,no aplica,,evidencia «Ausencia:…» (no se busca),3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q10,1,"This study set out to answer three RQs on barriers (RQ1), use cases (RQ2), and design implications (RQ3)",9,hallada,9,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_ciego,R0457,Q11,1,We extend the state of the art by addressing the active extraction and preservation of tacit knowledge by designing a dedicated artifact.,9,hallada,9,sin página en paginas,3960474cc63ff0ed48c8c56fe84e3a61f4b07e87bf4b014d87d26c5df2413963
+R3_verificacion,R0457,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2
+R3_verificacion,R0457,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,ef3619ea427b3c662247922824a4b76aa9af8e721c345121c448abbe35f1ada2

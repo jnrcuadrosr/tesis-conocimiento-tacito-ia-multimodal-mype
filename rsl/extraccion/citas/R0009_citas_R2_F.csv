@@ -1,0 +1,21 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0009,F01,0,,p. 1,no aplica,,evidencia «Paráfrasis:…» (no se busca),0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F02,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F03,1,"64287 Darmstadt, Germany","p. 1, afiliación",hallada,1,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F04,0,,línea del registro,no aplica,,evidencia «Paráfrasis:…» (no se busca),0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F05,1,The research objective of this paper is to develop and evaluate a modular Retrieval Augmented Generation (RAG),"p. 2, sec. 1.2",hallada,2,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F06,1,integrated into a human-machine interface (HMI) of a CNC machine tool,"p. 1, resumen",hallada,1,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F07,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F08,1,"capturing, retaining, and scaling machine-specific expert knowledge","p. 1, resumen",hallada,1,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F09,1,"integrates machine-specific information from technical documents (e.g., operational manuals), protocols, and two synthetic production datasets","p. 5, sec. 4.1",hallada,5,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F10,1,The modular RAG-based LLM was implemented using LLaMA (LLaMA 3.1-8B),"p. 4, sec. 4.1; p. 3, sec. 3.1; p. 4, sec. 3.4",hallada,4,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F11,1,"The generated answer provides the Conversation Points to the user, who can override the decision of the system and remove or retain the conversation","p. 4, sec. 3.2 y 3.3",hallada,4,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F12,1,The LLM can either be accessed through RESTful APIs or can be accessed locally.,"p. 4, sec. 3.4",hallada,4,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F13,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F14,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F15,1,"To simulate conversations to enrich the Dynamic Memory, data points from the datasets were adapted as conversations.","p. 5, sec. 4.1",hallada,5,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F16,1,"Recall@k with k=5 (R@5) is used, while the quality of the answer is assessed using the Retrieval-Augmented Generation Assessment Suite","p. 5, sec. 4.2 y 5",hallada,5,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F17,0,,"p. 5, sec. 5, Tabla 5",no aplica,,evidencia «Paráfrasis:…» (no se busca),0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F18,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F19,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee
+R2,R0009,F20,1,the current implementation is limited in terms of long-term usage and large-scale deployment in the manufacturing environment,"p. 6, sec. 6; p. 5, sec. 4.3 y 5",hallada,6,,0571db5becaf584a46c77e4a166fc072dfd004ddbd2faf0d2227d017406654ee

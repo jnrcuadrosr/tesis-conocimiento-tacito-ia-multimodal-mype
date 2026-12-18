@@ -1,0 +1,6 @@
+id,decision,criterio,motivo,evidencia,paginas_leidas
+R0361,Excluir,EC1,"Límite: recomendador de outfits para consumidores; base de conocimiento desde libros y tendencias, no captura de saber experto reutilizable; contexto de moda minorista, no manufactura.","p. 1, Abstract e Introd.; p. 3-5, sec. 3-4; p. 10, App. B.1","1-10"
+R0375,Excluir,IC2,"Límite: LLM extrae flujos y saber experto de tickets históricos (captura válida), pero contexto es soporte técnico de nube TI, no manufactura ni mantenimiento industrial.","p. 2, sec. 2.1; p. 3, sec. 2.4; p. 5, sec. 3.1.1; p. 11, App. A","1-12"
+R0387,Excluir,EC1,"Reconocimiento automático de SignWriting con visión por computador; no captura conocimiento experto/tácito y no hay contexto industrial. Título del PDF abreviado, mismo trabajo.","p. 1, Abstract; p. 14-16, sec. 5; p. 21-22, sec. 7","1-25"
+R0390,Excluir,EC1,"Límite: chatbot RAG con Llama 3.2 sobre documentos institucionales existentes de soporte técnico TI; no elicita ni captura saber de expertos.","p. 2, Resumen; p. 7-8, Comprensión de datos; p. 21, Conclusiones","1-24"
+R0458,Incluir,,"Límite: marco RAG/LLM para capturar conocimiento tácito de técnicos veteranos en pyme manufacturera (entrevistas, video); caso aplicado con KPI, evidencia empírica débil.","p. 1, Abstract; p. 5-7, sec. 4-5; p. 7-8, sec. 6","1-10"

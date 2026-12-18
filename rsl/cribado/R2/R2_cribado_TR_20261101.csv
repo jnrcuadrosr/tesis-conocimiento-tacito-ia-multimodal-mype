@@ -1,0 +1,459 @@
+id,decision,criterio,motivo
+R0001,Excluir,EC2,Chatbot para administración de investigación universitaria; contexto de oficina sin componente manufacturero
+R0002,Excluir,EC1,"Reparación de errores de compilación de contratos inteligentes; conocimiento de documentación, no experiencia humana capturada"
+R0003,Excluir,EC3,"Artículo de perspectiva sobre IA en ingeniería química, sin método ni artefacto evaluado"
+R0004,Excluir,EC1,QA de seguridad minera con LLM ajustado; no captura conocimiento experto humano
+R0005,Excluir,EC1,"Generación de aserciones desde especificaciones de PLC; verificación de software, no captura de pericia"
+R0006,Excluir,EC1,LLM extrae información de documentos técnicos para modelado de sistemas; no captura pericia humana
+R0007,Dudoso,,LLM asiste modelado de procesos en manufactura que requiere conocimiento experto; no queda claro si captura pericia
+R0008,Incluir,,LLM identifica y acumula conocimiento tácito de inspectores de puentes para transferirlo a novatos
+R0009,Incluir,,Sistema RAG con LLM para retener conocimiento experto de operarios de máquinas CNC en producción
+R0010,Dudoso,,"Diagnóstico de fallas con LLM, casos históricos y SOP; contexto de operaciones de software dudoso"
+R0011,Dudoso,,"Marco conceptual GenAI-SECI para conocimiento tácito en MRO aeronáutico; derivado de revisión, sin evaluación empírica"
+R0012,Excluir,EC1,Predicción de genotoxicidad por espectrometría de masas; no trata captura de conocimiento
+R0013,Incluir,,Asistente multimodal con LLM y RAG sobre casos históricos para diagnóstico en máquinas herramienta; cubre brechas de pericia
+R0014,Excluir,EC4,Gestión de conocimiento móvil en mantenimiento ferroviario sin componente de IA
+R0015,Excluir,EC1,Optimización evolutiva con aprendizaje por refuerzo; sin captura de conocimiento
+R0016,Dudoso,,Generadores de imágenes IA para instrucciones de ensamblaje en pymes; captura de pericia poco clara
+R0017,Excluir,EC1,"LLM genera mapeos para grafos de inventario de manufactura; integración de datos, no pericia"
+R0018,Excluir,EC1,Marco conceptual para personalizar instrucciones de ensamblaje con LLM; no captura conocimiento experto
+R0019,Excluir,EC1,Sistema QA sobre políticas del mercado eléctrico; no captura pericia humana
+R0020,Dudoso,,Flujo con captura de conocimiento artesanal e IA generativa en prendas de lana; rol de la IA en captura incierto
+R0021,Incluir,,Copiloto industrial multimodal que captura conocimiento tácito experto desde video y señales
+R0022,Excluir,EC2,Generación de ejercicios de gramática inglesa; contexto educativo
+R0023,Dudoso,,RAG con LLM transforma conocimiento de diseño disperso en indicadores modulares; captura de pericia ambigua
+R0024,Excluir,EC2,Extracción de rutas clínicas desde guías; contexto de salud
+R0025,Excluir,EC1,Detección de anomalías zero-shot con VLM; detección de defectos
+R0026,Dudoso,,LLM con RAG sobre SOP y protocolos en manufactura; no claro si captura pericia humana
+R0027,Incluir,,LLM y RAG transforman conocimiento de expertos en tolerancias en reglas ejecutables de grafo
+R0028,Incluir,,Plataforma para evaluar ASR en captura de conocimiento industrial en Industria 4.0
+R0029,Excluir,EC1,Diagnóstico de fallas con datos de sensores y aprendizaje profundo; mantenimiento predictivo
+R0030,Excluir,EC1,LLM convierte procedimientos de literatura en protocolos robóticos; sin pericia humana capturada
+R0031,Dudoso,,Arquitectura LLM con conocimiento externo para gestión de conocimiento industrial; contexto y captura poco claros
+R0032,Dudoso,,LLM sobre bitácoras y reportes de técnicos para mantenimiento predictivo; foco en predicción
+R0033,Excluir,EC1,Asistente LLM para asignar cuotas de carbono; política ambiental sin captura de pericia
+R0034,Incluir,,LLM fundamentado en conocimiento de mantenimiento elicitado por Delphi y FMEA para diagnóstico robótico
+R0035,Excluir,EC2,Asistente de crítica de diseño para educación; contexto educativo
+R0036,Incluir,,LLM construye grafo de conocimiento desde conocimiento experto para diagnóstico de motores diésel marinos
+R0037,Excluir,EC1,Clasificación robótica de baterías por visión; sin captura de conocimiento
+R0038,Excluir,EC2,"Proyecto educativo intercultural sobre bambú, sin IA"
+R0039,Incluir,,Captura de conocimiento tácito de operarios con grafo de comportamiento y LLM en línea de producción
+R0040,Dudoso,,Asistente conversacional entrenado con SOP para capacitación industrial; trabajo en curso
+R0041,Dudoso,,LLM extrae información de notas de inspección de técnicos; foco en cuantificar degradación
+R0042,Incluir,,PLN externaliza conocimiento experto de discusiones en requisitos para simulación de producción
+R0043,Incluir,,Copiloto LLM con manuales y experiencia de soldadura para formalizar pericia en astillero
+R0044,Dudoso,,LLM ajustado con registros de mantenimiento y manuales expertos; foco en precisión diagnóstica
+R0045,Excluir,EC1,LLM traduce solicitudes de cambio de software de control; no captura pericia
+R0046,Incluir,,Formaliza conocimiento procedimental tácito del teñido artesanal con modelos multimodales
+R0047,Dudoso,,Marco conceptual que codifica conocimiento estético tácito de soldadores; IA no generativa ni lenguaje
+R0048,Excluir,EC1,Análisis de partículas de desgaste con VLM; clasificación para mantenimiento predictivo
+R0049,Excluir,EC1,Optimización de recuperación RAG con aprendizaje por refuerzo para diagnóstico; no captura pericia
+R0050,Dudoso,,Recuperación multimodal y conversacional de planos para cotizar en pyme manufacturera; reduce dependencia de pericia
+R0051,Dudoso,,LLM con reglas expertas de documentación de mantenimiento para diagnóstico de motores
+R0052,Incluir,,IA generativa convierte conocimiento tácito de textos de mantenimiento en conocimiento explícito
+R0053,Dudoso,,"IA multimodal extrae pares falla-síntoma de manuales; fuente documental, no pericia humana directa"
+R0054,Excluir,EC1,LLM genera instrucciones de ensamblaje desde CAD; sin pericia humana capturada
+R0055,Dudoso,,LLM especializados en compuestos y operación de equipos; captura de pericia poco clara
+R0056,Excluir,EC1,Capacitación en realidad virtual para equipos biofarmacéuticos; no trata captura de conocimiento
+R0057,Excluir,EC1,IA generativa mejora instrucciones de seguridad desde requisitos; sin pericia humana capturada
+R0058,Excluir,EC1,Asistente RAG sobre regulaciones de certificación porcina; no captura pericia
+R0059,Excluir,EC1,LLM genera formulaciones de optimización para distribución de equipos; no captura conocimiento
+R0060,Excluir,EC1,Marco de riesgos laborales de IA; no trata captura de conocimiento
+R0061,Excluir,EC1,Agente LLM para decisiones sobre emisiones de carbono; no captura pericia
+R0062,Excluir,EC1,Diagnóstico de fallas en infraestructura LMaaS con SOP; no captura pericia humana
+R0063,Incluir,,Sistema MR con LLM y visión para transferir conocimiento tácito de alfarería
+R0064,Dudoso,,Sistema multiagente LLM transfiere conocimiento experto en interpretación de registros de pozos; contexto dudoso
+R0065,Excluir,EC1,Generación de SOP de laboratorio desde manuales y literatura; sin pericia humana capturada
+R0066,Excluir,EC1,"RAG sobre manuales SOP de sistemas MES; recuperación documental, no captura de pericia"
+R0067,Excluir,EC2,Diagnóstico de ECG con LLM; contexto de salud
+R0068,Excluir,EC4,Modelado de movimientos oculares expertos para aprender SOP sin IA
+R0069,Dudoso,,LLM construye grafo de conocimiento multimodal del proceso de flotación; fuente de pericia incierta
+R0070,Incluir,,Agente LLM con grafos semánticos para retener conocimiento tácito en mantenimiento industrial
+R0071,Excluir,EC1,Agentes LLM preparan reuniones Kaizen; no captura pericia
+R0072,Excluir,EC1,LLM y modelado por escenarios para software de juego; no captura conocimiento
+R0073,Excluir,EC1,Benchmark de agentes LLM en redes ópticas; no captura pericia
+R0074,Excluir,EC1,Copiloto láser que compila manuales en guías de ensamblaje; sin pericia humana capturada
+R0075,Excluir,EC1,Predicción de variables de proceso con grafo derivado por LLM; soft sensing
+R0076,Excluir,EC1,Pronóstico de series temporales con LLM ligeros; sin captura de conocimiento
+R0077,Incluir,,Compara ajuste fino y RAG con datos de conocimiento tácito de trabajadores jubilados y manufactura
+R0078,Dudoso,,Agentes LLM con conocimiento experto de árboles de eventos para mantenimiento nuclear de emergencia
+R0079,Excluir,EC1,Análisis de sentimiento con LLM; sin captura de conocimiento
+R0080,Excluir,EC2,Trabajo docente con IA generativa; contexto educativo
+R0081,Dudoso,,LLM mide similitud de tareas desde SOP para formación en manufactura de HVAC
+R0082,Excluir,EC1,Estudio de juego infantil y musicalidad; sin captura de conocimiento ni IA
+R0083,Excluir,EC1,Generación agéntica de Asset Administration Shell; no captura pericia
+R0084,Excluir,EC1,Programación de máquinas de obleas con aprendizaje por refuerzo; control de proceso
+R0085,Incluir,,LLM capturan y codifican conocimiento tácito de personal experto en empresa eléctrica
+R0086,Dudoso,,Artefactos de diseño HCI para incorporar conocimiento tácito experto en agentes GenAI de sistemas eléctricos
+R0087,Excluir,EC1,Detección de defectos en obleas con modelo multimodal; detección de defectos
+R0088,Excluir,EC1,Integración segura de LLM en control de procesos; control de proceso
+R0089,Incluir,,Reconocimiento de voz para adquirir conocimiento tácito de empleados de servicio en manufactura
+R0090,Excluir,EC1,Control de drones por comandos de voz; comandos a máquinas
+R0091,Excluir,EC2,Plataforma de gestión empresarial y colaboración de oficina
+R0092,Dudoso,,IA generativa para SOP en fábrica de aprendizaje con estudiantes; captura de pericia poco clara
+R0093,Excluir,EC1,Control de robot por prompting multimodal; no captura conocimiento experto
+R0094,Excluir,EC1,Detección de anomalías industriales con MLLM; no es captura de conocimiento
+R0095,Excluir,EC1,Búsqueda de arquitecturas neuronales; sin captura de conocimiento experto
+R0096,Excluir,EC1,Limpieza de datos y predicción de costos de mantenimiento; no captura conocimiento
+R0097,Excluir,EC1,Sensores virtuales probabilísticos; control de proceso sin captura de conocimiento
+R0098,Excluir,EC1,LLM para ensamblaje robótico de manualidades; no captura conocimiento humano
+R0099,Incluir,,Explicita conocimiento tácito visual de inspectores de soldadura con LLM y grafo cognitivo
+R0100,Dudoso,,Plano de sistema con externalización de conocimiento asistida por LLM en pymes CNC; sin evaluación
+R0101,Dudoso,,"Asistente KG+LLM para conocimiento de manufactura; fuente principal son documentos, no expertos"
+R0102,Dudoso,,"LLM traduce conocimiento experto de ingeniería a reglas; datos sintéticos, contexto difuso"
+R0103,Excluir,EC1,Grafo de conocimiento de patentes; no captura conocimiento de expertos
+R0104,Excluir,EC1,Revisión sobre generación de casos de prueba de software; no es captura de conocimiento
+R0105,Incluir,,Diagnóstico de fallas CNC con LLM y grafo que organiza conocimiento experiencial
+R0106,Excluir,EC2,Calidad de reseñas en comercio electrónico; sin componente de manufactura
+R0107,Excluir,EC1,Estimación de mapas de radio en fábricas; no captura conocimiento experto
+R0108,Incluir,,LLM genera árboles de diagnóstico desde FMEA con verificación experta en mantenimiento
+R0109,Excluir,EC1,Agentes LLM para telemetría de invernadero; no captura conocimiento experto humano
+R0110,Dudoso,,"Extracción con LLM de grafos de conocimiento procedimental desde textos, incluidos manuales de mantenimiento"
+R0111,Excluir,EC1,Conversión de documentos de ingeniería a formatos estructurados; no captura pericia
+R0112,Dudoso,,KG+RAG desde manuales y anotaciones de mecanizado CNC; dudosa captura de pericia humana
+R0113,Excluir,EC1,Mejora de consultas de mantenimiento con modelos 3D; no captura conocimiento
+R0114,Excluir,IC1,Encuesta sobre prácticas de gestión del conocimiento; no propone método de IA
+R0115,Dudoso,,Chatbot RAG para impresión EHD y transferencia de conocimiento; fuente del conocimiento no clara
+R0116,Incluir,,Mensajes de voz con conocimiento tácito de inspectores y LLM en mantenimiento eléctrico
+R0117,Excluir,EC2,Análisis de riesgo de transacciones financieras; fuera de contexto
+R0118,Excluir,EC1,Detección de anomalías en inspección aeronáutica con LVLM; no es captura de conocimiento
+R0119,Excluir,EC4,Representación del tejido antiguo mediante performance; sin método de IA de captura
+R0120,Excluir,EC1,Instrucciones de ensamblaje generadas por LLM para accesibilidad; no captura pericia
+R0121,Excluir,EC1,Reprogramación de horarios por lenguaje natural; no captura conocimiento tácito
+R0122,Excluir,EC1,Chatbot privado con LLM abiertos para pymes; sin captura de conocimiento experto
+R0123,Incluir,,RAG sobre registros de mantenimiento CMMS validado por expertos en planta
+R0124,Excluir,EC2,Generación de preguntas médicas con ChatGPT; educación médica
+R0125,Excluir,EC2,Evaluación de ciberriesgo con LLM; sin componente de manufactura
+R0126,Dudoso,,Grafo causal desde documentos técnicos de expertos en producción de chips con LLM
+R0127,Dudoso,,Convierte videos instructivos de reparación en diálogos experto-novato con LLM
+R0128,Excluir,EC1,Detección de fallas CNC con VLM; no captura conocimiento experto
+R0129,Dudoso,,Extracción de conocimiento procedimental de diagramas de mantenimiento; IA no generativa
+R0130,Excluir,EC1,Obra artística con paletas generadas por IA; no captura conocimiento artesanal
+R0131,Excluir,EC1,Optimización de líneas de ensamblaje con LLM y DRL; no captura conocimiento
+R0132,Incluir,,LLM agéntico captura conocimiento tácito de operadores de plegadora en fábrica
+R0133,Incluir,,LLM para preservar y transferir conocimiento tácito en mantenimiento de líneas vivas
+R0134,Dudoso,,"Generación de instrucciones de trabajo con LLM, RAG y ontología; fuente experta no clara"
+R0135,Excluir,EC1,Programación de robots desde lenguaje natural; no captura conocimiento experto
+R0136,Excluir,EC1,Medición de humedad con visión; control de proceso sin IA generativa de captura
+R0137,Excluir,EC1,Comunicación multimodal humano-robot; sin captura de conocimiento
+R0138,Excluir,EC1,Configuración automática de laminado con LLM; no captura conocimiento humano
+R0139,Excluir,EC1,Descubrimiento de proxies para NAS con LLM; fuera del tema
+R0140,Excluir,EC2,Realidad virtual para patrimonio cultural y turismo; sin componente de manufactura
+R0141,Excluir,EC1,LLM para análisis de ciclo de vida; no captura pericia humana
+R0142,Excluir,EC1,Ajuste de parámetros de microrredes con LLM; no captura conocimiento
+R0143,Excluir,EC1,Caza de amenazas informáticas con LLM; no captura conocimiento experto
+R0144,Excluir,EC4,Instalación museística de gestos de soplado de vidrio sin IA de lenguaje
+R0145,Excluir,EC1,Etiquetado de fallas en informes eléctricos; tarea de clasificación sin captura de pericia
+R0146,Excluir,EC1,Percepción de video industrial para defectos; no captura conocimiento
+R0147,Excluir,EC1,Exploración autoetnográfica de bordado con IA generativa; no captura pericia
+R0148,Dudoso,,LLM integra conocimiento de registros de mantenimiento en diagnóstico; borde con predictivo
+R0149,Excluir,EC1,Maximización de influencia en redes sociales; fuera del tema
+R0150,Excluir,EC1,Manipulación robótica de cuerpos blandos; no captura conocimiento experto
+R0151,Excluir,EC1,Agentes LLM para planificación de producción; no captura pericia humana
+R0152,Incluir,,RAG cruzado con videos y elicitación de artesanos vidrieros para transferir conocimiento tácito
+R0153,Excluir,EC1,Interfaz de control multirrobot; sin captura de conocimiento
+R0154,Excluir,EC1,Sistema de realidad aumentada para ensamblaje; sin IA de captura
+R0155,Excluir,EC1,Detección de defectos en manufactura aditiva con LLM
+R0156,Dudoso,,"Asistente RAG para ingeniería de confiabilidad; prueba de concepto, captura experta incierta"
+R0157,Dudoso,,Documentación ontológica de conocimiento experto en construcción aditiva con LLM
+R0158,Excluir,EC1,Generación de mapeos para grafos de inventario; no captura pericia humana
+R0159,Dudoso,,Repositorio de conocimiento experto con LLM para diseño de frenos aeronáuticos
+R0160,Excluir,EC1,Aprendizaje federado para seguridad urbana; no captura conocimiento
+R0161,Excluir,EC1,Efecto de rasgos de personalidad en LLM; fuera del tema
+R0162,Excluir,EC1,Mantenimiento prescriptivo desde vibraciones y manuales; sin captura de pericia humana
+R0163,Excluir,EC1,Asistente generativo de manuales para ingenieros de equipos médicos; no captura pericia
+R0164,Excluir,EC1,Marco multiagente de optimización; no captura conocimiento experto
+R0165,Excluir,EC1,Revisión sobre LLM en redes industriales; no es captura de conocimiento
+R0166,Dudoso,,Construcción con LLM de grafos de conocimiento desde FMECA con evaluación humana
+R0167,Dudoso,,Asistente RAG para mantenimiento aeronáutico; origen del conocimiento poco claro
+R0168,Excluir,EC1,Instrucciones de trabajo inclusivas multimodales; sin IA ni captura de pericia
+R0169,Excluir,EC1,Realidad aumentada con comandos de voz para mantenimiento; no captura conocimiento
+R0170,Excluir,EC2,Automatización de procedimientos en comercio electrónico; sin manufactura
+R0171,Excluir,EC1,Gobernanza regulatoria de IA en China; fuera del tema
+R0172,Excluir,EC1,Mantenimiento predictivo basado en sensores; sin captura de pericia
+R0173,Dudoso,,Representaciones visión-lenguaje con evaluaciones expertas para calificación de materiales
+R0174,Excluir,EC1,Control de sistemas roll-to-roll con LLM; control de proceso
+R0175,Dudoso,,Modelo generativo ajustado con conocimiento experto para gestionar disrupciones productivas
+R0176,Excluir,EC2,Robot asistente para laboratorio escolar de física; educación
+R0177,Excluir,EC1,Asistente de voz con realidad mixta para formación; no captura pericia
+R0178,Excluir,EC1,Diseño automático de heurísticas de programación con LLM
+R0179,Dudoso,,Captura multisensorial de saberes artesanales para transmisión; IA poco especificada
+R0180,Dudoso,,Metaverso con LLM y grafos para conocimiento procedimental de artesanías
+R0181,Excluir,EC1,Planificación de rutas de drones con LLM; fuera del tema
+R0182,Dudoso,,MLLM genera SOP desde videos y conocimiento experto en procedimientos manuales
+R0183,Dudoso,,LLM genera instrucciones de ensamblaje en pymes; captura de pericia incierta
+R0184,Excluir,EC1,Modelado MILP con LLM y plantillas; no captura conocimiento de manufactura
+R0185,Excluir,EC1,"Detección de defectos superficiales; el conocimiento experto solo restringe el modelo, no se captura"
+R0186,Excluir,EC1,Instrucciones adaptativas para personas con discapacidad en colaboración humano-robot; no captura conocimiento
+R0187,Excluir,EC1,VLM para comprensión de procesos de manufactura; no captura experiencia humana
+R0188,Dudoso,,"Codifica conocimiento procedimental de ingenieros en agente IA; contexto software automotriz, dudoso para manufactura"
+R0189,Excluir,EC1,NER con LLM sobre literatura académica; no captura conocimiento de expertos humanos
+R0190,Excluir,EC2,Contexto sanitario: insulina en hospital
+R0191,Excluir,EC1,Grafo de conocimiento desde documentación de protocolo para verificación formal; no captura experiencia
+R0192,Dudoso,,Proyecto de IA para capturar conocimiento procedimental industrial; posible descripción de proyecto sin evaluación
+R0193,Excluir,EC1,Planificación de tareas con RAG y recursos web; no captura conocimiento experto humano
+R0194,Excluir,EC1,Sensado blando de calidad de hilo; control de proceso
+R0195,Excluir,EC1,Monitoreo de cumplimiento HSE por video; no captura conocimiento
+R0196,Incluir,,Asistente conversacional LLM captura conocimiento tácito en pymes y genera BPMN; evaluado en mantenimiento
+R0197,Excluir,EC1,Reconocimiento de defectos de soldadura; la experiencia solo guía el clasificador
+R0198,Excluir,EC1,Evaluación de diálogos con LLM; sin captura de experiencia en manufactura
+R0199,Excluir,EC1,Predicción de fallas con selección de variables por LLM; mantenimiento predictivo
+R0200,Dudoso,,Rastreo de conocimiento tácito en carpintería con sensado; uso de IA no claro
+R0201,Excluir,EC1,"Diagnóstico de fallas de catenaria con agente y RAG; foco en diagnóstico, no captura"
+R0202,Dudoso,,Sistema LLM multiagente registra y actualiza conocimiento de producción; captura de experiencia poco clara
+R0203,Excluir,EC1,Detección de intrusiones en sistemas industriales; no captura conocimiento
+R0204,Excluir,EC1,Compartición privada de datos textuales para IA; no captura experiencia
+R0205,Excluir,EC1,Segmentación de defectos superficiales
+R0206,Excluir,EC1,Diagnóstico de fallas con grafo y GCN; sin captura de experiencia
+R0207,Excluir,EC2,Contexto médico: clasificación de imágenes médicas
+R0208,Excluir,EC1,"Diagnóstico de rodamientos con RAG; foco en diagnóstico, no en captura"
+R0209,Excluir,EC1,Análisis de señales de vibración con LMM; diagnóstico PHM
+R0210,Excluir,EC2,Ensayo sobre investigación académica; sin componente de manufactura
+R0211,Excluir,EC1,Mapeo de lenguaje natural a canales de control en instalaciones científicas
+R0212,Excluir,EC1,Mapeo de parámetros de máquina con LLM; integración de datos
+R0213,Excluir,EC1,Detección de anomalías con CLIP
+R0214,Dudoso,,LLM construye grafo de conocimiento de mantenimiento desde FMEA y documentos; expertos validan
+R0215,Excluir,EC2,Dietética y salud mental; sin contexto de manufactura
+R0216,Excluir,IC2,Design thinking con IA generativa en ingeniería del conocimiento; sin contexto de manufactura
+R0217,Incluir,,Búsqueda semántica con BERT sobre registros de mantenimiento escritos por expertos para reutilizar conocimiento
+R0218,Excluir,EC1,Generación de reportes y alertas en red eléctrica; no captura experiencia
+R0219,Excluir,EC1,Revisión de oportunidades de PLN en pymes; no trata captura de conocimiento
+R0220,Incluir,,Marco para capturar y codificar conocimiento tácito experto en agentes LLM; caso industrial de ingeniería
+R0221,Excluir,EC1,Benchmark de agentes LLM sobre SOP; no captura experiencia
+R0222,Excluir,EC1,Generación de preguntas de competencia para ontologías; sin experiencia de manufactura
+R0223,Dudoso,,LLM genera instrucciones de ensamblaje para pymes desde modelos PPR; captura de experiencia dudosa
+R0224,Excluir,EC1,Diagnóstico de fallas con grafo y LLM; foco en diagnóstico
+R0225,Excluir,EC1,Análisis de riesgo de baterías con LLM; no captura experiencia
+R0226,Excluir,EC1,Reglas de ciberseguridad desde reportes de amenazas
+R0227,Excluir,EC1,Reconocimiento de emociones con EEG
+R0228,Incluir,,Integra conocimiento de operarios experimentados vía diálogo hablado en grafo de conocimiento con LLM
+R0229,Excluir,EC1,Agente LLM para operación y mantenimiento de bombas; análisis y diagnóstico
+R0230,Excluir,EC2,Contexto sanitario: adherencia en asma
+R0231,Incluir,,Extrae conocimiento de tareas desde demostraciones expertas en video y narración para guiar operarios
+R0232,Excluir,EC1,Ciberataques a red eléctrica con LLM
+R0233,Excluir,EC1,Razonamiento LLM para decisión industrial en minería; no captura experiencia
+R0234,Excluir,EC1,Soporte a decisiones de gemelos digitales con LLM; no captura experiencia
+R0235,Excluir,EC1,Detección de anomalías industriales con RAG; foco en detección
+R0236,Excluir,EC1,Clasificación de reseñas con LLM
+R0237,Excluir,EC1,Reglas de programación de taller destiladas de LLM; sin experiencia humana
+R0238,Excluir,EC1,Configuración de líneas de producción con LLM y optimización
+R0239,Excluir,EC1,Inspección visual de calidad con IA explicable
+R0240,Excluir,EC1,ChatGPT responde preguntas de libros de manufactura; sin captura de experiencia
+R0241,Excluir,EC1,Grafo de conocimiento desde literatura para diseño de membranas
+R0242,Excluir,EC1,Diagnóstico de fallas en centros de datos con agentes
+R0243,Excluir,EC1,Propuesta doctoral de sistemas de percepción en viticultura
+R0244,Excluir,EC1,Generación de léxico de pronunciación para reconocimiento de voz
+R0245,Excluir,EC1,Revisión de diseño automático de algoritmos de optimización
+R0246,Dudoso,,Externaliza conocimiento tácito artesanal con grafos y simulación VR; uso de IA no claro
+R0247,Excluir,EC3,Revisión de IA en ensamblaje de satélites
+R0248,Excluir,EC1,Sistema de recomendación en comercio electrónico
+R0249,Excluir,EC1,Extracción de componentes para generar programas de control
+R0250,Incluir,,IA generativa integra conocimiento experto no documentado en metamodelo para pymes de ingeniería
+R0251,Dudoso,,Marco de gestión de conocimiento tácito con IA generativa en manufactura; posible estudio conceptual
+R0252,Excluir,EC1,Predicción de enlaces en ontología de manuales; no captura experiencia
+R0253,Excluir,EC1,Programación energética multiagente en parques industriales
+R0254,Excluir,EC1,Aprendizaje por refuerzo para ensamblaje robótico
+R0255,Dudoso,,LLM genera instrucciones de ensamblaje para pymes desde datos de diseño; captura de experiencia dudosa
+R0256,Excluir,EC1,Modelo de conocimiento para mantenimiento predictivo con datos de máquina
+R0257,Excluir,EC1,VLM para renovación urbana; sin manufactura
+R0258,Excluir,EC1,Identificación de vehículos ferroviarios con VLM
+R0259,Excluir,EC1,Ingeniería de prompts para diagnóstico de fallas de naves
+R0260,Excluir,EC1,Detección de vibraciones de mecanizado con clustering
+R0261,Excluir,EC1,Grafo de conocimiento desde documentos SOP existentes; no captura experiencia humana
+R0262,Excluir,EC1,Detección de anomalías acústicas en transformadores
+R0263,Excluir,EC1,Consulta en lenguaje natural de modelos CAD
+R0264,Excluir,EC1,Herramienta VR para revisión de diseño
+R0265,Excluir,EC1,Detección de defectos en obleas
+R0266,Excluir,EC1,Asistente IA entrega instrucciones en ensamblaje; captura tácita solo como trabajo futuro
+R0267,Dudoso,,Diálogo LLM con grafo desde informes expertos en energía; captura de experiencia poco clara
+R0268,Excluir,EC1,Generación de flujos de trabajo empresariales con agentes
+R0269,Excluir,EC1,LLM para diagnóstico por firma de corriente de motores
+R0270,Dudoso,,Aprende secuencias de ensamblaje por gestos y genera instrucciones; IA no es lenguaje ni visión-lenguaje
+R0271,Incluir,,Captura en tiempo real de conocimiento tácito de operarios con IA generativa y GraphRAG
+R0272,Incluir,,Sistema multimodal con LLM convierte videos de manufactura en SOP para preservar conocimiento tácito
+R0273,Excluir,EC1,"LLM con RAG apoya llenado de FMEA; entrega conocimiento, no lo captura"
+R0274,Excluir,EC1,Sistema colaborativo de manufactura con grafo de conocimiento; sin captura de experiencia
+R0275,Excluir,EC1,Modelo de madurez de competencias validado con Delphi; sin IA ni captura
+R0276,Excluir,EC1,Evaluación de alucinaciones de agentes en subestaciones
+R0277,Dudoso,,Asistente LLM con RAG y razonamiento experto para mantenimiento de subestaciones; no queda claro si captura experiencia humana
+R0278,Excluir,EC1,Benchmark de conocimiento de LLM en arquitectura cloud; no captura experiencia humana
+R0279,Excluir,EC1,LLM conversacional basado en literatura de diseño de experimentos; no captura conocimiento de expertos
+R0280,Excluir,EC1,Artículo de visión sobre edición de conocimiento en modelos; no captura experiencia humana
+R0281,Excluir,EC1,Revisión de mapeo sobre modelos de competencias; sin IA ni captura de conocimiento
+R0282,Excluir,EC1,Arquitectura LLM con gemelos digitales para control de automatización; no captura conocimiento experto
+R0283,Excluir,EC3,Revisión de la literatura sobre LLM en diagnóstico de fallas
+R0284,Excluir,EC1,Generación de grafo de conocimiento de equipos desde datos; no captura experiencia humana
+R0285,Excluir,EC1,Metodología bayesiana genérica de procesamiento multimodal; no trata captura de conocimiento experto
+R0286,Excluir,EC1,Estimación del estado de equipos con señales; conocimiento experto solo como insumo del modelo
+R0287,Excluir,EC2,Reposicionamiento de fármacos; contexto biomédico
+R0288,Excluir,EC4,Herramienta de autoría de instrucciones en realidad aumentada sin IA
+R0289,Excluir,EC2,Asistente para agricultura; fuera del contexto de manufactura
+R0290,Incluir,,Entrevistas extraen conocimiento tácito de analistas y se formaliza en agentes VLM para evaluación de ingeniería
+R0291,Dudoso,,Modelo de lenguaje con sistemas expertos para guiar operarios eléctricos; captura de conocimiento poco clara
+R0292,Excluir,EC1,Benchmark de agentes LLM para reparar código; no captura experiencia humana
+R0293,Excluir,EC1,Modelado de amenazas automatizado con LLM; no captura conocimiento de expertos
+R0294,Excluir,EC1,Encuesta sobre LLM en composición de servicios; no trata captura de conocimiento
+R0295,Excluir,EC1,Replanificación de agentes LLM para reservas en línea; sin captura de experiencia
+R0296,Excluir,EC2,Manejo de plagas agrícolas; fuera del contexto de manufactura
+R0297,Excluir,EC1,Corrección de anotaciones de textos de materiales; no captura experiencia humana
+R0298,Excluir,EC2,Manejo de plagas en agricultura; fuera del contexto de manufactura
+R0299,Dudoso,,Convierte conocimiento experto en lenguaje natural en priors con LLM; contexto industrial no claro
+R0300,Excluir,EC1,Generación de código con agentes LLM; no captura conocimiento de expertos
+R0301,Dudoso,,LLM convierte documentos e instrucciones de manufactura en restricciones; dudosa captura de conocimiento experto
+R0302,Excluir,EC1,Consultor generativo de modelado energético de edificios; no captura experiencia humana
+R0303,Excluir,EC1,Reconocimiento de voz para hogar inteligente; comandos de voz
+R0304,Excluir,EC1,Agentes LLM con solucionadores físicos para turbinas; no captura experiencia humana
+R0305,Dudoso,,Logística de producción con conocimiento destilado de decisiones expertas y LLM; captura poco clara
+R0306,Excluir,EC1,Reconocimiento de estilo de producto con MLLM; no captura conocimiento
+R0307,Excluir,EC1,Extracción de vulnerabilidades de hardware desde CVE; no captura experiencia humana
+R0308,Excluir,EC1,Análisis de anomalías de red; no captura conocimiento experto
+R0309,Excluir,EC1,Ajuste de parámetros con LLM; control de procesos
+R0310,Excluir,EC1,Detección de fraude telefónico con LLM; no captura conocimiento en manufactura
+R0311,Excluir,EC1,Análisis de vulnerabilidades web educativas; no captura experiencia humana
+R0312,Excluir,EC1,Detección de defectos en casos de prueba de software con prompts
+R0313,Excluir,EC1,Plantillas de fuzzing generadas con LLM; no captura experiencia humana
+R0314,Excluir,EC2,Asistente para agricultores; fuera del contexto de manufactura
+R0315,Excluir,EC1,Generación de cuestionarios de configuración de procesos de negocio; sin captura experta
+R0316,Excluir,EC1,Verificación de consistencia de requisitos con LLM; no captura experiencia
+R0317,Excluir,EC2,Acuaponía agrícola; documento de posición fuera del contexto de manufactura
+R0318,Incluir,,Diagnóstico de fallas en máquinas herramienta con grafo de anotaciones expertas y herramienta para capturarlas
+R0319,Excluir,EC1,Análisis de seguridad en industria de procesos; sin IA generativa ni captura de conocimiento
+R0320,Excluir,EC1,Diagnóstico de grietas con VLM; detección de defectos
+R0321,Excluir,EC1,Sistema de despacho ferroviario; no trata captura de conocimiento
+R0322,Excluir,EC1,Detección de anomalías en manufactura con VLM; detección de defectos
+R0323,Excluir,EC1,Reflexión filosófica sobre ética de la IA; sin captura de conocimiento
+R0324,Excluir,EC1,Dataset de reconocimiento de pasos de procedimiento; no captura conocimiento experto
+R0325,Excluir,EC1,Grafo de conocimiento de escenas para robots; no captura experiencia humana
+R0326,Excluir,IC2,Planificación de rescate con drones; fuera del contexto de manufactura
+R0327,Excluir,EC1,Algoritmo de programación de talleres; no captura conocimiento experto
+R0328,Excluir,EC1,Detección de fallas con grafo FMEA y series de tiempo; sin captura humana
+R0329,Excluir,EC4,Conocimiento extraído con cuestionarios y pFMEA para realidad aumentada; sin IA
+R0330,Excluir,EC1,Estudio económico de infraestructura de transporte
+R0331,Excluir,EC2,Conversaciones de apoyo emocional; fuera de contexto
+R0332,Excluir,EC2,Intercambio de conocimiento en equipos de TI; sin componente de manufactura
+R0333,Excluir,EC1,Software personal de gestión de información; no captura experiencia
+R0334,Dudoso,,Copiloto LLM interpreta defectos y forma a operarios novatos; captura de conocimiento poco clara
+R0335,Excluir,EC2,Asistente de cocina doméstica con robot; fuera de contexto
+R0336,Excluir,EC1,Síntesis de imágenes para teledetección; no captura conocimiento
+R0337,Excluir,EC3,Propuesta conceptual de aprendizaje interactivo sin método evaluado ni contexto
+R0338,Dudoso,,Extracción de conocimiento experto para mantenimiento vial con GAN; contexto e IA dudosos
+R0339,Excluir,EC1,Optimización de color y textura de productos; no captura experiencia
+R0340,Excluir,EC1,Estructuración de datos de ingeniería en gemelos digitales; no captura experiencia humana
+R0341,Excluir,EC1,Detección de objetos en inspección industrial; detección de defectos
+R0342,Excluir,EC1,Clasificación de requisitos de software con LLM; no captura experiencia
+R0343,Excluir,EC2,Sistema experto de derecho laboral; fuera de contexto
+R0344,Excluir,EC1,Redes de requisitos con LLM; no captura conocimiento experto
+R0345,Excluir,EC1,Aprendizaje federado para gemelos digitales; no captura conocimiento
+R0346,Excluir,EC1,Análisis de sentimiento de audio; no captura conocimiento
+R0347,Excluir,EC1,Explicaciones de diferencias en series de tiempo; no captura experiencia humana
+R0348,Excluir,EC2,Pronunciación en educación de inglés; contexto educativo
+R0349,Excluir,EC1,Instrucción en lenguaje natural para robots; comandos a máquinas
+R0350,Dudoso,,Asistente RAG con ontología ante escasez de expertos en fabricante de accionamientos; origen del conocimiento poco claro
+R0351,Excluir,EC1,Predicción de calidad en sinterización con sensores; control de procesos
+R0352,Excluir,EC1,Traducción automática telugu-inglés; no captura conocimiento
+R0353,Excluir,EC2,Revisión sobre identificación de plantas medicinales; fuera de contexto
+R0354,Excluir,EC1,Detección de anomalías zero-shot; detección de defectos
+R0355,Excluir,EC1,Control de manipulación robótica; no captura experiencia humana
+R0356,Excluir,EC1,Evaluación de novedad de patentes; no captura experiencia
+R0357,Excluir,EC1,Ensayo sobre inteligencia corporizada; no captura conocimiento
+R0358,Incluir,,Documenta conocimiento tácito de patronistas expertos para copiloto agéntico y generativo en confección
+R0359,Excluir,IC2,Conocimiento procedimental para resolver incidencias de software; fuera de manufactura
+R0360,Excluir,EC2,Planificación de centros de salud; contexto sanitario
+R0361,Excluir,IC2,Recomendación de moda personalizada; fuera del contexto de manufactura
+R0362,Dudoso,,Minería de conocimiento tácito empresarial con modelos grandes; sector no especificado
+R0363,Excluir,EC2,Comunicación en departamentos de radiología; contexto sanitario
+R0364,Excluir,IC2,Optimización de código Android con conocimiento experto; fuera de manufactura
+R0365,Dudoso,,Expertos virtuales con LLM para retención de conocimiento técnico; contexto industrial poco claro
+R0366,Excluir,EC2,Asistencia silvícola en bosques; fuera de contexto
+R0367,Excluir,EC2,Reconocimiento de actividades de enfermería; contexto sanitario
+R0368,Excluir,EC2,Discurso de estudiantes; contexto educativo
+R0369,Excluir,EC1,Generación de escenarios de ataque con LLM; no captura conocimiento experto humano
+R0370,Excluir,EC1,Arbitraje de disputas en transporte por aplicación; no es captura de conocimiento tácito
+R0371,Excluir,EC1,Búsqueda de arquitectura neuronal para ASR; sin captura de conocimiento experto
+R0372,Excluir,EC1,Detección de paquetes maliciosos con RAG; ciberseguridad sin captura de experiencia operativa
+R0373,Excluir,EC1,Agente LLM para compilar software; no captura conocimiento humano experto
+R0374,Excluir,EC1,Selección de metodología de software con LLM; no captura conocimiento tácito
+R0375,Dudoso,,"Habilidades de agentes desde tickets de soporte técnico; servicio técnico en nube, contexto limítrofe"
+R0376,Excluir,EC2,Detección de picos en señales fisiológicas; contexto de salud
+R0377,Excluir,EC1,Optimización de prompts; sin captura de conocimiento experto humano
+R0378,Excluir,EC1,Red blockchain de LLM; no trata captura de conocimiento experto
+R0379,Excluir,EC1,Optimización de hiperparámetros en diseño VLSI con LLM; sin captura de experiencia
+R0380,Excluir,EC1,Edición de conocimiento en modelos moleculares; no es conocimiento experto humano
+R0381,Excluir,EC2,Evaluación de habilidades de programación en educación
+R0382,Dudoso,,Captura de saber hacer experto industrial multimodal; no queda claro el uso de IA
+R0383,Dudoso,,"Sistema agéntico GenAI para gestión del conocimiento; contexto organizacional genérico, nivel de tesis incierto"
+R0384,Excluir,EC3,Estado del arte de IA en lecciones aprendidas; estudio secundario
+R0385,Excluir,IC4,"Documento de congreso tipo recopilación, no artículo revisado"
+R0386,Excluir,EC2,Revisión sobre IA en educación superior
+R0387,Excluir,EC1,Reconocimiento automático de SignWriting; no captura conocimiento tácito
+R0388,Excluir,EC1,Modelo de transferencia de I+D+I sin indicios de IA ni captura experta
+R0389,Excluir,EC2,Gestión del conocimiento en universidades
+R0390,Dudoso,,RAG con Llama para soporte técnico en empresa eléctrica; sin resumen
+R0391,Excluir,EC2,Cursos en línea; contexto educativo
+R0392,Excluir,EC2,IA y pensamiento crítico en educación virtual
+R0393,Excluir,IC4,Sílabo de curso universitario
+R0394,Excluir,IC4,Sílabo de curso universitario
+R0395,Excluir,EC2,Proyecto de IA para servicios internos de TI bancarios
+R0396,Excluir,IC4,"Documento general sobre educación, no artículo revisado"
+R0397,Excluir,EC2,Gestión del conocimiento en organización BPO con chatbot
+R0398,Excluir,EC2,IA en administración pública e inversiones
+R0399,Excluir,IC4,Texto general sobre ChatGPT y políticas editoriales
+R0400,Excluir,EC2,Sistemas inteligentes de aprendizaje en educación superior
+R0401,Excluir,EC2,Diagnóstico de síndrome de ovario poliquístico; contexto de salud
+R0402,Excluir,EC2,Gestión del conocimiento en TI de fondo de pensiones
+R0403,Dudoso,,Monitoreo de condición explicable con información imprecisa; sin resumen para decidir
+R0404,Excluir,EC1,Recomendador explicable con LLM sobre anime; sin captura experta
+R0405,Excluir,EC2,Modelo de gestión del conocimiento en consultoría ERP de software
+R0406,Dudoso,,IA generativa privada para procedimientos técnicos de garantía y posventa; captura experta poco clara
+R0407,Excluir,EC3,Guía conceptual de gestión del conocimiento e Industria 4.0 sin método de IA
+R0408,Excluir,EC2,Gestión del conocimiento con IA en proyectos de TI
+R0409,Excluir,EC2,Extracción de conocimiento en biblioteca digital académica
+R0410,Excluir,EC2,Revisión sobre ciencia de datos en sistemas gubernamentales
+R0411,Excluir,EC2,Sesgos de IA en educación superior
+R0412,Excluir,IC4,Documento general sobre IA y gestión del conocimiento
+R0413,Excluir,IC4,"Capítulo de serie editorial, no artículo revisado"
+R0414,Excluir,IC4,Prefacio de serie editorial
+R0415,Excluir,IC4,Capítulo de serie editorial sobre claves cuánticas
+R0416,Excluir,IC4,Capítulo de serie editorial sobre recomendadores
+R0417,Excluir,IC4,Capítulo de serie editorial sobre computación en el borde
+R0418,Excluir,IC4,Capítulo de serie editorial sobre proyectos de investigación
+R0419,Excluir,IC4,Capítulo de serie editorial sobre arquitectura IoT
+R0420,Excluir,IC4,Capítulo de serie editorial sobre eficiencia energética
+R0421,Excluir,IC4,Capítulo de serie editorial sobre enrutamiento
+R0422,Excluir,EC1,Ontologías difusas y razonadores; sin captura de conocimiento tácito experto
+R0423,Excluir,EC1,Ontología para lexicografía histórica; no captura conocimiento experto operativo
+R0424,Excluir,EC1,Análisis filosófico de la confianza en sistemas expertos
+R0425,Excluir,IC4,Volumen de serie editorial
+R0426,Excluir,IC4,Capítulo de serie editorial sobre economía digital
+R0427,Excluir,IC4,Capítulo de serie editorial sobre sistemas multiagente
+R0428,Excluir,EC2,Transferencia de conocimiento en operaciones de divisas bancarias
+R0429,Excluir,EC1,Arquitectura cognitiva para robots de servicio; sin captura experta
+R0430,Excluir,EC2,Resumen de lecciones aprendidas en proyectos educativos
+R0431,Excluir,EC2,Revisión sobre control de gestión e IA; contexto administrativo
+R0432,Excluir,EC2,IA confiable en el ámbito de la salud
+R0433,Excluir,EC1,Estimación de maleza con aprendizaje profundo; sin captura experta
+R0434,Excluir,EC2,Procesamiento de señales EEG para enfermedades neurodegenerativas
+R0435,Excluir,EC1,Estimación de pose por visión para robótica industrial; sin captura experta
+R0436,Excluir,EC1,Herramienta predictiva de compras; no captura conocimiento tácito
+R0437,Excluir,EC1,Planeamiento territorial con lógica difusa; fuera del objeto de captura
+R0438,Excluir,EC2,Puntuaciones de riesgo ambiental para salud
+R0439,Excluir,EC2,Tecnología 4.0 para educación
+R0440,Excluir,EC2,Chatbot educativo para emprendimiento
+R0441,Excluir,EC1,Modelado del mercado ferroviario; sin captura de conocimiento tácito
+R0442,Excluir,EC1,Conducción autónoma con aprendizaje por refuerzo; sin captura en manufactura
+R0443,Excluir,EC1,Diagnóstico predictivo de interruptores con ML sobre parámetros técnicos
+R0444,Excluir,IC4,Documento institucional sobre base de datos ESG
+R0445,Excluir,EC2,Epidemiología digital y emergencias biomédicas
+R0446,Excluir,EC2,Segmentación de células sanguíneas; contexto de salud
+R0447,Excluir,EC2,Aumento de datos en histología; contexto de salud
+R0448,Excluir,EC1,Herramientas AutoML para visión; sin captura de conocimiento experto
+R0449,Excluir,EC1,Gestión del conocimiento entre agentes de red óptica; no es experiencia humana
+R0450,Excluir,EC2,Programas de rehabilitación cognitiva; contexto de salud
+R0451,Excluir,EC1,Simplificación de modelos de clasificación de imágenes; sin captura experta
+R0452,Excluir,EC2,Conectividad cerebral en EEG; contexto de salud
+R0453,Excluir,EC1,Diseños multiantena con IA; sin captura de conocimiento experto
+R0454,Excluir,EC1,Modelización causal hidrológica; sin captura de conocimiento tácito
+R0455,Excluir,EC2,IA para fecundación in vitro; contexto de salud
+R0456,Excluir,EC2,IA para fecundación in vitro; contexto de salud
+R0457,Dudoso,,Talleres en manufactura sobre usos de LLM para conocimiento tácito; artefacto no evidente
+R0458,Incluir,,Marco GenAI con RAG para capturar conocimiento de técnicos en pyme manufacturera

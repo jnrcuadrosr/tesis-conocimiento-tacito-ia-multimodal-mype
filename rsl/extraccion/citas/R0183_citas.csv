@@ -1,0 +1,92 @@
+fuente,id,campo,n_cita,cita,paginas_indicadas,estado,paginas_halladas,nota,sha256_fuente
+R2,R0183,F01,1,Next-Gen Assembly Assistance: An AI-Driven System for Industry 5.0,p. 1,hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F01,2,Procedia CIRP 134 (2025) 307–312,p. 1,hallada,"1, 2, 3, 4, 5, 6",,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F02,1,Procedia CIRP 134 (2025) 307–312,línea del registro,hallada,"1, 2, 3, 4, 5, 6",sin página en paginas,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F03,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F04,1,Proceedings of the 58th CIRP Conference on Manufacturing Systems 2025,línea del registro,hallada,1,sin página en paginas,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F05,1,This study focuses on the preliminary tests conducted as part of the preparatory phase for developing the proposed system.,"p. 1, resumen; p. 3, sec. 4.1",hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F06,1,This paper examines the use of Industry 5.0 and artificial intelligence (AI) in the field of manual assembly.,"p. 1, sec. 1",hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F07,1,manual assembly in SMEs faces considerable challenges in terms of flexibility and efficiency,"pp. 1, 3-4, sec. 1 y 4.1",hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F08,1,had the task of creating assembly instructions based on these,"p. 4, sec. 4.1",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F09,1,ChatGPT 4o received PDF documents with detailed information and,"pp. 2-4, sec. 3.2 y 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F09,2,photographs of the product and had the task of creating assembly instructions,"pp. 2-4, sec. 3.2 y 4.1",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F09,3,"The system analyzes the video, transcribes the spoken language into text","pp. 2-4, sec. 3.2 y 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F10,1,ChatGPT 4o was selected for the series of tests to be carried out,"pp. 1-3, sec. 1, 3.2, 3.3 y 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F10,2,"The use of generative AI models, in particular LLMs, and computer vision approaches","pp. 1-3, sec. 1, 3.2, 3.3 y 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F10,3,transcribes the spoken language into text,"pp. 1-3, sec. 1, 3.2, 3.3 y 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F11,1,"The role of the engineer thus shifts to recording assembly videos, entering relevant data and critically reviewing and, if necessary, correcting the automatically generated content.","p. 3, sec. 3.2-3.3, fig. 1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F12,1,"This system is characterized by its centralized, cloud-based platform for the provision of work instructions","p. 2, sec. 3.1",hallada,2,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F13,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F14,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F15,1,an initial series of tests was carried out to investigate the extent to which current LLMs are already capable of performing the tasks,"p. 3, sec. 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F16,1,Correctness (R) and feasibility (D) were given a binary rating of 0 or 1.,"pp. 4-5, sec. 4.2-4.3, fig. 2",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F17,1,The average score achieved was 15.48. The maximum score of 30 was achieved in 16.7% of the trials,"pp. 4-5, sec. 4.3, fig. 2",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F18,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F19,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,F20,1,One major limitation is that the system is currently unable to autonomously recognize precedence diagrams or complex assembly hierarchies,"p. 5, sec. 5",hallada,5,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M02,1,"The system analyzes the video, transcribes the spoken language into text, divides this into specific assembly steps","p. 3, sec. 3.2",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M03,1,photographs of the product and had the task of creating assembly instructions based on these,"p. 4, sec. 4.1",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M04,1,The assessment standard for evaluating the assembly instructions created by ChatGPT consisted of several dimensions,"p. 4, sec. 4.2",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M05,1,Only a final check by the specialist remains necessary.,"p. 3, sec. 3.2",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M06,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M07,1,cloud-based platform for the provision of work instructions in different languages supported by images and videos,"p. 2, sec. 3.1",hallada,2,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M08,1,"SMEs, which often struggle with the challenges of high flexibility requirements and limited resources, can benefit from the introduction of such an AI-supported approach.","p. 5, sec. 5",hallada,5,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M09,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M10,1,"Overall, this leads to a significant saving of working hours for experts and ensures a stable mapping of standardized processes.","p. 1, sec. 1",hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M11,1,generative AI to create targeted work instructions and inspection plans that are adaptively tailored to the respective experience level of the user,"p. 1, sec. 1",hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,M12,1,our future research will focus on validating the functionality of LLMs in various industrial scenarios,"p. 5, sec. 5",hallada,5,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q01,1,The average score achieved was 15.48.,"p. 4, sec. 4.3",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q02,1,This study focuses on the preliminary tests conducted as part of the preparatory phase for developing the proposed system.,"p. 1, resumen y sec. 1",hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q02,2,"the time, technical and financial requirements for developing specific SME solutions are often a major hurdle","p. 1, resumen y sec. 1",hallada,1,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q03,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q04,1,"After intensive evaluation of the functionalities and advantages of LLMs currently available on the market, ChatGPT 4o was selected","pp. 3-4, sec. 4.1",hallada,3,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q04,2,This graduation of complexity was chosen in order to iteratively gain deeper insights,"pp. 3-4, sec. 4.1",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q05,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q06,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q07,1,"The procedure was iterative, so that ChatGPT successively received additional information as soon as errors were identified in the previous version","p. 4, sec. 4.1-4.2",hallada,4,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q08,0,,buscado en pp. 4-5,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q09,0,,buscado en pp. 1-6,no aplica,,evidencia «Ausencia:…» (no se busca),104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q10,1,"LLMs have proven to be a valuable tool, but it is not a comprehensive solution and cannot fully replace the need for human expertise.","p. 5, sec. 5",hallada,5,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R2,R0183,Q11,1,our future research will focus on validating the functionality of LLMs in various industrial scenarios to facilitate seamless integration into everyday operations,"p. 5, sec. 5",hallada,5,,104ffbcc5f1e7cebe237f1a9b5e74ddcabed8d09a3e55e50c2dd7bf8dba9b2b1
+R3_ciego,R0183,M02,1,"The system analyzes the video, transcribes the spoken language into text, divides this into specific assembly steps",3,hallada,3,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,M03,1,photographs of the product and had the task of creating assembly instructions based on these.,4,hallada,4,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,M04,1,The assessment standard for evaluating the assembly instructions created by ChatGPT consisted of several dimensions,4,hallada,4,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,M05,1,Only a final check by the specialist remains necessary.,3,hallada,3,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,M06,0,,1-6,no aplica,,evidencia «Ausencia:…» (no se busca),bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,M07,1,cloud-based platform for the provision of work instructions in different languages supported by images and videos.,2,hallada,2,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,M08,1,Manual assembly processes in small and medium-sized enterprises (SMEs) often lack the flexibility and adaptability of automated systems,1,hallada,1,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,M09,0,,1-6,no aplica,,evidencia «Ausencia:…» (no se busca),bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,M10,1,"Overall, this leads to a significant saving of working hours for experts",1,hallada,1,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,M11,1,inspection plans that are adaptively tailored to the respective experience level of the user.,1,hallada,1,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,M12,1,This includes analyzing the impact of errors in assembly instructions during real-world deployment and determining acceptable error thresholds.,5,hallada,5,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q01,1,The average score achieved was 15.48.,4,hallada,4,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q02,1,"To address these challenges, we propose an AI-based assembly assistance system that leverages Large Language Models (LLMs) to automatically generate and update work instructions",1,hallada,1,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q03,0,,1-6,no aplica,,evidencia «Ausencia:…» (no se busca),bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q04,1,This graduation of complexity was chosen in order to iteratively gain deeper insights and evaluate the performance of the generated assembly instructions under varying conditions,4,hallada,4,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q05,0,,1-6,no aplica,,evidencia «Ausencia:…» (no se busca),bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q06,0,,1-6,no aplica,,evidencia «Ausencia:…» (no se busca),bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q07,1,Correctness (R) and feasibility (D) were given a binary rating of 0 or 1.,4,hallada,4,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q08,0,,4-5,no aplica,,evidencia «Ausencia:…» (no se busca),bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q09,0,,1-6,no aplica,,evidencia «Ausencia:…» (no se busca),bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q10,1,our study has identified several optimization strategies for enhancing data input to improve the accuracy and effectiveness of LLM-based assembly instruction generation.,5,hallada,5,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_ciego,R0183,Q11,1,our future research will focus on validating the functionality of LLMs in various industrial scenarios to facilitate seamless integration into everyday operations,5,hallada,5,sin página en paginas,bdb9f3077ccbf5a326802bd0056e429f2802f39bfc7440c684571ab60046ad02
+R3_verificacion,R0183,F01,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F02,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F03,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F04,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F05,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F06,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F07,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F08,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F09,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F10,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F11,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F12,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F13,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F14,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F15,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F16,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F17,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F18,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F19,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6
+R3_verificacion,R0183,F20,0,,,no aplica,,sin evidencia propia (Confirmar): vale la de R2,936630f7ca44f4829ddd52f3b60bb90ed25c1fde1231b26e266542492f0109f6

@@ -1,0 +1,12 @@
+columna,condicion,n_E,n_limite_no_E,n_desacuerdo_no_E,n_E_lectura_7b,n_E_lectura_mod14,conclusion
+M02,Voz,0,1,0,1,1,brecha no robusta: informar las dos lecturas
+M03,Imagen o video,1,0,0,1,1,no es brecha
+M04,IA generativa,3,0,0,3,3,no es brecha
+M05,Validación por el experto,3,0,0,3,3,no es brecha
+M06,Ruido industrial,0,0,0,0,0,brecha robusta
+M07,Idioma distinto del inglés,0,1,0,1,1,brecha no robusta: informar las dos lecturas
+M08,Micro o pequeña empresa,0,0,0,0,0,brecha robusta
+M09,Conectividad limitada,0,0,0,0,0,brecha robusta
+M10,Costo medido,0,1,0,1,1,brecha no robusta: informar las dos lecturas
+M11,Transferencia medida,0,1,0,1,1,brecha no robusta: informar las dos lecturas
+M12,Evaluación en campo,0,1,0,1,1,brecha no robusta: informar las dos lecturas
